@@ -1,0 +1,296 @@
+"""run_scanner.py - מנוע חדש. משתמש בלוגיקת 66 הבדיקות של scanner.py ללא שינוי.
+בוט + תיק ידני: סימולציה על נרות 5 דקות, כך שלא מפספסים נגיעה בשער כניסה/סטופ/יעד בין הרצות."""
+import os, json, time
+from datetime import datetime, timezone
+import pandas as pd
+import yfinance as yf
+import scanner as sc
+
+CFG, BOT, MORD, MST = "config.json", "demo_portfolio.json", "manual_orders.json", "manual_state.json"
+SCAN, MSCAN = "latest_scan.json", "manual_scan.json"
+OK, BRK = "מאושר לכניסה", "המתן לפריצה בשער"
+DEF_BOT = {"enabled": True, "initial_capital": 10000, "reset_id": "", "max_positions": 6,
+           "per_trade_pct": 16.7, "min_score": 0.65, "order_ttl_days": 3, "actions": []}
+EV, _B = [], {}
+
+
+def jload(p, d):
+    try:
+        with open(p, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return d
+
+
+def jsave(p, o):
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(o, f, ensure_ascii=False, indent=2)
+
+
+def stamp():
+    return datetime.now(timezone.utc).strftime("%d/%m %H:%M UTC")
+
+
+def get_bars(t):
+    if t not in _B:
+        try:
+            df = yf.download(t, period="5d", interval="5m", progress=False, auto_adjust=True)
+            if isinstance(df.columns, pd.MultiIndex):
+                df.columns = df.columns.get_level_values(0)
+            df = df.dropna(subset=["Open", "High", "Low", "Close"])
+            df.index = df.index.tz_convert("UTC") if df.index.tz is not None else df.index.tz_localize("UTC")
+        except Exception:
+            df = pd.DataFrame()
+        _B[t] = df
+    return _B[t]
+
+
+def price_of(t, ev, fb):
+    b = get_bars(t)
+    if len(b):
+        return float(b["Close"].iloc[-1])
+    return float(ev[t]["price"]) if t in ev else float(fb)
+
+
+def price_at(t, ts, ev, fb):
+    b = get_bars(t)
+    if len(b):
+        p = b[b.index <= pd.Timestamp(ts, unit="s", tz="UTC")]
+        return float(p["Close"].iloc[-1]) if len(p) else float(b["Close"].iloc[0])
+    return price_of(t, ev, fb)
+
+
+def close(o, px, reason):
+    px = round(float(px), 2)
+    pnl = round((px - o["fill"]) * o["shares"], 2)
+    o.update(status="closed", exit=px, reason=reason, closed_at=stamp(), pnl_dollar=pnl,
+             pnl_pct=round((px / o["fill"] - 1) * 100, 2), result="WIN" if pnl >= 0 else "LOSS")
+    EV.append(f"{'✅' if pnl >= 0 else '🛑'} [{o['owner']}] נמכרה <b>{o['ticker']}</b> ב-${px:.2f} "
+              f"(כניסה ${o['fill']:.2f}) | <b>{pnl:+.2f}$</b> — {reason}")
+
+
+def advance(o):
+    """מריץ את הפקודה על כל הנרות מאז הבדיקה האחרונה. סטופ נבדק לפני יעד (שמרני)."""
+    b = get_bars(o["ticker"])
+    if not len(b) or o["status"] not in ("pending", "open"):
+        return
+    since = o.get("last_ts") or o["created_ts"]
+    b = b[b.index >= pd.Timestamp(since, unit="s", tz="UTC")]
+    for ts, r in b.iterrows():
+        op, hi, lo = float(r["Open"]), float(r["High"]), float(r["Low"])
+        if o["status"] == "pending":
+            below = o["side"] == "below"
+            if not (lo <= o["entry"] if below else hi >= o["entry"]):
+                continue
+            px = min(op, o["entry"]) if below else max(op, o["entry"])
+            o.update(status="open", fill=round(px, 2), shares=round(o["amount"] / px, 4),
+                     opened_at=stamp())
+            EV.append(f"🎯 [{o['owner']}] נקנתה <b>{o['ticker']}</b> ב-${px:.2f} (${o['amount']:.0f})")
+        stop = float(o.get("stop") or 0)
+        if stop and lo <= stop:
+            close(o, min(op, stop), "פגעה בסטופ לוס")
+            break
+        if hi >= o["target"]:
+            close(o, max(op, o["target"]), "הגיעה ליעד רווח")
+            break
+        if o.get("trail") and hi >= o["fill"] + 0.5 * (o["target"] - o["fill"]):
+            o["stop"] = max(stop, round(o["fill"] * 1.002, 2))  # סטופ לאיזון אחרי חצי דרך ליעד
+    if len(b):
+        o["last_ts"] = b.index[-1].timestamp()
+
+
+def cash_of(orders, cap):
+    realized = sum(o.get("pnl_dollar", 0) for o in orders if o["status"] == "closed")
+    locked = sum(o["amount"] for o in orders if o["status"] in ("pending", "open"))
+    return round(cap + realized - locked, 2)
+
+
+def summarize(orders, cap, ev):
+    unreal = 0.0
+    for o in orders:
+        if o["status"] == "open":
+            p = price_of(o["ticker"], ev, o["fill"])
+            o["last_price"] = round(p, 2)
+            o["unrealized_dollar"] = round((p - o["fill"]) * o["shares"], 2)
+            o["unrealized_pct"] = round((p / o["fill"] - 1) * 100, 2)
+            unreal += o["unrealized_dollar"]
+        elif o["status"] == "pending":
+            o["last_price"] = round(price_of(o["ticker"], ev, o["entry"]), 2)
+    closed = [o for o in orders if o["status"] == "closed"]
+    realized = round(sum(o["pnl_dollar"] for o in closed), 2)
+    equity = round(cap + realized + unreal, 2)
+    wins = sum(1 for o in closed if o["result"] == "WIN")
+    return {"initial_capital": cap, "cash": cash_of(orders, cap), "realized_pnl": realized,
+            "unrealized_pnl": round(unreal, 2), "total_equity": equity,
+            "total_pnl": round(equity - cap, 2), "total_pnl_pct": round((equity / cap - 1) * 100, 2),
+            "win_rate": round(wins / len(closed) * 100, 1) if closed else 0.0,
+            "open_count": sum(1 for o in orders if o["status"] == "open"),
+            "pending_count": sum(1 for o in orders if o["status"] == "pending"),
+            "closed_count": len(closed), "updated_at": stamp()}
+
+
+def load_cfg():
+    c = jload(CFG, {})
+    return {"bot": {**DEF_BOT, **(c.get("bot") or {})},
+            "watchlist": [str(t).strip().upper() for t in c.get("watchlist", []) if str(t).strip()],
+            "profit_target_pct": c.get("profit_target_pct", 6)}
+
+
+def pct_target(cfg):
+    for raw in (os.getenv("INPUT_PROFIT_TARGET_PCT", "").strip(), str(cfg.get("profit_target_pct", ""))):
+        try:
+            v = float(raw)
+            if 0.5 <= v <= 100:
+                return v / 100
+        except ValueError:
+            pass
+    return sc.DEFAULT_PROFIT_TARGET_PCT
+
+
+def evaluate(tickers, tp):
+    out = []
+    for t in tickers:
+        df, info, bench, news, sec = sc.fetch_market_bundle(t)
+        if df is None:
+            continue
+        e66 = sc.run_66_checks_before_entry_exit(df, info, bench, news, sec, tp)
+        out.append({"ticker": t, "news": news, "sec": sec, **sc.compute_entry_exit_after_66_checks(e66, tp)})
+    return out
+
+
+def bot_step(cfg, ev, evaluated):
+    b = cfg["bot"]
+    st = jload(BOT, {})
+    if "orders" not in st or st.get("reset_id") != b["reset_id"]:  # איפוס / מעבר מפורמט ישן
+        st = {"initial_capital": float(b["initial_capital"]), "orders": [], "next_id": 1,
+              "done_actions": [], "reset_id": b["reset_id"]}
+    cap, orders = float(st["initial_capital"]), st["orders"]
+
+    for a in b.get("actions", []):  # הסרה/ביטול שהוגדרו מהאתר
+        if a.get("id") in st["done_actions"]:
+            continue
+        st["done_actions"].append(a.get("id"))
+        for o in orders:
+            if o["ticker"] == str(a.get("ticker", "")).upper():
+                if o["status"] == "open":
+                    close(o, price_of(o["ticker"], ev, o["fill"]), "הוסרה ידנית")
+                elif o["status"] == "pending":
+                    o["status"] = "cancelled"
+
+    for o in orders:
+        advance(o)
+        if o["status"] == "pending" and time.time() - o["created_ts"] > b["order_ttl_days"] * 86400:
+            o["status"] = "cancelled"  # פקודה שלא הגיעה לשער - משחררת מזומן
+    orders[:] = [o for o in orders if o["status"] != "cancelled"]
+
+    if b["enabled"]:
+        active = {o["ticker"] for o in orders if o["status"] in ("pending", "open")}
+        cands = [e for e in evaluated if e["gateVerdict"] in (OK, BRK)
+                 and e["weightedScore"] >= b["min_score"] and e["ticker"] not in active]
+        cands.sort(key=lambda e: (abs(e["deltaToEntryPct"]) > 3, -e["weightedScore"]))  # קרובות לשער קודם
+        per = round(cap * b["per_trade_pct"] / 100, 2)
+        for e in cands:
+            if len(active) >= b["max_positions"]:
+                break
+            amt = min(per, cash_of(orders, cap))
+            if amt < 100:
+                break
+            above = e["entry"] > e["price"] * 1.001
+            orders.append({"id": st["next_id"], "owner": "בוט", "ticker": e["ticker"], "status": "pending",
+                           "side": "above" if above else "below", "entry": e["entry"],
+                           "target": e["targetPrice"], "stop": e["stopLoss"], "amount": round(amt, 2),
+                           "created_ts": time.time(), "trail": True, "score": e["weightedScore"],
+                           "created_at": stamp()})
+            st["next_id"] += 1
+            active.add(e["ticker"])
+            EV.append(f"📌 [בוט] <b>{e['ticker']}</b> ממתינה לשער ${e['entry']:.2f} (עכשיו ${e['price']:.2f}) | יעד ${e['targetPrice']:.2f}")
+
+    done = [o for o in orders if o["status"] == "closed"][-200:]
+    st["orders"] = [o for o in orders if o["status"] != "closed"] + done
+    st["summary"] = summarize(st["orders"], cap, ev)
+    jsave(BOT, st)
+
+
+def manual_step(ev):
+    mo = jload(MORD, {"capital": 10000, "orders": []})
+    ms = jload(MST, {"orders": {}})
+    cap, rt = float(mo.get("capital", 10000)), ms["orders"]
+
+    for it in mo["orders"]:
+        k, t = str(it["id"]), str(it["ticker"]).upper()
+        r = rt.get(k)
+        if it.get("cancel"):
+            if r and r["status"] == "pending":
+                r["status"] = "cancelled"
+            continue
+        if not r:
+            fb = float(it["entry"])
+            ts = float(it.get("created_ts") or time.time())
+            above = float(it["entry"]) > price_at(t, ts, ev, fb) * 1.0005
+            r = rt[k] = {"id": it["id"], "owner": "ידני", "ticker": t, "status": "pending",
+                         "side": "above" if above else "below", "entry": float(it["entry"]),
+                         "amount": float(it["amount"]), "created_ts": ts, "created_at": stamp()}
+            if float(it["amount"]) > cash_of(list(rt.values()), cap) + float(it["amount"]):
+                r.update(status="rejected", reason="אין מספיק מזומן")
+        if r["status"] in ("pending", "open"):
+            r["target"] = float(it["target"])
+            r["stop"] = float(it["stop"]) if it.get("stop") else 0
+    for it in mo["orders"]:
+        r = rt.get(str(it["id"]))
+        if not r or r["status"] not in ("pending", "open"):
+            continue
+        advance(r)
+        if r["status"] == "open" and it.get("sell_now"):
+            close(r, price_of(r["ticker"], ev, r["fill"]), "מכירה ידנית")
+    ms["orders"] = {k: v for k, v in rt.items() if v["status"] != "cancelled"}
+    ms["summary"] = summarize(list(ms["orders"].values()), cap, ev)
+    jsave(MST, ms)
+
+
+def main():
+    cfg = load_cfg()
+    tp = pct_target(cfg)
+    manual = [t.strip().upper() for t in os.getenv("INPUT_TICKERS", "").split(",") if t.strip()]
+    if manual:  # סריקה ידנית לפי יעד הרווח שהוגדר - קובץ נפרד, לא דורס את הסורק האוטומטי
+        res = sorted(evaluate(list(dict.fromkeys(manual)), tp), key=lambda x: -x["weightedScore"])
+        jsave(MSCAN, {"updatedAt": stamp(), "targetPct": round(tp * 100, 1), "results": res})
+        return
+
+    botst, mord, mst = jload(BOT, {}), jload(MORD, {"orders": []}), jload(MST, {"orders": {}})
+    act = {o["ticker"] for o in botst.get("orders", []) if o.get("status") in ("pending", "open")}
+    for it in mord["orders"]:
+        r = mst["orders"].get(str(it["id"]))
+        if not it.get("cancel") and not (r and r["status"] in ("closed", "rejected", "cancelled")):
+            act.add(str(it["ticker"]).upper())
+
+    watch = list(dict.fromkeys(cfg["watchlist"] + sc.get_watchlist_tickers()))
+    batch, _ = sc.get_scan_tickers(watch)
+    evaluated = evaluate(list(dict.fromkeys(batch + sorted(act))), tp)  # תמיד כולל מניות עם פוזיציה/פקודה
+    ev = {e["ticker"]: e for e in evaluated}
+
+    old = jload(SCAN, {}).get("results", [])
+    prev_near = {r["ticker"] for r in old if r.get("nearEntry")}
+    now = time.time()
+    merged = {r["ticker"]: r for r in old if now - r.get("scannedTs", 0) < 8 * 3600}  # מצטבר 8 שעות
+    for e in evaluated:
+        e["scannedTs"], e["scannedAt"] = now, stamp()
+        e["nearEntry"] = e["gateVerdict"] in (OK, BRK) and abs(e["deltaToEntryPct"]) <= 2.0
+        merged[e["ticker"]] = e
+    results = sorted(merged.values(), key=lambda x: -x["weightedScore"])
+    jsave(SCAN, {"updatedAt": stamp(), "targetPct": round(tp * 100, 1), "mode": "auto",
+                 "scannedCount": len(results), "results": results})
+
+    bot_step(cfg, ev, evaluated)
+    manual_step(ev)
+
+    near_new = [e for e in evaluated if e["nearEntry"] and e["ticker"] not in prev_near
+                and e["weightedScore"] >= sc.MIN_SCORE_TO_ALERT]
+    if EV or near_new:
+        lines = ["<b>עדכון תיקים</b>"] + EV[:10]
+        lines += [f"🔔 קרובה לכניסה: <b>{e['ticker']}</b> ${e['price']:.2f} → כניסה ${e['entry']:.2f} | "
+                  f"יעד ${e['targetPrice']:.2f} (+{e['targetPct']}%) | ציון {e['scorePct']}%" for e in near_new[:5]]
+        sc.send_telegram_message("\n".join(lines))
+
+
+if __name__ == "__main__":
+    main()
