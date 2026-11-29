@@ -1,535 +1,173 @@
 {
-  "updatedAt": "2026-11-28 01:47 UTC",
-  "source": "Yahoo Finance + SEC EDGAR (13F / Form 4) + News RSS",
-  "mode": "auto",
+  "updatedAt": "29/11 21:01 UTC",
   "targetPct": 6.0,
-  "scannedCount": 23,
-  "scannedTickers": [
-    "NVDA",
-    "AAPL",
-    "PLTR",
-    "TSLA",
-    "DLEKG.TA",
-    "RIVN",
-    "LCID",
-    "NIO",
-    "LI",
-    "XPEV",
-    "F",
-    "GM",
-    "LLY",
-    "UNH",
-    "JNJ",
-    "XOM",
-    "CVX",
-    "OXY",
-    "SLB",
-    "BA",
-    "CAT",
-    "DE",
-    "GE"
-  ],
+  "mode": "auto",
+  "scannedCount": 22,
   "results": [
     {
-      "ticker": "AAPL",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (6 מול 2)",
-        "posHits": 6,
-        "negHits": 2,
-        "items": [
-          {
-            "title": "Apple gains smartphone share as memory crunch squeezes budget Android phones",
-            "link": "https://finance.yahoo.com/technology/article/apple-gains-smartphone-share-as-memory-crunch-squeezes-budget-android-phones-134124966.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 13:41:24 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Apple Is Beating the Rest of the \"Magnificent Seven\" in 2026. Can It Do It Again in 2027?",
-            "link": "https://www.fool.com/investing/2026/11/27/apple-is-beating-the-rest-of-the-magnificent-seven-in-2026-can-it-do-it-again-in-2027/?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 01:19:10 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.",
-            "link": "https://www.fool.com/investing/2026/11/27/vanguard-s-growth-etf-has-3-stocks-making-up-more-than-a-third-of-it-only-1-has-held-up-in-the-tech-sell-off/?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 01:09:02 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "OpenAI says a spy handed Apple secret plans for AI devices that could 'outcompete' the iPhone maker on its 'own turf'",
-            "link": "https://finance.yahoo.com/technology/ai/articles/openai-says-spy-handed-apple-010000370.html?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 01:00:00 +0000",
-            "tone": "NEGATIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0000320193",
-        "recentFilingsCount": 1008,
-        "recentForm4Count": 35,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "Live Oak Investment Partners  (CIK 0001822262) (2024-11-05)",
-          "Live Oak Investment Partners  (CIK 0001822262) (2024-07-16)",
-          "Live Oak Investment Partners  (CIK 0001822262) (2023-05-03)",
-          "Live Oak Investment Partners  (CIK 0001822262) (2023-10-31)"
-        ],
-        "summaryHe": "35 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
-      },
-      "price": 355.58,
-      "changePct": 0.43,
-      "bullCount": 58,
-      "bearCount": 0,
-      "scorePct": 93.0,
-      "weightedScore": 0.93,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 2.18 | יעד אנליסטים: $345.63",
-      "institutionalSummary": "35 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
-      "checksSummary": {
-        "total": 66,
-        "passed": 58,
-        "warned": 7,
-        "failed": 0
-      },
-      "breakoutLevel": 361.41,
-      "supportLevel": 348.96,
-      "entry": 351.97,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $351.97)",
-      "deltaToEntryPct": -1.02,
-      "stopLoss": 346.17,
-      "stopPct": 1.6,
-      "targetPrice": 373.09,
-      "targetPct": 6.0,
-      "recommendedExit": 373.09,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $373.09 | סטופ $346.17",
-      "rrRatio": 3.64,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      }
-    },
-    {
-      "ticker": "LLY",
+      "ticker": "ROKU",
       "news": {
         "count": 6,
         "tone": "MIXED",
         "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 0,
+        "posHits": 3,
+        "negHits": 2,
         "items": [
           {
-            "title": "Biotech Dealmaker: Sanofi’s $41B Insmed Buyout Anchors Holiday Week As Lilly Continues Buying Spree",
-            "link": "https://stocktwits.com/news-articles/markets/equity/stocktwits-biotech-dealmaker-sanofi-s-41-b-insmed-buyout-anchors-holiday-week-as-lilly-continues-buying-spree/cNRRKt6R9Vk?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 00:10:23 +0000",
+            "title": "Fox (FOXA) Closes Its Roku Deal And Gives Anthony Wood A Digital Role",
+            "link": "https://finance.yahoo.com/media-advertising/articles/fox-foxa-closes-roku-deal-151616618.html?.tsrc=rss",
+            "published": "Fri, 20 Nov 2026 15:16:16 +0000",
             "tone": "POSITIVE"
           },
           {
-            "title": "What Is The Biggest Threat To Eli Lilly Stock?",
-            "link": "https://www.trefis.com/stock/lly/articles/629360/what-is-the-biggest-threat-to-eli-lilly-stock/2026-11-27?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 19:26:03 +0000",
+            "title": "Newsmax Is Suing to Break Up Fox’s $22 Billion Roku Deal",
+            "link": "https://247wallst.com/investing/2026/11/19/newsmax-is-suing-to-break-up-foxs-22-billion-roku-deal/?.tsrc=rss",
+            "published": "Thu, 19 Nov 2026 17:22:51 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Newsmax sues Fox to block $22 billion Roku acquisition",
+            "link": "https://finance.yahoo.com/media-advertising/articles/newsmax-sues-fox-block-22-185254090.html?.tsrc=rss",
+            "published": "Wed, 18 Nov 2026 18:52:54 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Mental Health Clinical Trials - Global Strategic Business Report 2026: Capitalize on the $5.2 Billion Market with IQVIA, ICON, Eli Lilly, and COMPASS Pathways",
-            "link": "https://finance.yahoo.com/healthcare/articles/mental-health-clinical-trials-global-144200503.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 14:42:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Prediction: Eli Lilly’s $92 Billion Revenue Outlook Could Be Just the Beginning",
-            "link": "https://247wallst.com/investing/2026/11/27/prediction-eli-lillys-92-billion-revenue-outlook-could-be-just-the-beginning/?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 13:03:42 +0000",
-            "tone": "NEUTRAL"
+            "title": "Magnite Targets Global Markets and Live Sports After 39% CTV Growth",
+            "link": "https://www.marketbeat.com/instant-alerts/event-magnite-targets-global-markets-and-live-sports-after-39-ctv-growth-2026-11-22/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+            "published": "Sun, 22 Nov 2026 09:12:13 +0000",
+            "tone": "POSITIVE"
           }
         ]
       },
       "sec": {
         "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0000059478",
-        "recentFilingsCount": 1002,
-        "recentForm4Count": 40,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "RBO & CO LLC  (CIK 0001162827) (2006-05-04)",
-          "1838 INVESTMENT ADVISORS, LP  (CIK 0001077487) (2005-07-20)",
-          "RBO & CO LLC  (CIK 0001162827) (2005-11-14)",
-          "RBO & CO LLC  (CIK 0001162827) (2008-05-08)"
-        ],
-        "summaryHe": "40 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "price": 1392.22,
-      "changePct": -1.09,
-      "bullCount": 55,
+      "price": 160.52,
+      "changePct": 0.09,
+      "bullCount": 56,
       "bearCount": 0,
-      "scorePct": 90.0,
-      "weightedScore": 0.9,
+      "scorePct": 92.8,
+      "weightedScore": 0.928,
       "gateVerdict": "מאושר לכניסה",
       "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.65 | יעד אנליסטים: $1479.37",
-      "institutionalSummary": "40 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
+      "analystSummary": "אין פיד אנליסטים חינמי מלא (מומלץ לאמת ידנית)",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 55,
-        "warned": 10,
+        "passed": 56,
+        "warned": 7,
         "failed": 0
       },
-      "breakoutLevel": 1460.27,
-      "supportLevel": 1373.23,
-      "entry": 1374.21,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $1374.21)",
-      "deltaToEntryPct": -1.29,
-      "stopLoss": 1357.72,
+      "breakoutLevel": 162.64,
+      "supportLevel": 158.82,
+      "entry": 159.25,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $159.25)",
+      "deltaToEntryPct": -0.79,
+      "stopLoss": 157.34,
       "stopPct": 1.2,
-      "targetPrice": 1460.27,
-      "targetPct": 6.3,
-      "recommendedExit": 1460.27,
+      "targetPrice": 168.81,
+      "targetPct": 6.0,
+      "recommendedExit": 168.81,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $1460.27 | סטופ $1357.72",
-      "rrRatio": 5.22,
+      "exitReason": "יעד $168.81 | סטופ $157.34",
+      "rrRatio": 5.01,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
-      }
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
     },
     {
-      "ticker": "JNJ",
+      "ticker": "V",
       "news": {
         "count": 6,
         "tone": "MIXED",
         "summaryHe": "ידיעות מעורבות (6 כותרות)",
         "posHits": 2,
-        "negHits": 2,
-        "items": [
-          {
-            "title": "Sector Update: Healthcare Stocks Edge Higher Friday Afternoon",
-            "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-edge-higher-171948753.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 17:19:48 +0000",
-            "tone": "NEGATIVE"
-          },
-          {
-            "title": "Veterinary Robotic Surgery Enablers Market Report 2026 | Capitalize on $2.09B AI Surgery Demand by 2030 with Johnson & Johnson, Medtronic, CMR Surgical and R2 Surgical",
-            "link": "https://finance.yahoo.com/healthcare/articles/veterinary-robotic-surgery-enablers-market-144100941.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 14:41:00 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "The Nasdaq Composite Is in a Correction, but These 3 Dividend Stocks Are Near 52-Week Highs. Here's Why They're Still Worth Buying Right Now.",
-            "link": "https://www.fool.com/investing/2026/11/26/the-nasdaq-composite-is-in-a-correction-but-these-3-dividend-stocks-are-near-52-week-highs-here-s-why-they-re-still-worth-buying-right-now/?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 21:33:02 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "The Buffett Indicator Is Flashing Red. These 2 Dividend Stocks Could Be Safe Havens.",
-            "link": "https://www.fool.com/investing/2026/11/26/the-buffett-indicator-is-flashing-red-these-2-dividend-stocks-could-be-safe-havens/?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 19:25:02 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0000200406",
-        "recentFilingsCount": 1000,
-        "recentForm4Count": 29,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "SELECT EQUITY GROUP INC  (CIK 0001126116) (2011-02-15)",
-          "SELECT EQUITY GROUP INC  (CIK 0001126116) (2011-02-14)",
-          "ORG Partners LLC  (CIK 0001979372) (2023-11-03)",
-          "Tamarack Advisers, LP  (CIK 0001661462) (2021-02-10)"
-        ],
-        "summaryHe": "29 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
-      },
-      "price": 273.94,
-      "changePct": -0.91,
-      "bullCount": 54,
-      "bearCount": 0,
-      "scorePct": 89.8,
-      "weightedScore": 0.898,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 2.00 | יעד אנליסטים: $279.85",
-      "institutionalSummary": "29 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
-      "checksSummary": {
-        "total": 66,
-        "passed": 54,
-        "warned": 10,
-        "failed": 0
-      },
-      "breakoutLevel": 285.57,
-      "supportLevel": 272.52,
-      "entry": 272.52,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $272.52)",
-      "deltaToEntryPct": -0.52,
-      "stopLoss": 261.62,
-      "stopPct": 4.0,
-      "targetPrice": 288.87,
-      "targetPct": 6.0,
-      "recommendedExit": 288.87,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $288.87 | סטופ $261.62",
-      "rrRatio": 1.5,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      }
-    },
-    {
-      "ticker": "GE",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
         "negHits": 1,
         "items": [
           {
-            "title": "GE vs. NOC: Which Aerospace & Defense Stock Should You Invest in Now?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/ge-vs-noc-aerospace-defense-141400010.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 14:14:00 +0000",
+            "title": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
+            "link": "https://www.fool.com/investing/2026/11/28/4-dividend-stocks-to-buy-after-their-2026-raises-including-1-that-yields-nearly-17/?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 03:27:02 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Billionaire Chris Hohn’s TCI Has 30% of Its $49.6 Billion Stock Portfolio in GE Aerospace",
-            "link": "https://247wallst.com/investing/2026/11/26/billionaire-chris-hohns-tci-has-30-of-its-49-6-billion-stock-portfolio-in-ge-aerospace/?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 20:46:58 +0000",
+            "title": "Billionaire Andreas Halvorsen’s Viking Opened an $818 Million Mastercard Stake While Cutting Its Visa Shares 32.6%",
+            "link": "https://247wallst.com/investing/2026/11/27/billionaire-andreas-halvorsens-viking-opened-an-818-million-mastercard-stake-while-cutting-its-visa-shares-32-6/?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 21:59:30 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Billionaire Nelson Peltz’s Trian Has Nearly Half of Its $2.6 Billion Stock Portfolio in GE Aerospace",
-            "link": "https://247wallst.com/investing/2026/11/26/billionaire-nelson-peltzs-trian-has-nearly-half-of-its-2-6-billion-stock-portfolio-in-ge-aerospace/?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 17:09:54 +0000",
+            "title": "What Is The One Risk Facing Visa Stock Now?",
+            "link": "https://www.trefis.com/stock/v/articles/629359/what-is-the-one-risk-facing-visa-stock-now/2026-11-27?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 19:41:46 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "GE Wins Deal From Malaysia Aviation Group to Supply GEnx Engines",
-            "link": "https://finance.yahoo.com/technology/articles/ge-wins-deal-malaysia-aviation-131100040.html?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 13:11:00 +0000",
-            "tone": "POSITIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0000040545",
-        "recentFilingsCount": 1000,
-        "recentForm4Count": 29,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "Rokos Capital Management LLP  (CIK 0001666335) (2026-08-14)",
-          "CTC Fund Management LLC  (CIK 0001388549) (2012-08-13)",
-          "Auto-Owners Insurance Co  (CIK 0001964189) (2026-10-15)",
-          "CTC Fund Management LLC  (CIK 0001388549) (2012-08-14)"
-        ],
-        "summaryHe": "29 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
-      },
-      "price": 316.98,
-      "changePct": -0.33,
-      "bullCount": 51,
-      "bearCount": 0,
-      "scorePct": 86.0,
-      "weightedScore": 0.86,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $343.24 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.52 | יעד אנליסטים: $378.43",
-      "institutionalSummary": "29 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
-      "checksSummary": {
-        "total": 66,
-        "passed": 51,
-        "warned": 14,
-        "failed": 0
-      },
-      "breakoutLevel": 343.24,
-      "supportLevel": 307.38,
-      "entry": 343.24,
-      "entryType": "קנייה רק בפריצת $343.24",
-      "deltaToEntryPct": 8.28,
-      "stopLoss": 309.06,
-      "stopPct": 10.0,
-      "targetPrice": 363.83,
-      "targetPct": 6.0,
-      "recommendedExit": 363.83,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$343.24: יעד $363.83 | סטופ $309.06",
-      "rrRatio": 0.6,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      }
-    },
-    {
-      "ticker": "CVX",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 0,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "What's Going On With Chevron Stock On Friday?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/whats-going-chevron-stock-friday-134421445.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 13:44:21 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Chevron Corporation (CVX) Is a Trending Stock: Facts to Know Before Betting on It",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/chevron-corporation-cvx-trending-stock-130004102.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 13:00:04 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Chevron Stock Leads The Oil Price Shock Theme For Integrated Energy Investors",
-            "link": "https://finance.yahoo.com/energy/articles/chevron-stock-leads-oil-price-110947231.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 11:09:47 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "How Is Chevron’s Stock Performance Compared to Other Oil & Gas Stocks?",
-            "link": "https://www.barchart.com/story/news/9029917/how-is-chevrons-stock-performance-compared-to-other-oil-gas-stocks?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 10:24:53 +0000",
+            "title": "Visa Stock: Is V Outperforming the Financial Sector?",
+            "link": "https://www.barchart.com/story/news/9035667/visa-stock-is-v-outperforming-the-financial-sector?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 17:51:05 +0000",
             "tone": "NEUTRAL"
           }
         ]
       },
       "sec": {
         "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0000093410",
-        "recentFilingsCount": 1000,
-        "recentForm4Count": 30,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "Live Oak Investment Partners  (CIK 0001822262) (2024-11-05)",
-          "Live Oak Investment Partners  (CIK 0001822262) (2024-07-16)",
-          "CTC Fund Management LLC  (CIK 0001388549) (2012-08-14)",
-          "CTC Fund Management LLC  (CIK 0001388549) (2012-08-13)"
-        ],
-        "summaryHe": "30 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "price": 210.95,
-      "changePct": 1.06,
-      "bullCount": 51,
+      "price": 429.56,
+      "changePct": 1.22,
+      "bullCount": 58,
       "bearCount": 1,
-      "scorePct": 85.5,
-      "weightedScore": 0.855,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $219.31 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.62 | יעד אנליסטים: $241.62",
-      "institutionalSummary": "30 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
-      "checksSummary": {
-        "total": 66,
-        "passed": 51,
-        "warned": 13,
-        "failed": 1
-      },
-      "breakoutLevel": 219.31,
-      "supportLevel": 207.19,
-      "entry": 219.31,
-      "entryType": "קנייה רק בפריצת $219.31",
-      "deltaToEntryPct": 3.96,
-      "stopLoss": 205.68,
-      "stopPct": 6.2,
-      "targetPrice": 232.47,
-      "targetPct": 6.0,
-      "recommendedExit": 232.47,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$219.31: יעד $232.47 | סטופ $205.68",
-      "rrRatio": 0.97,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      }
-    },
-    {
-      "ticker": "GM",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 0,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Detroit’s Old Boys network met its match in General Motors' Mary Barra",
-            "link": "https://www.freep.com/story/money/cars/mark-phelan/2026/11/27/detroits-old-boys-network-met-its-match-in-gm-ceo-mary-barra/92853306007/?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 12:02:08 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "GM starts production of the Chevrolet Groove in Egypt",
-            "link": "https://www.just-auto.com/news/gm-starts-production-of-the-chevrolet-groove-in-egypt/?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 17:58:54 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "General Motors Is Up 11% in a Month as the Nasdaq-100 Fell 10%. Is Its Nasdaq Switch Really That Good?",
-            "link": "https://www.tikr.com/blog/general-motors-is-up-11-in-a-month-as-the-nasdaq-100-fell-10-is-its-nasdaq-switch-really-that-good?ref=yahoofinance&tlnk=yf-261126-7326q54f&.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 14:50:28 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "General Motors (GM) Bets On Egypt Assembly And Wider EV Charging Access",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-bets-egypt-101402167.html?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 10:14:02 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0001467858",
-        "recentFilingsCount": 1001,
-        "recentForm4Count": 22,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "True Link Financial Advisors, LLC  (CIK 0001846236) (2021-08-19)",
-          "True Link Financial Advisors, LLC  (CIK 0001846236) (2022-02-01)",
-          "True Link Financial Advisors, LLC  (CIK 0001846236) (2021-10-29)",
-          "DAVIDSON KEMPNER CAPITAL MANAGEMENT LLC  (CIK 0000937617) (2007-08-13)"
-        ],
-        "summaryHe": "22 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
-      },
-      "price": 83.99,
-      "changePct": 2.03,
-      "bullCount": 48,
-      "bearCount": 0,
-      "scorePct": 84.5,
-      "weightedScore": 0.845,
+      "scorePct": 92.5,
+      "weightedScore": 0.925,
       "gateVerdict": "מאושר לכניסה",
       "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.60 | יעד אנליסטים: $101.38",
-      "institutionalSummary": "22 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
+      "analystSummary": "ממוצע המלצות: 1.44 | יעד אנליסטים: $454.10",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 48,
-        "warned": 15,
-        "failed": 0
+        "passed": 58,
+        "warned": 6,
+        "failed": 1
       },
-      "breakoutLevel": 89.36,
-      "supportLevel": 81.89,
-      "entry": 82.74,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $82.74)",
-      "deltaToEntryPct": -1.49,
-      "stopLoss": 81.23,
-      "stopPct": 1.8,
-      "targetPrice": 89.36,
-      "targetPct": 8.0,
-      "recommendedExit": 89.36,
+      "breakoutLevel": 433.14,
+      "supportLevel": 423.02,
+      "entry": 425.5,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $425.50)",
+      "deltaToEntryPct": -0.95,
+      "stopLoss": 419.64,
+      "stopPct": 1.4,
+      "targetPrice": 451.03,
+      "targetPct": 6.0,
+      "recommendedExit": 451.03,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $89.36 | סטופ $81.23",
-      "rrRatio": 4.38,
+      "exitReason": "יעד $451.03 | סטופ $419.64",
+      "rrRatio": 4.36,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
-      }
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
     },
     {
-      "ticker": "PLTR",
+      "ticker": "MA",
       "news": {
         "count": 6,
         "tone": "POSITIVE",
@@ -538,81 +176,160 @@
         "negHits": 0,
         "items": [
           {
-            "title": "Palantir's new military AI deal has a surprising catch",
-            "link": "https://www.thestreet.com/investing/palantirs-new-military-ai-deal-has-a-surprising-catch?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 01:37:00 +0000",
+            "title": "US Fintech Weekly: Payment Networks Rally Into Black Friday As Wedbush Backs Brokerages",
+            "link": "https://stocktwits.com/news-articles/markets/equity/us-fintech-weekly-payment-networks-rally-into-black-friday-as-wedbush-backs-brokerages/cNRRKmjR9Vj?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 00:01:26 +0000",
             "tone": "POSITIVE"
           },
           {
-            "title": "Palantir Stocks Climb 3.72% on $300 Million Poland Defense AI Deal",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stocks-climb-3-72-192323429.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 19:23:23 +0000",
+            "title": "Billionaire Andreas Halvorsen’s Viking Opened an $818 Million Mastercard Stake While Cutting Its Visa Shares 32.6%",
+            "link": "https://247wallst.com/investing/2026/11/27/billionaire-andreas-halvorsens-viking-opened-an-818-million-mastercard-stake-while-cutting-its-visa-shares-32-6/?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 21:59:30 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Is Mastercard Stock Outperforming the Nasdaq?",
+            "link": "https://www.barchart.com/story/news/9027161/is-mastercard-stock-outperforming-the-nasdaq?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 06:03:51 +0000",
             "tone": "POSITIVE"
           },
           {
-            "title": "PLTR Stock Sees Best Week In 4 Months: Palantir Bags Reported $300M Defense Deal With Poland",
-            "link": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-sees-best-week-in-4-months-palantir-bags-reported-300-m-defense-deal-with-poland/cNb6TaWR9Vg?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 18:41:36 +0000",
+            "title": "Mastercard Stocks Rise 1.94% as Payment Networks Gain in AI Selloff Rotation",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stocks-rise-1-94-183721566.html?.tsrc=rss",
+            "published": "Thu, 26 Nov 2026 18:37:21 +0000",
             "tone": "POSITIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "price": 666.96,
+      "changePct": 1.06,
+      "bullCount": 57,
+      "bearCount": 1,
+      "scorePct": 91.5,
+      "weightedScore": 0.915,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.48 | יעד אנליסטים: $722.73",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 57,
+        "warned": 7,
+        "failed": 1
+      },
+      "breakoutLevel": 671.65,
+      "supportLevel": 660.0,
+      "entry": 660.74,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $660.74)",
+      "deltaToEntryPct": -0.93,
+      "stopLoss": 652.81,
+      "stopPct": 1.2,
+      "targetPrice": 700.38,
+      "targetPct": 6.0,
+      "recommendedExit": 700.38,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $700.38 | סטופ $652.81",
+      "rrRatio": 5.0,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
+    },
+    {
+      "ticker": "PYPL",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 0,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "PayPal vs. Remitly: Which Digital Payments Stock Has the Edge?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/paypal-vs-remitly-digital-payments-165200907.html?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 16:52:00 +0000",
+            "tone": "NEUTRAL"
           },
           {
-            "title": "Peter Thiel Takes $122M of Palantir Off the Market",
-            "link": "https://app.moby.co/home/news/news-peter-thiel-takes-122m-of-palantir-off-the-market?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 18:29:33 +0000",
+            "title": "Paypal (PYPL) Up 2.2% Since Last Earnings Report: Can It Continue?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/paypal-pypl-2-2-since-153016651.html?.tsrc=rss",
+            "published": "Thu, 26 Nov 2026 15:30:16 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Small Caps and Blue Chips Outpace Broader Market Through Midweek Session",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/small-caps-blue-chips-outpace-205500309.html?.tsrc=rss",
+            "published": "Wed, 25 Nov 2026 20:55:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Should Leadership Reshuffle Require Action From PayPal (PYPL) Investors?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/leadership-reshuffle-require-action-paypal-191022599.html?.tsrc=rss",
+            "published": "Tue, 24 Nov 2026 19:10:22 +0000",
             "tone": "NEUTRAL"
           }
         ]
       },
       "sec": {
         "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0001321655",
-        "recentFilingsCount": 1000,
-        "recentForm4Count": 33,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "CTC LLC  (CIK 0001445893) (2021-11-16)",
-          "CTC LLC  (CIK 0001445893) (2021-07-20)",
-          "CTC LLC  (CIK 0001445893) (2021-05-07)",
-          "CTC LLC  (CIK 0001445893) (2021-11-16)"
-        ],
-        "summaryHe": "33 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "price": 163.59,
-      "changePct": 1.5,
-      "bullCount": 48,
-      "bearCount": 1,
-      "scorePct": 82.5,
-      "weightedScore": 0.825,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $176.29 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.76 | יעד אנליסטים: $221.93",
-      "institutionalSummary": "33 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
+      "price": 59.14,
+      "changePct": 2.3,
+      "bullCount": 56,
+      "bearCount": 0,
+      "scorePct": 91.0,
+      "weightedScore": 0.91,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 2.98 | יעד אנליסטים: $57.45",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 48,
-        "warned": 16,
-        "failed": 1
+        "passed": 56,
+        "warned": 9,
+        "failed": 0
       },
-      "breakoutLevel": 176.29,
-      "supportLevel": 151.51,
-      "entry": 176.29,
-      "entryType": "קנייה רק בפריצת $176.29",
-      "deltaToEntryPct": 7.76,
-      "stopLoss": 159.5,
-      "stopPct": 9.5,
-      "targetPrice": 192.87,
-      "targetPct": 9.4,
-      "recommendedExit": 192.87,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$176.29: יעד $192.87 | סטופ $159.50",
-      "rrRatio": 0.99,
+      "breakoutLevel": 59.96,
+      "supportLevel": 58.06,
+      "entry": 58.38,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $58.38)",
+      "deltaToEntryPct": -1.29,
+      "stopLoss": 57.6,
+      "stopPct": 1.3,
+      "targetPrice": 61.88,
+      "targetPct": 6.0,
+      "recommendedExit": 61.88,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $61.88 | סטופ $57.60",
+      "rrRatio": 4.49,
       "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      }
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
     },
     {
-      "ticker": "DE",
+      "ticker": "AAPL",
       "news": {
         "count": 6,
         "tone": "POSITIVE",
@@ -621,330 +338,403 @@
         "negHits": 0,
         "items": [
           {
-            "title": "DE Q4 Earnings Call Points to a Gradual Farm Equipment Recovery",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/q4-earnings-call-points-gradual-140000395.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 14:00:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Cathie Wood and 14 Other Big Funds Sold Deere Last Quarter, While 10 Bought. Who’s Right?",
-            "link": "https://www.tikr.com/blog/cathie-wood-and-14-other-big-funds-sold-deere-last-quarter-while-10-bought-whos-right?ref=yahoofinance&tlnk=yf-261126-wmrfhg98&.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 18:16:05 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "CNH Industrial Stock Gains Attention As Deere Lifts Farm Equipment Outlook",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/cnh-industrial-stock-gains-attention-051636359.html?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 05:16:36 +0000",
+            "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+            "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 19:17:00 +0000",
             "tone": "POSITIVE"
           },
           {
-            "title": "DE Stock Ticks Higher Overnight: Deere CEO Sees Agriculture Recovery In 2027 — Brazil And Data Centers Could Add To The Upside",
-            "link": "https://stocktwits.com/news-articles/markets/equity/de-stock-deere-2027-agriculture-recovery-brazil-data-center/cNbxEA2R9Zc?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 02:11:21 +0000",
+            "title": "The Phone Company That Started Building Cars",
+            "link": "https://thehustle.videonest.co/videos/2499230/the-phone-company-that-started-building-cars-_uzgW4yRte?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 15:32:49 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
+            "link": "https://247wallst.com/investing/2026/11/28/apple-just-closed-at-a-record-high-the-700-shares-a-66-year-old-bought-10-years-ago-are-now-worth-1-million-and-pay-him-252-a-month-selling-it-all-at-once-would-cost-183000-in-federal-tax/?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 04:23:00 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "OpenAI Countersues Apple, Saying It Pushed Suppliers to Shun Its Jony Ive Devices. Here’s What’s at Stake",
+            "link": "https://www.tikr.com/blog/openai-countersues-apple-saying-it-pushed-suppliers-to-shun-its-jony-ive-devices-heres-whats-at-stake?ref=yahoofinance&tlnk=yf-261129-3284fwwp&.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 04:12:40 +0000",
             "tone": "NEUTRAL"
           }
         ]
       },
       "sec": {
         "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0000315189",
-        "recentFilingsCount": 1003,
-        "recentForm4Count": 23,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "Rafferty Asset Management, LLC  (CIK 0001389426) (2012-02-14)",
-          "EMERGING MARKETS MANAGEMENT LLC  (CIK 0000935111) (2007-08-09)",
-          "Federation des caisses Desjardins du Quebec  (CIK 0002022297) (2024-05-15)",
-          "EMERGING MARKETS MANAGEMENT LLC  (CIK 0000935111) (2006-08-15)"
-        ],
-        "summaryHe": "23 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "price": 641.02,
-      "changePct": 4.44,
-      "bullCount": 46,
-      "bearCount": 0,
-      "scorePct": 82.5,
-      "weightedScore": 0.825,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $702.40 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.92 | יעד אנליסטים: $699.18",
-      "institutionalSummary": "23 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
-      "checksSummary": {
-        "total": 66,
-        "passed": 46,
-        "warned": 17,
-        "failed": 0
-      },
-      "breakoutLevel": 702.4,
-      "supportLevel": 605.34,
-      "entry": 702.4,
-      "entryType": "קנייה רק בפריצת $702.40",
-      "deltaToEntryPct": 9.58,
-      "stopLoss": 624.99,
-      "stopPct": 11.0,
-      "targetPrice": 746.29,
-      "targetPct": 6.2,
-      "recommendedExit": 746.29,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$702.40: יעד $746.29 | סטופ $624.99",
-      "rrRatio": 0.57,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      }
-    },
-    {
-      "ticker": "LI",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 4,
-        "negHits": 3,
-        "items": [
-          {
-            "title": "Should You Buy, Hold or Sell Li Auto Stock Post Q3 Earnings?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/buy-hold-sell-li-auto-120600293.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 12:06:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Li Auto (LI) Reported 7.2% Delivery Growth In Q3",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/li-auto-li-reported-7-051633790.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 05:16:33 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Li Auto (LI) Scores Double-Digit Gains on Key Achievement",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/li-auto-li-scores-double-060820319.html?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 06:08:20 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Li Auto earnings analysis: questions answered and next catalysts",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/li-auto-earnings-analysis-questions-204432913.html?.tsrc=rss",
-            "published": "Wed, 25 Nov 2026 20:44:32 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0001791706",
-        "recentFilingsCount": 377,
-        "recentForm4Count": 3,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "Li Winifred I  (CIK 0001317264) (2009-04-23)",
-          "Li Winifred I  (CIK 0001317264) (2008-01-25)",
-          "Li Winifred I  (CIK 0001317264) (2008-01-24)",
-          "Li Winifred I  (CIK 0001317264) (2011-08-19)"
-        ],
-        "summaryHe": "3 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
-      },
-      "price": 11.88,
-      "changePct": 11.03,
-      "bullCount": 43,
-      "bearCount": 0,
-      "scorePct": 82.4,
-      "weightedScore": 0.824,
+      "price": 358.54,
+      "changePct": 0.83,
+      "bullCount": 55,
+      "bearCount": 1,
+      "scorePct": 89.5,
+      "weightedScore": 0.895,
       "gateVerdict": "מאושר לכניסה",
       "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 2.40 | יעד אנליסטים: $14.90",
-      "institutionalSummary": "3 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
+      "analystSummary": "ממוצע המלצות: 2.18 | יעד אנליסטים: $345.63",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 43,
-        "warned": 16,
-        "failed": 0
+        "passed": 55,
+        "warned": 9,
+        "failed": 1
       },
-      "breakoutLevel": 12.41,
-      "supportLevel": 11.53,
-      "entry": 11.67,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $11.67)",
-      "deltaToEntryPct": -1.77,
-      "stopLoss": 11.44,
-      "stopPct": 2.0,
-      "targetPrice": 12.41,
-      "targetPct": 6.3,
-      "recommendedExit": 12.41,
+      "breakoutLevel": 362.63,
+      "supportLevel": 355.64,
+      "entry": 355.64,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $355.64)",
+      "deltaToEntryPct": -0.81,
+      "stopLoss": 341.41,
+      "stopPct": 4.0,
+      "targetPrice": 376.98,
+      "targetPct": 6.0,
+      "recommendedExit": 376.98,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $12.41 | סטופ $11.44",
-      "rrRatio": 3.22,
+      "exitReason": "יעד $376.98 | סטופ $341.41",
+      "rrRatio": 1.5,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
-      }
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
     },
     {
-      "ticker": "XOM",
+      "ticker": "DIS",
       "news": {
         "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 2,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (3 מול 1)",
+        "posHits": 3,
         "negHits": 1,
         "items": [
           {
-            "title": "How Is ExxonMobil’s Stock Performance Compared to Other Oil & Gas Stocks",
-            "link": "https://www.barchart.com/story/news/9035874/how-is-exxonmobils-stock-performance-compared-to-other-oil-gas-stocks?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 18:09:50 +0000",
+            "title": "Here's Where Most of Disney's 2026 Profit Growth Came From (Supporting a 33% Dividend Increase This Year)",
+            "link": "https://www.fool.com/investing/2026/11/29/heres-where-most-of-disneys-2026-profit-growth-came-from-supporting-a-33-dividend-increase-this-year/?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 19:43:02 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Disney Just Raised Its Dividend 33%. Here’s How Many Shares It Now Takes to Cover Your Disney+ Subscription.",
+            "link": "https://www.fool.com/investing/2026/11/29/disney-just-raised-its-dividend-33-here-s-how-many-shares-it-now-takes-to-cover-your-disney-subscription/?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 13:28:02 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "XOM Boosts Angola Prospects With Kizomba Redevelopment & New Discovery",
-            "link": "https://finance.yahoo.com/energy/articles/xom-boosts-angola-prospects-kizomba-171600732.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 17:16:00 +0000",
+            "title": "In 1951, Walt Disney Hired ‘the Real-Life Mary Poppins’ as His Housekeeper and Gave Her Disney Stock Every Christmas. She Never Sold a Share and Left More Than $9 Million",
+            "link": "https://247wallst.com/investing/2026/11/28/in-1951-walt-disney-hired-the-real-life-mary-poppins-as-his-housekeeper-and-gave-her-disney-stock-every-christmas-she-never-sold-a-share-and-left-more-than-9-million/?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 21:52:00 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "ExxonMobil Holdings Corporation (XOM) is Attracting Investor Attention: Here is What You Should Know",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-corporation-xom-attracting-130003011.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 13:00:03 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "ExxonMobil (XOM) Stock Looks Cheap Against Future Cash Flow Estimates",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-xom-stock-looks-cheap-201551703.html?.tsrc=rss",
-            "published": "Wed, 25 Nov 2026 20:15:51 +0000",
+            "title": "Disney’s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding",
+            "link": "https://www.fool.com/investing/2026/11/28/disney-s-beat-expectations-home-depot-s-new-ceo-and-the-defense-company-behind-the-grounding/?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 18:20:02 +0000",
             "tone": "POSITIVE"
           }
         ]
       },
       "sec": {
         "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0002115436",
-        "recentFilingsCount": 54,
-        "recentForm4Count": 11,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "Live Oak Investment Partners  (CIK 0001822262) (2025-02-06)",
-          "INTEGRAL DERIVATIVES, LLC  (CIK 0001451428) (2015-05-20)",
-          "Clifton Group Investment Management Co  (CIK 0001454968) (2013-02-12)",
-          "CTC Fund Management LLC  (CIK 0001388549) (2012-11-08)"
-        ],
-        "summaryHe": "11 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "price": 158.08,
-      "changePct": -0.09,
-      "bullCount": 47,
+      "price": 127.24,
+      "changePct": 1.31,
+      "bullCount": 54,
       "bearCount": 1,
-      "scorePct": 82.2,
-      "weightedScore": 0.822,
+      "scorePct": 89.3,
+      "weightedScore": 0.893,
       "gateVerdict": "מאושר לכניסה",
       "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 2.42 | יעד אנליסטים: $184.18",
-      "institutionalSummary": "11 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
+      "analystSummary": "ממוצע המלצות: 1.56 | יעד אנליסטים: $131.34",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 47,
-        "warned": 16,
+        "passed": 54,
+        "warned": 9,
         "failed": 1
       },
-      "breakoutLevel": 171.49,
-      "supportLevel": 156.83,
-      "entry": 156.83,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $156.83)",
-      "deltaToEntryPct": -0.79,
-      "stopLoss": 150.56,
-      "stopPct": 4.0,
-      "targetPrice": 171.49,
-      "targetPct": 9.3,
-      "recommendedExit": 171.49,
+      "breakoutLevel": 131.44,
+      "supportLevel": 125.45,
+      "entry": 125.76,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $125.76)",
+      "deltaToEntryPct": -1.16,
+      "stopLoss": 124.25,
+      "stopPct": 1.2,
+      "targetPrice": 133.31,
+      "targetPct": 6.0,
+      "recommendedExit": 133.31,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $171.49 | סטופ $150.56",
-      "rrRatio": 2.34,
+      "exitReason": "יעד $133.31 | סטופ $124.25",
+      "rrRatio": 5.0,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
-      }
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
+    },
+    {
+      "ticker": "MCD",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 0,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "How Many Shares of Starbucks, Darden or McDonald’s Pay $1,000 a Month in Dividends?",
+            "link": "https://www.tikr.com/blog/how-many-shares-of-starbucks-darden-or-mcdonalds-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-f6p6vp97&.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 11:21:24 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "McDonald's makes key menu pricing changes",
+            "link": "https://www.thestreet.com/restaurants/mcdonalds-adds-a-new-value-deal-and-gives-customers-something-for-free?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 16:07:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Can McDonald's (MCD) Command A Premium Despite Its Costly Makeover Plan?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-command-premium-despite-140936937.html?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 14:09:36 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "McDonald’s Joined the Dividend Kings in September, but These 4 Have Been Kings for Decades",
+            "link": "https://247wallst.com/investing/2026/11/27/mcdonalds-joined-the-dividend-kings-in-september-but-these-4-have-been-kings-for-decades/?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 14:03:58 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "price": 282.62,
+      "changePct": -0.31,
+      "bullCount": 50,
+      "bearCount": 0,
+      "scorePct": 86.6,
+      "weightedScore": 0.866,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 2.15 | יעד אנליסטים: $299.00",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 50,
+        "warned": 13,
+        "failed": 0
+      },
+      "breakoutLevel": 288.09,
+      "supportLevel": 281.0,
+      "entry": 281.0,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $281.00)",
+      "deltaToEntryPct": -0.57,
+      "stopLoss": 269.76,
+      "stopPct": 4.0,
+      "targetPrice": 297.86,
+      "targetPct": 6.0,
+      "recommendedExit": 297.86,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $297.86 | סטופ $269.76",
+      "rrRatio": 1.5,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
+    },
+    {
+      "ticker": "TTD",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 1,
+        "negHits": 1,
+        "items": [
+          {
+            "title": "Trade Desk (TTD) Stock May Be 28% Undervalued Despite Kokai Lawsuit Pressure",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/trade-desk-ttd-stock-may-010855591.html?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 01:08:55 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "Snap vs. The Trade Desk: Which Stock Is a Better Buy for 2027?",
+            "link": "https://www.fool.com/coverage/better-buy/2026/11/27/snap-vs-the-trade-desk-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 17:52:35 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "The Trade Desk's 2027 Outlook: Poised for a Rebound After a Rough 2026",
+            "link": "https://www.fool.com/coverage/moneyball/2026/11/26/the-trade-desk-s-2027-outlook-poised-for-a-rebound-after-a-rough-2026/?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 01:47:17 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "What Changed At Trade Desk, And What Didn't?",
+            "link": "https://www.trefis.com/stock/ttd/articles/629324/what-changed-at-trade-desk-and-what-didn-t/2026-11-26?.tsrc=rss",
+            "published": "Thu, 26 Nov 2026 15:15:26 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "price": 14.44,
+      "changePct": 2.48,
+      "bullCount": 49,
+      "bearCount": 0,
+      "scorePct": 84.8,
+      "weightedScore": 0.848,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 3.06 | יעד אנליסטים: $15.02",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 49,
+        "warned": 15,
+        "failed": 0
+      },
+      "breakoutLevel": 16.18,
+      "supportLevel": 14.26,
+      "entry": 14.26,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $14.26)",
+      "deltaToEntryPct": -1.25,
+      "stopLoss": 13.69,
+      "stopPct": 4.0,
+      "targetPrice": 16.18,
+      "targetPct": 13.5,
+      "recommendedExit": 16.18,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $16.18 | סטופ $13.69",
+      "rrRatio": 3.37,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
     },
     {
       "ticker": "TSLA",
       "news": {
         "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (2 מול 0)",
-        "posHits": 2,
-        "negHits": 0,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 3,
+        "negHits": 2,
         "items": [
           {
-            "title": "SpaceX, Tesla have had a bumpy 2026 thus far: What to know",
-            "link": "https://finance.yahoo.com/video/spacex-tesla-have-had-a-bumpy-2026-thus-far-what-to-know-145849441.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 14:58:49 +0000",
+            "title": "Samsung Turned Down Musk’s Offer to Finance New Memory Fabs. That’s Good News for Micron",
+            "link": "https://www.tikr.com/blog/samsung-turned-down-musks-offer-to-finance-new-memory-fabs-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-mfxx4jh2&.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 18:58:18 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Zero To Sixty: Tesla Cybercab Fleet Tops 1,000 In Texas, Lucid Starts Fully Driverless Tests And Chinese EV Maker Posts Stronger Margins",
-            "link": "https://stocktwits.com/news-articles/markets/equity/zero-to-sixty-tesla-cybercab-fleet-tops-1-000-in-texas-lucid-starts-fully-driverless-tests-and-chinese-ev-maker-posts-stronger-margins/cNRRKv9R9Vl?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 00:12:27 +0000",
+            "title": "Musk Calls Model Y “the Best-Selling Car on Earth.” In Europe, It Trails Only a Car a Third Its Price",
+            "link": "https://www.tikr.com/blog/musk-calls-model-y-the-best-selling-car-on-earth-in-europe-it-trails-only-a-car-a-third-its-price?ref=yahoofinance&tlnk=yf-261129-57mpmh42&.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 17:59:40 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027)",
+            "link": "https://www.fool.com/investing/2026/11/29/great-news-for-tesla-investors-and-why-its-robotaxi-could-hugely-scale-up-in-2027/?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 13:35:02 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Rivian Soars 18% in a Week, Tesla Up 16%, as Tech Rebounds. Autonomy & AI Day Is Next",
+            "link": "https://www.tikr.com/blog/rivian-soars-18-in-a-week-tesla-up-16-as-tech-rebounds-autonomy-ai-day-is-next?ref=yahoofinance&tlnk=yf-261128-fpwwg537&.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 20:46:49 +0000",
             "tone": "POSITIVE"
-          },
-          {
-            "title": "S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback — VZ, ANT, ADBE, TSLA In Focus",
-            "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-best-week-in-over-a-year-as-ai-optimism-makes-comeback/cNb6EtcR9VK?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 21:29:46 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "TSLA Stock Clocks Best Week In 18 Months: Tesla Reportedly Eyes Buying German Toolmaker Amid Cybercab, Optimus Scaling Plans",
-            "link": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-clocks-best-week-in-18-months-tesla-reportedly-eyes-buying-german-toolmaker-amid-cybercab-optimus-scaling-plans/cNb6PBlR9VL?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 19:55:54 +0000",
-            "tone": "NEUTRAL"
           }
         ]
       },
       "sec": {
         "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0001318605",
-        "recentFilingsCount": 1006,
-        "recentForm4Count": 15,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "JBF Capital, Inc.  (CIK 0001483864) (2018-02-07)",
-          "JBF Capital, Inc.  (CIK 0001483864) (2018-11-13)",
-          "JBF Capital, Inc.  (CIK 0001483864) (2018-05-11)",
-          "JBF Capital, Inc.  (CIK 0001483864) (2026-05-08)"
-        ],
-        "summaryHe": "15 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "price": 380.14,
-      "changePct": -1.18,
-      "bullCount": 45,
+      "price": 400.0,
+      "changePct": 5.22,
+      "bullCount": 46,
       "bearCount": 1,
-      "scorePct": 81.6,
-      "weightedScore": 0.816,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $406.42 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 2.20 | יעד אנליסטים: $419.05",
-      "institutionalSummary": "15 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
+      "scorePct": 82.7,
+      "weightedScore": 0.827,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 2.22 | יעד אנליסטים: $419.05",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 45,
-        "warned": 16,
+        "passed": 46,
+        "warned": 15,
         "failed": 1
       },
       "breakoutLevel": 406.42,
-      "supportLevel": 367.21,
-      "entry": 406.42,
-      "entryType": "קנייה רק בפריצת $406.42",
-      "deltaToEntryPct": 6.91,
-      "stopLoss": 370.64,
-      "stopPct": 8.8,
-      "targetPrice": 442.51,
-      "targetPct": 8.9,
-      "recommendedExit": 442.51,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$406.42: יעד $442.51 | סטופ $370.64",
-      "rrRatio": 1.01,
+      "supportLevel": 384.66,
+      "entry": 392.8,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $392.80)",
+      "deltaToEntryPct": -1.8,
+      "stopLoss": 381.58,
+      "stopPct": 2.9,
+      "targetPrice": 416.37,
+      "targetPct": 6.0,
+      "recommendedExit": 416.37,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $416.37 | סטופ $381.58",
+      "rrRatio": 2.1,
       "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      }
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
     },
     {
-      "ticker": "NVDA",
+      "ticker": "PLTR",
       "news": {
         "count": 6,
         "tone": "POSITIVE",
@@ -953,496 +743,160 @@
         "negHits": 0,
         "items": [
           {
-            "title": "Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Return. History Suggests a $10,000 Investment Today Will Be Worth This Much by Year-End 2027.",
-            "link": "https://www.fool.com/investing/2026/11/27/nvidia-stock-is-still-down-38-from-its-peak-despite-jensen-huang-s-return-history-suggests-a-usd10-000-investment-today-will-be-worth-this-much-by-year-end-2027/?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 01:11:20 +0000",
+            "title": "Palantir Went From Defense Contractor to AI Powerhouse. Here’s What Early Investors Made",
+            "link": "https://247wallst.com/investing/2026/11/29/palantir-went-from-defense-contractor-to-ai-powerhouse-heres-what-early-investors-made/?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 18:32:52 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.",
-            "link": "https://www.fool.com/investing/2026/11/27/vanguard-s-growth-etf-has-3-stocks-making-up-more-than-a-third-of-it-only-1-has-held-up-in-the-tech-sell-off/?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 01:09:02 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "3 Reasons I Might Buy More Nvidia in December",
-            "link": "https://www.fool.com/investing/2026/11/27/3-reasons-i-might-buy-more-nvidia-in-december/?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 00:58:50 +0000",
+            "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
+            "link": "https://www.fool.com/investing/2026/11/28/prediction-palantir-and-nvidia-will-be-worth-this-much-by-year-end-2027-hint-only-1-is-a-buy/?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 14:44:02 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip",
-            "link": "https://www.tikr.com/blog/plot-twist-nvidias-vera-rubin-gets-2-6-5x-gb300s-tokens-per-dollar-amazons-trainium-edge-was-against-the-old-chip?ref=yahoofinance&tlnk=yf-261127-2mxwqf36&.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 23:23:55 +0000",
+            "title": "Palantir Technologies (PLTR) Signed A Poland Defense Software Agreement",
+            "link": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-signed-poland-020938771.html?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 02:09:38 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Palantir's new military AI deal has a surprising catch",
+            "link": "https://www.thestreet.com/investing/palantirs-new-military-ai-deal-has-a-surprising-catch?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 01:37:00 +0000",
             "tone": "POSITIVE"
           }
         ]
       },
       "sec": {
         "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0001045810",
-        "recentFilingsCount": 1005,
-        "recentForm4Count": 35,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "Belvedere Trading LLC  (CIK 0001632341) (2024-11-01)",
-          "Live Oak Investment Partners  (CIK 0001822262) (2024-11-05)",
-          "Live Oak Investment Partners  (CIK 0001822262) (2025-02-06)",
-          "Belvedere Trading LLC  (CIK 0001632341) (2024-08-09)"
-        ],
-        "summaryHe": "35 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "price": 149.3,
-      "changePct": -3.91,
-      "bullCount": 47,
-      "bearCount": 1,
-      "scorePct": 81.5,
-      "weightedScore": 0.815,
+      "price": 172.17,
+      "changePct": 5.24,
+      "bullCount": 48,
+      "bearCount": 2,
+      "scorePct": 81.9,
+      "weightedScore": 0.819,
       "gateVerdict": "לא להיכנס",
-      "waitInstruction": "לא להיכנס — להמתין שירד לשער $144.82 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.67 | יעד אנליסטים: $242.43",
-      "institutionalSummary": "35 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
+      "waitInstruction": "לא להיכנס — להמתין שירד לשער $169.27 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.76 | יעד אנליסטים: $221.93",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 47,
-        "warned": 17,
-        "failed": 1
+        "passed": 48,
+        "warned": 15,
+        "failed": 2
       },
-      "breakoutLevel": 178.43,
-      "supportLevel": 141.17,
-      "entry": 144.82,
-      "entryType": "להמתין שירד לשער $144.82 ואז להיכנס",
-      "deltaToEntryPct": -3.0,
-      "stopLoss": 139.03,
+      "breakoutLevel": 173.92,
+      "supportLevel": 169.27,
+      "entry": 169.27,
+      "entryType": "להמתין שירד לשער $169.27 ואז להיכנס",
+      "deltaToEntryPct": -1.68,
+      "stopLoss": 162.5,
       "stopPct": 4.0,
-      "targetPrice": 153.51,
+      "targetPrice": 179.43,
       "targetPct": 6.0,
-      "recommendedExit": 153.51,
+      "recommendedExit": 179.43,
       "exitAction": "המתן לשער כניסה",
-      "exitReason": "בכניסה ב-$144.82: יעד $153.51 | סטופ $139.03",
+      "exitReason": "בכניסה ב-$169.27: יעד $179.43 | סטופ $162.50",
       "rrRatio": 1.5,
       "sentiment": {
         "code": "BEARISH",
         "label": "דובי/המתנה"
-      }
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": false
     },
     {
-      "ticker": "OXY",
+      "ticker": "BAC",
       "news": {
         "count": 6,
         "tone": "MIXED",
         "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 0,
+        "posHits": 1,
         "negHits": 0,
         "items": [
           {
-            "title": "Occidental Petroleum Corporation (OXY) is Attracting Investor Attention: Here is What You Should Know",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/occidental-petroleum-corporation-oxy-attracting-130002494.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 13:00:02 +0000",
+            "title": "Bank of America resets 2027 S&P 500 target after market pullback",
+            "link": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-2027-sp-500-target-after-market-pullback?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 03:33:00 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Berkshire Cut Chevron By About a Third This Year and Kept Occidental. What Does That Say About Oil Prices?",
-            "link": "https://www.fool.com/investing/2026/11/27/berkshire-cut-chevron-by-about-a-third-this-year-a/?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 08:50:00 +0000",
+            "title": "How Many Shares of Wells Fargo or Bank of America Pay $1,000 a Month in Dividends?",
+            "link": "https://www.tikr.com/blog/how-many-shares-of-wells-fargo-or-bank-of-america-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-gg46g2gj&.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 16:20:21 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Are Oils-Energy Stocks Lagging  Occidental Petroleum (OXY) This Year?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/oils-energy-stocks-lagging-occidental-134004334.html?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 13:40:04 +0000",
+            "title": "Here is BofA’s 2027 outlook for the U.S. economy",
+            "link": "https://finance.yahoo.com/economy/articles/bofa-2027-outlook-u-economy-143223527.html?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 14:32:23 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Zacks.com featured highlights include NVIDIA, Avnet, Arrow Electronics, ACCO Brands and Occidental Petroleum",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-nvidia-160700743.html?.tsrc=rss",
-            "published": "Wed, 25 Nov 2026 16:07:00 +0000",
+            "title": "5 Best Tech Stocks to Buy for 2027 According to Hedge Funds",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-tech-stocks-buy-030856400.html?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 21:28:56 +0000",
             "tone": "NEUTRAL"
           }
         ]
       },
       "sec": {
         "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0000797468",
-        "recentFilingsCount": 1000,
-        "recentForm4Count": 32,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "DAVIDSON KEMPNER CAPITAL MANAGEMENT LLC  (CIK 0000937617) (2006-02-14)",
-          "DAVIDSON KEMPNER CAPITAL MANAGEMENT LLC  (CIK 0000937617) (2005-11-14)",
-          "DAVIDSON KEMPNER CAPITAL MANAGEMENT LLC  (CIK 0000937617) (2005-05-13)",
-          "DAVIDSON KEMPNER CAPITAL MANAGEMENT LLC  (CIK 0000937617) (2005-08-12)"
-        ],
-        "summaryHe": "32 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "price": 53.95,
-      "changePct": 1.07,
-      "bullCount": 47,
+      "price": 49.07,
+      "changePct": 1.09,
+      "bullCount": 43,
       "bearCount": 1,
-      "scorePct": 81.5,
-      "weightedScore": 0.815,
+      "scorePct": 81.8,
+      "weightedScore": 0.818,
       "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $59.33 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 2.25 | יעד אנליסטים: $70.63",
-      "institutionalSummary": "32 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $51.31 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.48 | יעד אנליסטים: $62.48",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 47,
-        "warned": 17,
+        "passed": 43,
+        "warned": 15,
         "failed": 1
       },
-      "breakoutLevel": 59.33,
-      "supportLevel": 52.96,
-      "entry": 59.33,
-      "entryType": "קנייה רק בפריצת $59.33",
-      "deltaToEntryPct": 9.97,
-      "stopLoss": 52.6,
-      "stopPct": 11.3,
-      "targetPrice": 62.89,
+      "breakoutLevel": 51.31,
+      "supportLevel": 46.88,
+      "entry": 51.31,
+      "entryType": "קנייה רק בפריצת $51.31",
+      "deltaToEntryPct": 4.56,
+      "stopLoss": 47.84,
+      "stopPct": 6.8,
+      "targetPrice": 54.39,
       "targetPct": 6.0,
-      "recommendedExit": 62.89,
+      "recommendedExit": 54.39,
       "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$59.33: יעד $62.89 | סטופ $52.60",
-      "rrRatio": 0.53,
+      "exitReason": "לאחר פריצה ב-$51.31: יעד $54.39 | סטופ $47.84",
+      "rrRatio": 0.89,
       "sentiment": {
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
-      }
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": false
     },
     {
-      "ticker": "CAT",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Caterpillar is quietly making plans for a bigger 2027",
-            "link": "https://www.thestreet.com/investing/stocks/caterpillar-is-quietly-making-plans-for-a-bigger-2027?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 19:47:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Caterpillar (CAT) Stock May Be 44% Below Fair Value Despite AI Sell Off",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-stock-may-44-181003127.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 18:10:03 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "How Record Backlog Will Impact Caterpillar Stock Investors",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/record-backlog-impact-caterpillar-stock-171151286.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 17:11:51 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Here is What to Know Beyond Why Caterpillar Inc. (CAT) is a Trending Stock",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-caterpillar-inc-130003327.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 13:00:03 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0000018230",
-        "recentFilingsCount": 1001,
-        "recentForm4Count": 40,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "CTC Alternative Strategies, Ltd.  (CIK 0001569550) (2013-05-09)",
-          "REX Advisers, LLC  (CIK 0002016827) (2026-04-16)",
-          "TOURADJI CAPITAL MANAGEMENT, LP  (CIK 0001336657) (2008-11-14)",
-          "TOURADJI CAPITAL MANAGEMENT, LP  (CIK 0001336657) (2008-08-14)"
-        ],
-        "summaryHe": "40 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
-      },
-      "price": 543.69,
-      "changePct": 0.57,
-      "bullCount": 47,
-      "bearCount": 1,
-      "scorePct": 81.5,
-      "weightedScore": 0.815,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $616.64 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.97 | יעד אנליסטים: $807.26",
-      "institutionalSummary": "40 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
-      "checksSummary": {
-        "total": 66,
-        "passed": 47,
-        "warned": 17,
-        "failed": 1
-      },
-      "breakoutLevel": 616.64,
-      "supportLevel": 512.51,
-      "entry": 616.64,
-      "entryType": "קנייה רק בפריצת $616.64",
-      "deltaToEntryPct": 13.42,
-      "stopLoss": 530.1,
-      "stopPct": 14.0,
-      "targetPrice": 668.8,
-      "targetPct": 8.5,
-      "recommendedExit": 668.8,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$616.64: יעד $668.80 | סטופ $530.10",
-      "rrRatio": 0.6,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      }
-    },
-    {
-      "ticker": "XPEV",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "XPeng (XPEV) Unveils Turing AI Architecture And IRON Robot At AI Day",
-            "link": "https://finance.yahoo.com/technology/ai/articles/xpeng-xpev-unveils-turing-ai-161311836.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 16:13:11 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "XPENG Maps Out 2027 Robotaxi Launch and Mass Production of IRON Humanoid Robot",
-            "link": "https://www.marketbeat.com/instant-alerts/event-xpeng-maps-out-2027-robotaxi-launch-and-mass-production-of-iron-humanoid-robot-2026-11-27/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 15:12:39 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "XPeng To Roll Out Five New Models Overseas In 2027, Reiterates Target Of More Than Doubling International Sales Next Year",
-            "link": "https://stocktwits.com/news-articles/markets/equity/xpeng-to-roll-out-five-new-models-overseas-in-2027-reiterates-target-of-more-than-doubling-international-sales-next-year/cNbCtJSR9Nt?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 12:24:53 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "XPENG Accelerates Global Physical AI Expansion at the 2026 Guangzhou International Automobile Exhibition",
-            "link": "https://finance.yahoo.com/technology/ai/articles/xpeng-accelerates-global-physical-ai-072700092.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 07:27:00 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0001810997",
-        "recentFilingsCount": 331,
-        "recentForm4Count": 4,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "BERKSHIRE CAPITAL HOLDINGS INC  (CIK 0001133742) (2021-08-13)",
-          "BERKSHIRE CAPITAL HOLDINGS INC  (CIK 0001133742) (2021-11-12)",
-          "BERKSHIRE CAPITAL HOLDINGS INC  (CIK 0001133742) (2022-11-14)",
-          "BERKSHIRE CAPITAL HOLDINGS INC  (CIK 0001133742) (2022-08-11)"
-        ],
-        "summaryHe": "4 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
-      },
-      "price": 8.99,
-      "changePct": -0.33,
-      "bullCount": 41,
-      "bearCount": 0,
-      "scorePct": 80.9,
-      "weightedScore": 0.809,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $10.23 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.88 | יעד אנליסטים: $15.50",
-      "institutionalSummary": "4 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
-      "checksSummary": {
-        "total": 66,
-        "passed": 41,
-        "warned": 17,
-        "failed": 0
-      },
-      "breakoutLevel": 10.23,
-      "supportLevel": 8.6,
-      "entry": 10.23,
-      "entryType": "קנייה רק בפריצת $10.23",
-      "deltaToEntryPct": 13.79,
-      "stopLoss": 8.77,
-      "stopPct": 14.3,
-      "targetPrice": 11.17,
-      "targetPct": 9.2,
-      "recommendedExit": 11.17,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$10.23: יעד $11.17 | סטופ $8.77",
-      "rrRatio": 0.64,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      }
-    },
-    {
-      "ticker": "SLB",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 0,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "SLB Limited (SLB) is Attracting Investor Attention: Here is What You Should Know",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/slb-limited-slb-attracting-investor-130005400.html?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 13:00:05 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "SLB Stock: Analyst Estimates & Ratings",
-            "link": "https://www.barchart.com/story/news/8849806/slb-stock-analyst-estimates-ratings?.tsrc=rss",
-            "published": "Mon, 16 Nov 2026 07:47:54 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "SLB Limited (SLB) Is a Trending Stock: Facts to Know Before Betting on It",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/slb-limited-slb-trending-stock-130003946.html?.tsrc=rss",
-            "published": "Thu, 12 Nov 2026 13:00:03 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "SLB Selected by Vår Energi for Integrated Drilling Services Offshore Norway",
-            "link": "https://finance.yahoo.com/energy/articles/slb-selected-v-r-energi-125000421.html?.tsrc=rss",
-            "published": "Thu, 12 Nov 2026 12:50:00 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0000087347",
-        "recentFilingsCount": 1002,
-        "recentForm4Count": 20,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "LANSDOWNE PARTNERS (UK) LLP  (CIK 0001608485) (2026-08-14)",
-          "LANSDOWNE PARTNERS (UK) LLP  (CIK 0001608485) (2026-05-14)",
-          "LANSDOWNE PARTNERS (UK) LLP  (CIK 0001608485) (2026-11-13)",
-          "MASTERS CAPITAL MANAGEMENT LLC  (CIK 0001104186) (2026-08-14)"
-        ],
-        "summaryHe": "20 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
-      },
-      "price": 48.52,
-      "changePct": 3.26,
-      "bullCount": 45,
-      "bearCount": 1,
-      "scorePct": 80.9,
-      "weightedScore": 0.809,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $51.95 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.50 | יעד אנליסטים: $62.21",
-      "institutionalSummary": "20 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
-      "checksSummary": {
-        "total": 66,
-        "passed": 45,
-        "warned": 17,
-        "failed": 1
-      },
-      "breakoutLevel": 51.95,
-      "supportLevel": 45.86,
-      "entry": 51.95,
-      "entryType": "קנייה רק בפריצת $51.95",
-      "deltaToEntryPct": 7.07,
-      "stopLoss": 47.31,
-      "stopPct": 8.9,
-      "targetPrice": 55.07,
-      "targetPct": 6.0,
-      "recommendedExit": 55.07,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$51.95: יעד $55.07 | סטופ $47.31",
-      "rrRatio": 0.67,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      }
-    },
-    {
-      "ticker": "BA",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 1,
-        "items": [
-          {
-            "title": "Global Hypersonic Defense Market Report 2026: Trends and Forecast to 2030 | Capitalize on 17.9% CAGR as Lockheed Martin, RTX, Northrop Grumman, and Boeing Scale AI Defense",
-            "link": "https://finance.yahoo.com/technology/articles/global-hypersonic-defense-market-report-144500994.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 14:45:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Global Directed Energy Weapons Market Opportunities and Strategies to 2035 | Capitalize on $57.04 Billion Demand with Lockheed Martin, RTX, Northrop Grumman and Boeing",
-            "link": "https://finance.yahoo.com/technology/articles/global-directed-energy-weapons-market-143000712.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 14:30:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "6 Big Funds Bought Boeing Last Quarter, While 14 Sold. Who’s Right?",
-            "link": "https://www.tikr.com/blog/boeing-stock-big-funds-buying-selling?ref=yahoofinance&tlnk=yf-261127-7wrwwvqq&.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 12:22:18 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "BA, NOC, RTX Secured Billion-Dollar Deals This Week But One Defense Stock Stole The Limelight – A Look At This Week’s Contracts",
-            "link": "https://stocktwits.com/news-articles/markets/equity/ba-noc-rtx-secured-billion-dollar-deals-this-week-but-one-defense-stock-stole-the-limelight-a-look-at-this-week-s-contracts/cNbCpmGR9N8?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 10:44:42 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0000012927",
-        "recentFilingsCount": 1000,
-        "recentForm4Count": 37,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "BAMCO INC /NY/  (CIK 0001017918) (2020-08-14)",
-          "BAMCO INC /NY/  (CIK 0001017918) (2020-11-13)",
-          "BAMCO INC /NY/  (CIK 0001017918) (2021-02-12)",
-          "BAMCO INC /NY/  (CIK 0001017918) (2022-02-14)"
-        ],
-        "summaryHe": "37 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
-      },
-      "price": 164.53,
-      "changePct": 0.57,
-      "bullCount": 42,
-      "bearCount": 0,
-      "scorePct": 80.5,
-      "weightedScore": 0.805,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.39 | יעד אנליסטים: $233.04",
-      "institutionalSummary": "37 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
-      "checksSummary": {
-        "total": 66,
-        "passed": 42,
-        "warned": 18,
-        "failed": 0
-      },
-      "breakoutLevel": 176.04,
-      "supportLevel": 159.55,
-      "entry": 162.18,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $162.18)",
-      "deltaToEntryPct": -1.43,
-      "stopLoss": 158.27,
-      "stopPct": 2.4,
-      "targetPrice": 176.04,
-      "targetPct": 8.5,
-      "recommendedExit": 176.04,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $176.04 | סטופ $158.27",
-      "rrRatio": 3.54,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      }
-    },
-    {
-      "ticker": "F",
+      "ticker": "NVDA",
       "news": {
         "count": 6,
         "tone": "MIXED",
@@ -1451,81 +905,241 @@
         "negHits": 1,
         "items": [
           {
-            "title": "Why Is Ford Motor (F) Down 1.5% Since Last Earnings Report?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/why-ford-motor-f-down-153009787.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 15:30:09 +0000",
+            "title": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week",
+            "link": "https://finance.yahoo.com/technology/article/nvidia-the-openai-crystal-ball-and-a-curiously-strong-us-consumer-what-to-watch-this-week-175846096.html?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 17:58:46 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
+            "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-does.html?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 20:28:16 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "What Jensen Huang's Return Means for Nvidia Investors",
+            "link": "https://www.fool.com/investing/2026/11/29/what-jensen-huang-s-return-means-for-nvidia-investors/?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 20:25:02 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "This Dividend Stock Yields 5% and Trades Near 52-Week Lows. Buy It for 2027 and Beyond.",
-            "link": "https://www.barchart.com/story/news/9025589/this-dividend-stock-yields-5-and-trades-near-52-week-lows-buy-it-for-2027-and-beyond?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 00:30:02 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Ford CEO on Le Mans, New Electric Pickup and Trade Talks",
-            "link": "https://finance.yahoo.com/video/ford-ceo-le-mans-electric-200809913.html?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 20:08:09 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "General Motors Is Up 11% in a Month as the Nasdaq-100 Fell 10%. Is Its Nasdaq Switch Really That Good?",
-            "link": "https://www.tikr.com/blog/general-motors-is-up-11-in-a-month-as-the-nasdaq-100-fell-10-is-its-nasdaq-switch-really-that-good?ref=yahoofinance&tlnk=yf-261126-7326q54f&.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 14:50:28 +0000",
+            "title": "Nvidia Is Back Near $150. Here’s What $1,000 Could Be Worth in 5 Years, and the Price I’d Pay to Buy More.",
+            "link": "https://www.fool.com/investing/2026/11/29/nvidia-is-back-near-usd150-here-s-what-usd1-000-could-be-worth-in-5-years-and-the-price-i-d-pay-to-buy-more/?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 19:35:02 +0000",
             "tone": "NEUTRAL"
           }
         ]
       },
       "sec": {
         "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0000037996",
-        "recentFilingsCount": 1001,
-        "recentForm4Count": 43,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "Salomon & Ludwin, LLC  (CIK 0001766156) (2026-08-07)",
-          "RMB Capital Management, LLC  (CIK 0001332905) (2014-05-12)",
-          "Salomon & Ludwin, LLC  (CIK 0001766156) (2025-07-29)",
-          "ORG Partners LLC  (CIK 0001979372) (2024-05-06)"
-        ],
-        "summaryHe": "43 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "price": 12.17,
-      "changePct": 1.84,
-      "bullCount": 40,
-      "bearCount": 0,
-      "scorePct": 79.1,
-      "weightedScore": 0.791,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 2.29 | יעד אנליסטים: $14.96",
-      "institutionalSummary": "43 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
+      "price": 150.49,
+      "changePct": 0.8,
+      "bullCount": 47,
+      "bearCount": 2,
+      "scorePct": 80.9,
+      "weightedScore": 0.809,
+      "gateVerdict": "לא להיכנס",
+      "waitInstruction": "לא להיכנס — להמתין שירד לשער $145.98 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.67 | יעד אנליסטים: $242.43",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 40,
-        "warned": 19,
-        "failed": 0
+        "passed": 47,
+        "warned": 16,
+        "failed": 2
       },
-      "breakoutLevel": 12.33,
-      "supportLevel": 11.96,
-      "entry": 12.02,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $12.02)",
-      "deltaToEntryPct": -1.23,
-      "stopLoss": 11.86,
-      "stopPct": 1.3,
-      "targetPrice": 12.74,
+      "breakoutLevel": 172.36,
+      "supportLevel": 145.39,
+      "entry": 145.98,
+      "entryType": "להמתין שירד לשער $145.98 ואז להיכנס",
+      "deltaToEntryPct": -3.0,
+      "stopLoss": 140.14,
+      "stopPct": 4.0,
+      "targetPrice": 154.74,
       "targetPct": 6.0,
-      "recommendedExit": 12.74,
+      "recommendedExit": 154.74,
+      "exitAction": "המתן לשער כניסה",
+      "exitReason": "בכניסה ב-$145.98: יעד $154.74 | סטופ $140.14",
+      "rrRatio": 1.5,
+      "sentiment": {
+        "code": "BEARISH",
+        "label": "דובי/המתנה"
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": false
+    },
+    {
+      "ticker": "HOOD",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 0,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Robinhood Is the Real Winner in Musk’s SpaceX Share Gift to “Tens of Millions” of Kids",
+            "link": "https://www.tikr.com/blog/robinhood-is-the-real-winner-in-musks-spacex-share-gift-to-tens-of-millions-of-kids?ref=yahoofinance&tlnk=yf-261129-392grhgf&.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 11:26:57 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Did Prediction Market Push Just Shift Cboe Stock's Investment Narrative?",
+            "link": "https://finance.yahoo.com/markets/options/articles/did-prediction-market-push-just-001259366.html?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 00:12:59 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Robinhood Expands Prediction Markets: A New Revenue Stream Ahead?",
+            "link": "https://finance.yahoo.com/markets/options/articles/robinhood-expands-prediction-markets-revenue-150100851.html?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 15:01:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Has Robinhood's Story Changed For Its Holders?",
+            "link": "https://www.trefis.com/stock/hood/articles/629390/has-robinhood-s-story-changed-for-its-holders/2026-11-27?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 13:00:13 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "price": 67.92,
+      "changePct": 3.25,
+      "bullCount": 43,
+      "bearCount": 1,
+      "scorePct": 80.2,
+      "weightedScore": 0.802,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.67 | יעד אנליסטים: $123.55",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 43,
+        "warned": 17,
+        "failed": 1
+      },
+      "breakoutLevel": 85.1,
+      "supportLevel": 65.52,
+      "entry": 66.7,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $66.70)",
+      "deltaToEntryPct": -1.8,
+      "stopLoss": 65.0,
+      "stopPct": 2.5,
+      "targetPrice": 85.1,
+      "targetPct": 27.6,
+      "recommendedExit": 85.1,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $12.74 | סטופ $11.86",
-      "rrRatio": 4.5,
+      "exitReason": "יעד $85.10 | סטופ $65.00",
+      "rrRatio": 10.82,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
-      }
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
     },
     {
-      "ticker": "UNH",
+      "ticker": "JPM",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 0,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
+            "link": "https://finance.yahoo.com/energy/articles/jpmorgan-barclays-left-failed-cop-140000983.html?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 14:00:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Is JP Morgan Chase & Company Stock Underperforming the S&P 500?",
+            "link": "https://www.barchart.com/story/news/9045410/is-jp-morgan-chase-company-stock-underperforming-the-s-p-500?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 19:20:11 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "JPMorgan Says Bitcoin ‘Capitulation’ Has Been Reached",
+            "link": "https://www.cryptoprowl.com/releases/jpmorgan-says-bitcoin-capitulation-has-been-reached-8098?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 15:01:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "JPMorgan Flags Major Turning Point for AI Stocks",
+            "link": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-flags-major-turning-point-143359163.html?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 14:33:59 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "price": 322.96,
+      "changePct": 1.96,
+      "bullCount": 42,
+      "bearCount": 1,
+      "scorePct": 79.9,
+      "weightedScore": 0.799,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $348.94 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 2.04 | יעד אנליסטים: $373.65",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 42,
+        "warned": 17,
+        "failed": 1
+      },
+      "breakoutLevel": 348.94,
+      "supportLevel": 321.37,
+      "entry": 348.94,
+      "entryType": "קנייה רק בפריצת $348.94",
+      "deltaToEntryPct": 8.04,
+      "stopLoss": 318.16,
+      "stopPct": 8.8,
+      "targetPrice": 369.88,
+      "targetPct": 6.0,
+      "recommendedExit": 369.88,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$348.94: יעד $369.88 | סטופ $318.16",
+      "rrRatio": 0.68,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": false
+    },
+    {
+      "ticker": "GS",
       "news": {
         "count": 6,
         "tone": "MIXED",
@@ -1534,244 +1148,400 @@
         "negHits": 0,
         "items": [
           {
-            "title": "Is UnitedHealth Group Stock Underperforming the S&P 500?",
-            "link": "https://www.barchart.com/story/news/9035771/is-unitedhealth-group-stock-underperforming-the-s-p-500?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 18:00:52 +0000",
+            "title": "Goldman Sachs sends a strong signal on Moderna's 675% run",
+            "link": "https://www.thestreet.com/investing/stocks/mrna-moderna-goldman-sachs-maintains-modernas-12-month-price-target-after-analyst-day?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 19:03:00 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Goldman Sachs flags 25 stocks in the crosshairs of hedge funds",
+            "link": "https://www.thestreet.com/investing/goldman-sachs-most-shorted-sp500-stocks?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 14:03:00 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Down 15% in November, Is It Time to Buy the UnitedHealth Stock Dip?",
-            "link": "https://247wallst.com/investing/2026/11/27/down-15-in-november-is-it-time-to-buy-the-unitedhealth-stock-dip/?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 16:07:26 +0000",
+            "title": "Goldman Sachs just flagged a worrying divide in the market",
+            "link": "https://www.thestreet.com/investing/goldman-sachs-just-flagged-a-worrying-divide-in-the-market?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 00:07:00 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "UnitedHealth Keeps Raising Guidance. Here's What a $10,000 Investment Could Be Worth If the Turnaround Sticks.",
-            "link": "https://www.fool.com/investing/2026/11/27/unitedhealth-keeps-raising-guidance-heres-what-a-10000-investment-could-be-worth-if-the-turnaround-sticks/?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 13:15:02 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "ETFs Are Net Sellers of UnitedHealth (UNH) on Nov. 24",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-unitedhealth-unh-110321795.html?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 11:03:21 +0000",
+            "title": "Goldman Sachs Expects US Data Centre Expansion to Boost Electricity and Natural Gas Demand Through 2028",
+            "link": "https://investorshub.advfn.com/market-news/article/40814/goldman-sachs-expects-us-data-centre-expansion-to-boost-electricity-and-natural-gas-demand-through-2028?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 15:45:00 +0000",
             "tone": "NEUTRAL"
           }
         ]
       },
       "sec": {
         "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0000731766",
-        "recentFilingsCount": 1000,
-        "recentForm4Count": 47,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "Live Oak Investment Partners  (CIK 0001822262) (2024-11-05)",
-          "Live Oak Investment Partners  (CIK 0001822262) (2024-07-16)",
-          "Live Oak Investment Partners  (CIK 0001822262) (2024-02-14)",
-          "Live Oak Investment Partners  (CIK 0001822262) (2023-10-31)"
-        ],
-        "summaryHe": "47 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "price": 346.19,
-      "changePct": 1.26,
+      "price": 812.87,
+      "changePct": 1.48,
       "bullCount": 42,
       "bearCount": 1,
-      "scorePct": 77.8,
-      "weightedScore": 0.778,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.50 | יעד אנליסטים: $473.69",
-      "institutionalSummary": "47 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
+      "scorePct": 79.2,
+      "weightedScore": 0.792,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $935.65 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 2.42 | יעד אנליסטים: $1030.71",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
         "passed": 42,
-        "warned": 20,
+        "warned": 18,
         "failed": 1
       },
-      "breakoutLevel": 417.27,
-      "supportLevel": 334.8,
-      "entry": 339.96,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $339.96)",
+      "breakoutLevel": 935.65,
+      "supportLevel": 804.99,
+      "entry": 935.65,
+      "entryType": "קנייה רק בפריצת $935.65",
+      "deltaToEntryPct": 15.1,
+      "stopLoss": 796.94,
+      "stopPct": 14.8,
+      "targetPrice": 992.46,
+      "targetPct": 6.1,
+      "recommendedExit": 992.46,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$935.65: יעד $992.46 | סטופ $796.94",
+      "rrRatio": 0.41,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": false
+    },
+    {
+      "ticker": "AFRM",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (3 מול 0)",
+        "posHits": 3,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Affirm Soars 15% in a Week as Trump Backs a 10% Credit Card Rate Cap: “I’m All Into It”",
+            "link": "https://www.tikr.com/blog/affirm-soars-15-in-a-week-as-trump-backs-a-10-credit-card-rate-cap-im-all-into-it?ref=yahoofinance&tlnk=yf-261128-v57ffq57&.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 10:42:31 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Is 'buy now, pay later' responsible for continued strength in consumer spending?",
+            "link": "https://finance.yahoo.com/video/is-buy-now-pay-later-responsible-for-continued-strength-in-consumer-spending-182747589.html?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 18:27:47 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Affirm vs. Klarna: Which Stock Is the Better Buy With Holiday BNPL Spending Set to Hit a Record $21.3 Billion?",
+            "link": "https://247wallst.com/investing/2026/11/27/affirm-vs-klarna-which-stock-is-the-better-buy-with-holiday-bnpl-spending-set-to-hit-a-record-21-3-billion/?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 16:00:47 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Buy Now, Pay Later: Affirm's Cyber Monday Boom Comes With a Catch",
+            "link": "https://www.marketbeat.com/articles/buy-now-pay-later-affirms-cyber-monday-boom-comes-with-a-catch/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 13:10:00 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "price": 61.88,
+      "changePct": 2.24,
+      "bullCount": 44,
+      "bearCount": 1,
+      "scorePct": 79.1,
+      "weightedScore": 0.791,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.51 | יעד אנליסטים: $95.90",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 44,
+        "warned": 19,
+        "failed": 1
+      },
+      "breakoutLevel": 67.87,
+      "supportLevel": 60.5,
+      "entry": 60.76,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $60.76)",
       "deltaToEntryPct": -1.8,
-      "stopLoss": 332.12,
-      "stopPct": 2.3,
-      "targetPrice": 417.27,
-      "targetPct": 22.7,
-      "recommendedExit": 417.27,
+      "stopLoss": 60.02,
+      "stopPct": 1.2,
+      "targetPrice": 67.87,
+      "targetPct": 11.7,
+      "recommendedExit": 67.87,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $417.27 | סטופ $332.12",
-      "rrRatio": 9.86,
+      "exitReason": "יעד $67.87 | סטופ $60.02",
+      "rrRatio": 9.61,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
-      }
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
     },
     {
-      "ticker": "NIO",
+      "ticker": "UPST",
       "news": {
         "count": 6,
-        "tone": "NEGATIVE",
-        "summaryHe": "ידיעות שליליות (3 מול 0)",
-        "posHits": 0,
-        "negHits": 3,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 1,
+        "negHits": 0,
         "items": [
           {
-            "title": "NIO And 2 Other Top EV Stocks",
-            "link": "https://finance.yahoo.com/energy/articles/nio-2-other-top-ev-001507883.html?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 00:15:07 +0000",
+            "title": "Coinbase Global vs. Upstart: Which Financial Stock Is a Better Buy for 2027?",
+            "link": "https://www.fool.com/coverage/better-buy/2026/11/27/coinbase-global-vs-upstart-which-financial-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 17:18:35 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Asian Equities Traded in the US as American Depositary Receipts Rise Sharply in Friday Trading",
-            "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154135182.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 15:41:35 +0000",
+            "title": "Upstart Holdings, Inc. (UPST) Is a Trending Stock: Facts to Know Before Betting on It",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/upstart-holdings-inc-upst-trending-130003154.html?.tsrc=rss",
+            "published": "Thu, 26 Nov 2026 13:00:03 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Investors Heavily Search NIO Inc. (NIO): Here is What You Need to Know",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-nio-inc-130005200.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 13:00:05 +0000",
-            "tone": "NEUTRAL"
+            "title": "Upstart Holdings And 2 Other High Growth Insider Stocks",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/upstart-holdings-2-other-high-004205077.html?.tsrc=rss",
+            "published": "Thu, 26 Nov 2026 00:42:05 +0000",
+            "tone": "POSITIVE"
           },
           {
-            "title": "NIO Pre-Q3 Earnings Analysis: Buy, Hold or Sell the Stock Now?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/nio-pre-q3-earnings-analysis-120800260.html?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 12:08:00 +0000",
+            "title": "Upstart’s CEO Keeps Buying the Stock, and Now Its Co-Founder Is Too",
+            "link": "https://247wallst.com/investing/2026/11/24/upstarts-ceo-keeps-buying-the-stock-and-now-its-co-founder-is-too/?.tsrc=rss",
+            "published": "Tue, 24 Nov 2026 16:47:10 +0000",
             "tone": "NEUTRAL"
           }
         ]
       },
       "sec": {
         "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0001736541",
-        "recentFilingsCount": 430,
-        "recentForm4Count": 11,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "Worth Venture Partners, LLC  (CIK 0001696778) (2020-05-15)",
-          "Crawford Lake Capital Management, LLC  (CIK 0001623796) (2020-11-16)",
-          "Graham Capital Management, L.P.  (CIK 0001315421) (2020-08-14)",
-          "CSS LLC/IL  (CIK 0001103646) (2019-08-14)"
-        ],
-        "summaryHe": "11 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "price": 2.69,
-      "changePct": 4.26,
-      "bullCount": 36,
+      "price": 17.58,
+      "changePct": 1.85,
+      "bullCount": 40,
       "bearCount": 1,
-      "scorePct": 74.7,
-      "weightedScore": 0.747,
-      "gateVerdict": "לא להיכנס",
-      "waitInstruction": "לא להיכנס — להמתין שירד לשער $2.61 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.83 | יעד אנליסטים: $6.10",
-      "institutionalSummary": "11 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
+      "scorePct": 75.7,
+      "weightedScore": 0.757,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 2.13 | יעד אנליסטים: $30.93",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 36,
-        "warned": 21,
+        "passed": 40,
+        "warned": 22,
         "failed": 1
       },
-      "breakoutLevel": 3.31,
-      "supportLevel": 2.51,
-      "entry": 2.61,
-      "entryType": "להמתין שירד לשער $2.61 ואז להיכנס",
-      "deltaToEntryPct": -2.97,
-      "stopLoss": 2.51,
-      "stopPct": 3.8,
-      "targetPrice": 2.77,
-      "targetPct": 6.1,
-      "recommendedExit": 2.77,
-      "exitAction": "המתן לשער כניסה",
-      "exitReason": "בכניסה ב-$2.61: יעד $2.77 | סטופ $2.51",
-      "rrRatio": 1.6,
+      "breakoutLevel": 20.2,
+      "supportLevel": 17.3,
+      "entry": 17.3,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $17.30)",
+      "deltaToEntryPct": -1.59,
+      "stopLoss": 16.61,
+      "stopPct": 4.0,
+      "targetPrice": 20.2,
+      "targetPct": 16.8,
+      "recommendedExit": 20.2,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $20.20 | סטופ $16.61",
+      "rrRatio": 4.2,
       "sentiment": {
-        "code": "BEARISH",
-        "label": "דובי/המתנה"
-      }
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
     },
     {
-      "ticker": "RIVN",
+      "ticker": "COIN",
       "news": {
         "count": 6,
-        "tone": "NEGATIVE",
-        "summaryHe": "ידיעות שליליות (2 מול 0)",
-        "posHits": 0,
-        "negHits": 2,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (2 מול 0)",
+        "posHits": 2,
+        "negHits": 0,
         "items": [
           {
-            "title": "Tesla Rallies 5% Amid SpaceX Merger Speculation; Rivian and SpaceX Rise 3%: Is Tesla’s 439x P/E a Warning Sign?",
-            "link": "https://247wallst.com/investing/2026/11/27/tesla-rallies-5-amid-spacex-merger-speculation-rivian-and-spacex-rise-3-is-teslas-439x-p-e-a-warning-sign/?.tsrc=rss",
-            "published": "Fri, 27 Nov 2026 17:04:16 +0000",
-            "tone": "NEGATIVE"
-          },
-          {
-            "title": "Rivian Is Down 41% This Year. Can RIVN Stock Get Back to $20 in 2027?",
-            "link": "https://247wallst.com/investing/2026/11/26/rivian-is-down-41-this-year-can-rivn-stock-get-back-to-20-in-2027/?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 17:06:18 +0000",
+            "title": "Coinbase Says Client Assets Are Safe Amid 'Rumors' That AI Cracked Modern Encryption",
+            "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/coinbase-says-client-assets-are-safe-amid-rumors-that-ai-cracked-modern-encryption/cNR5POBR9nj?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 10:23:46 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Lucid Sinks 13% in a Week as the Tech Selloff Hits EV Stocks. Seaport Sets a $1 Target",
-            "link": "https://www.tikr.com/blog/lucid-sinks-13-in-a-week-as-the-tech-selloff-hits-ev-stocks-seaport-sets-a-1-target?ref=yahoofinance&tlnk=yf-261126-44rpr8gm&.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 15:05:24 +0000",
+            "title": "Coinbase Global (COIN) Is Scanning All Production Code With AI",
+            "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-scanning-production-170825075.html?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 17:08:25 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "The EV Bubble Burst After Rivian’s IPO. Could Anthropic Trigger a Similar Collapse in AI Stocks?",
-            "link": "https://www.barchart.com/story/news/9017907/the-ev-bubble-burst-after-rivians-ipo-could-anthropic-trigger-a-similar-collapse-in-ai-stocks?.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 12:30:03 +0000",
+            "title": "The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027.",
+            "link": "https://www.fool.com/investing/2026/11/28/the-tech-market-correction-is-over-according-to-mo/?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 15:02:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "A New Catalyst for Coinbase?",
+            "link": "https://www.fool.com/investing/2026/11/28/a-new-catalyst-for-coinbase/?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 14:20:02 +0000",
             "tone": "NEUTRAL"
           }
         ]
       },
       "sec": {
         "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0001874178",
-        "recentFilingsCount": 549,
-        "recentForm4Count": 34,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "BERKSHIRE CAPITAL HOLDINGS INC  (CIK 0001133742) (2022-05-13)",
-          "BERKSHIRE CAPITAL HOLDINGS INC  (CIK 0001133742) (2025-02-11)",
-          "BERKSHIRE CAPITAL HOLDINGS INC  (CIK 0001133742) (2023-11-13)",
-          "BERKSHIRE CAPITAL HOLDINGS INC  (CIK 0001133742) (2023-05-12)"
-        ],
-        "summaryHe": "34 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "price": 11.71,
-      "changePct": 3.17,
-      "bullCount": 35,
-      "bearCount": 0,
-      "scorePct": 73.6,
-      "weightedScore": 0.736,
-      "gateVerdict": "לא להיכנס",
-      "waitInstruction": "לא להיכנס — להמתין שירד לשער $11.36 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 2.31 | יעד אנליסטים: $17.75",
-      "institutionalSummary": "34 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
+      "price": 107.04,
+      "changePct": 3.2,
+      "bullCount": 37,
+      "bearCount": 1,
+      "scorePct": 74.5,
+      "weightedScore": 0.745,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.92 | יעד אנליסטים: $188.38",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 35,
-        "warned": 24,
-        "failed": 0
+        "passed": 37,
+        "warned": 22,
+        "failed": 1
       },
-      "breakoutLevel": 13.89,
-      "supportLevel": 10.73,
-      "entry": 11.36,
-      "entryType": "להמתין שירד לשער $11.36 ואז להיכנס",
-      "deltaToEntryPct": -2.99,
-      "stopLoss": 10.91,
-      "stopPct": 4.0,
-      "targetPrice": 12.04,
-      "targetPct": 6.0,
-      "recommendedExit": 12.04,
-      "exitAction": "המתן לשער כניסה",
-      "exitReason": "בכניסה ב-$11.36: יעד $12.04 | סטופ $10.91",
-      "rrRatio": 1.51,
+      "breakoutLevel": 135.78,
+      "supportLevel": 104.42,
+      "entry": 105.11,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $105.11)",
+      "deltaToEntryPct": -1.8,
+      "stopLoss": 103.58,
+      "stopPct": 1.5,
+      "targetPrice": 135.78,
+      "targetPct": 29.2,
+      "recommendedExit": 135.78,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $135.78 | סטופ $103.58",
+      "rrRatio": 20.05,
       "sentiment": {
-        "code": "BEARISH",
-        "label": "דובי/המתנה"
-      }
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
+    },
+    {
+      "ticker": "SOFI",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (3 מול 1)",
+        "posHits": 3,
+        "negHits": 1,
+        "items": [
+          {
+            "title": "Why SoFi Technologies Fell 51% Even As Profit Rose",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/why-sofi-technologies-fell-51-171002227.html?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 17:10:02 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Black Friday Sale: SoFi’s Unusual Options Activity Points to 3 Intriguing Bullish and Bearish Bets",
+            "link": "https://www.barchart.com/story/news/9036284/black-friday-sale-sofis-unusual-options-activity-points-to-3-intriguing-bullish-and-bearish-bets?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 18:45:02 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Nu Holdings vs. SoFi: Which Fintech Powerhouse Is the Smarter Buy?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-vs-sofi-fintech-165300670.html?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 16:53:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Interactive Brokers Group vs. SoFi Technologies: Which Financial Stock Is a Better Buy for 2027?",
+            "link": "https://www.fool.com/coverage/better-buy/2026/11/27/interactive-brokers-group-vs-sofi-technologies-which-financial-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 16:29:26 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "price": 13.37,
+      "changePct": 2.3,
+      "bullCount": 37,
+      "bearCount": 1,
+      "scorePct": 74.5,
+      "weightedScore": 0.745,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 2.54 | יעד אנליסטים: $20.56",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 37,
+        "warned": 22,
+        "failed": 1
+      },
+      "breakoutLevel": 16.27,
+      "supportLevel": 13.1,
+      "entry": 13.13,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $13.13)",
+      "deltaToEntryPct": -1.8,
+      "stopLoss": 12.97,
+      "stopPct": 1.2,
+      "targetPrice": 16.27,
+      "targetPct": 23.9,
+      "recommendedExit": 16.27,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $16.27 | סטופ $12.97",
+      "rrRatio": 19.62,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
     },
     {
       "ticker": "DLEKG.TA",
@@ -1817,14 +1587,14 @@
         "topInstFilers": [],
         "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "price": 7816.0,
-      "changePct": -2.33,
+      "price": 7765.0,
+      "changePct": -0.65,
       "bullCount": 36,
       "bearCount": 1,
       "scorePct": 73.4,
       "weightedScore": 0.734,
       "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $8284.46 ואז להיכנס",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $8225.55 ואז להיכנס",
       "analystSummary": "אין פיד אנליסטים חינמי מלא (מומלץ לאמת ידנית)",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
@@ -1833,106 +1603,188 @@
         "warned": 23,
         "failed": 1
       },
-      "breakoutLevel": 8284.46,
-      "supportLevel": 7721.0,
-      "entry": 8284.46,
-      "entryType": "קנייה רק בפריצת $8284.46",
-      "deltaToEntryPct": 5.99,
-      "stopLoss": 7643.79,
-      "stopPct": 7.7,
-      "targetPrice": 8781.53,
+      "breakoutLevel": 8225.55,
+      "supportLevel": 7696.69,
+      "entry": 8225.55,
+      "entryType": "קנייה רק בפריצת $8225.55",
+      "deltaToEntryPct": 5.93,
+      "stopLoss": 7619.72,
+      "stopPct": 7.4,
+      "targetPrice": 8719.08,
       "targetPct": 6.0,
-      "recommendedExit": 8781.53,
+      "recommendedExit": 8719.08,
       "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$8284.46: יעד $8781.53 | סטופ $7643.79",
-      "rrRatio": 0.78,
+      "exitReason": "לאחר פריצה ב-$8225.55: יעד $8719.08 | סטופ $7619.72",
+      "rrRatio": 0.81,
       "sentiment": {
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
-      }
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": false
     },
     {
-      "ticker": "LCID",
+      "ticker": "MSTR",
       "news": {
         "count": 6,
         "tone": "MIXED",
         "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 2,
+        "posHits": 1,
         "negHits": 1,
         "items": [
           {
-            "title": "Zero To Sixty: Tesla Cybercab Fleet Tops 1,000 In Texas, Lucid Starts Fully Driverless Tests And Chinese EV Maker Posts Stronger Margins",
-            "link": "https://stocktwits.com/news-articles/markets/equity/zero-to-sixty-tesla-cybercab-fleet-tops-1-000-in-texas-lucid-starts-fully-driverless-tests-and-chinese-ev-maker-posts-stronger-margins/cNRRKv9R9Vl?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 00:12:27 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Uber’s Driverless Lucid Tests Begin. Lucid’s Robotaxi Order Now Tops Two Years of Deliveries",
-            "link": "https://www.tikr.com/blog/ubers-driverless-lucid-tests-begin-lucids-robotaxi-order-now-tops-two-years-of-deliveries?ref=yahoofinance&tlnk=yf-261126-xq9pc8w2&.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 15:21:15 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Lucid Sinks 13% in a Week as the Tech Selloff Hits EV Stocks. Seaport Sets a $1 Target",
-            "link": "https://www.tikr.com/blog/lucid-sinks-13-in-a-week-as-the-tech-selloff-hits-ev-stocks-seaport-sets-a-1-target?ref=yahoofinance&tlnk=yf-261126-44rpr8gm&.tsrc=rss",
-            "published": "Thu, 26 Nov 2026 15:05:24 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Applied Digital Dropped 14% in a Week Despite a $5.4 Billion Lease. Lucid Still Sees 227% Upside",
-            "link": "https://www.tikr.com/blog/applied-digital-dropped-14-in-a-week-despite-a-5-4-billion-lease-lucid-still-sees-227-upside?ref=yahoofinance&tlnk=yf-261125-mhcw2483&.tsrc=rss",
-            "published": "Wed, 25 Nov 2026 23:37:44 +0000",
+            "title": "Strategy Just Dropped 42% in a Month. Saylor’s “Gentle, Continuous Auction” Comes at a Price",
+            "link": "https://www.tikr.com/blog/strategy-just-dropped-42-in-a-month-saylors-gentle-continuous-auction-comes-at-a-price?ref=yahoofinance&tlnk=yf-261128-w5hq2gm8&.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 14:32:01 +0000",
             "tone": "NEGATIVE"
+          },
+          {
+            "title": "Learn Why The Bull Case For Strategy (MSTR) Could Change Following Bitcoin Buying ادامه",
+            "link": "https://finance.yahoo.com/markets/crypto/articles/learn-why-bull-case-strategy-090826309.html?.tsrc=rss",
+            "published": "Sat, 28 Nov 2026 09:08:26 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Market Swings Spooked Retail Traders—And Lifted CME Group Up 18%",
+            "link": "https://finance.yahoo.com/markets/options/articles/market-swings-spooked-retail-traders-204136574.html?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 20:41:36 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Before the bell: Wall Street goes Black Friday shopping. Is Bitcoin on the list?",
+            "link": "https://www.thestreet.com/crypto/markets/before-the-bell-wall-street-goes-black-friday-shopping-is-bitcoin-on-the-list?.tsrc=rss",
+            "published": "Fri, 27 Nov 2026 16:00:00 +0000",
+            "tone": "NEUTRAL"
           }
         ]
       },
       "sec": {
         "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "0001811210",
-        "recentFilingsCount": 573,
-        "recentForm4Count": 23,
-        "has13FFiling": true,
-        "topInstFilers": [
-          "SILVERBACK ASSET MANAGEMENT LLC  (CIK 0001278960) (2022-05-13)",
-          "Skaana Management L.P.  (CIK 0001860998) (2026-08-14)",
-          "Skaana Management L.P.  (CIK 0001860998) (2026-11-13)",
-          "Skaana Management L.P.  (CIK 0001860998) (2026-05-11)"
-        ],
-        "summaryHe": "23 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים"
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "price": 2.56,
-      "changePct": -3.03,
+      "price": 81.62,
+      "changePct": 2.08,
+      "bullCount": 32,
+      "bearCount": 1,
+      "scorePct": 69.7,
+      "weightedScore": 0.697,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.25 | יעד אנליסטים: $233.27",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 32,
+        "warned": 26,
+        "failed": 1
+      },
+      "breakoutLevel": 120.25,
+      "supportLevel": 78.84,
+      "entry": 80.15,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $80.15)",
+      "deltaToEntryPct": -1.8,
+      "stopLoss": 78.21,
+      "stopPct": 2.4,
+      "targetPrice": 120.25,
+      "targetPct": 50.0,
+      "recommendedExit": 120.25,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $120.25 | סטופ $78.21",
+      "rrRatio": 20.67,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": true
+    },
+    {
+      "ticker": "MARA",
+      "news": {
+        "count": 6,
+        "tone": "NEGATIVE",
+        "summaryHe": "ידיעות שליליות (3 מול 0)",
+        "posHits": 0,
+        "negHits": 3,
+        "items": [
+          {
+            "title": "Forget Strategy: MARA Has More to Lose From Bitcoin’s Drop Below $60,000",
+            "link": "https://www.tikr.com/blog/forget-strategy-mara-has-more-to-lose-from-bitcoins-drop-below-60000?ref=yahoofinance&tlnk=yf-261123-72mv36h4&.tsrc=rss",
+            "published": "Mon, 23 Nov 2026 00:59:02 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "MARA Stock What Changed After Sell Downgrade And Higher Mining Cost Pressure",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/mara-stock-changed-sell-downgrade-071155138.html?.tsrc=rss",
+            "published": "Sat, 21 Nov 2026 07:11:55 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "MARA Holdings (MARA) Stock Looks Pricey On Current Sales",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/mara-holdings-mara-stock-looks-011454404.html?.tsrc=rss",
+            "published": "Sat, 21 Nov 2026 01:14:54 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "MARA Holdings (MARA) Could Be 65% Undervalued On Its AI And Bitcoin Reset",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/mara-holdings-mara-could-65-220853371.html?.tsrc=rss",
+            "published": "Fri, 20 Nov 2026 22:08:53 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "price": 5.59,
+      "changePct": 3.14,
       "bullCount": 28,
       "bearCount": 1,
       "scorePct": 65.3,
       "weightedScore": 0.653,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $3.77 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 3.33 | יעד אנליסטים: $5.55",
-      "institutionalSummary": "23 דיווחי Form 4 (בעלי עניין) | 5 אזכורי 13F-HR עדכניים",
+      "gateVerdict": "לא להיכנס",
+      "waitInstruction": "לא להיכנס — להמתין שירד לשער $5.42 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 2.13 | יעד אנליסטים: $15.76",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
         "passed": 28,
         "warned": 30,
         "failed": 1
       },
-      "breakoutLevel": 3.77,
-      "supportLevel": 2.49,
-      "entry": 3.77,
-      "entryType": "קנייה רק בפריצת $3.77",
-      "deltaToEntryPct": 47.27,
-      "stopLoss": 2.5,
-      "stopPct": 33.7,
-      "targetPrice": 4.36,
-      "targetPct": 15.6,
-      "recommendedExit": 4.36,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$3.77: יעד $4.36 | סטופ $2.50",
-      "rrRatio": 0.46,
+      "breakoutLevel": 7.72,
+      "supportLevel": 5.31,
+      "entry": 5.42,
+      "entryType": "להמתין שירד לשער $5.42 ואז להיכנס",
+      "deltaToEntryPct": -3.04,
+      "stopLoss": 5.2,
+      "stopPct": 4.1,
+      "targetPrice": 5.75,
+      "targetPct": 6.1,
+      "recommendedExit": 5.75,
+      "exitAction": "המתן לשער כניסה",
+      "exitReason": "בכניסה ב-$5.42: יעד $5.75 | סטופ $5.20",
+      "rrRatio": 1.5,
       "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      }
+        "code": "BEARISH",
+        "label": "דובי/המתנה"
+      },
+      "scannedTs": 1795986063.5363152,
+      "scannedAt": "29/11 21:01 UTC",
+      "nearEntry": false
     }
   ]
 }
