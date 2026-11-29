@@ -3,7 +3,7 @@
 <title>סורק מניות ותיקי דמו</title>
 <style>
 :root{--bg:#eef2f7;--tx:#0f172a;--mu:#64748b;--ln:#e2e8f0;--ac:#0d9488;--ok:#16a34a;--wr:#d97706;--bd:#dc2626}
-*{box-sizing:border-box;min-width:0}html,body{overflow-x:hidden;max-width:100%}body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:radial-gradient(900px 420px at 90% -5%,#c7d2fe88,transparent),radial-gradient(800px 380px at 0% 0%,#99f6e488,transparent),var(--bg);background-attachment:fixed}
+*{box-sizing:border-box;min-width:0}html,body{overflow-x:clip;max-width:100%;touch-action:pan-y pinch-zoom}.w{overflow-x:clip}body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:radial-gradient(900px 420px at 90% -5%,#c7d2fe88,transparent),radial-gradient(800px 380px at 0% 0%,#99f6e488,transparent),var(--bg);background-attachment:fixed}
 .w{max-width:980px;margin:auto;padding:14px 12px 70px}
 .card{background:linear-gradient(180deg,#fff,#f8fafc);border:1px solid #e5eaf2;border-radius:20px;padding:14px;margin-bottom:14px;box-shadow:0 1px 0 #fff inset,0 3px 0 #dfe6f0,0 16px 26px -14px #0f172a44}
 .hero{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#fff;border-radius:22px;padding:16px 18px;margin-bottom:14px;background:linear-gradient(135deg,#0f766e,#4f46e5);box-shadow:0 6px 0 #3730a3,0 22px 30px -14px #4f46e5bb}
@@ -37,7 +37,7 @@ button.d{background:linear-gradient(180deg,#fff,#fef2f2);color:var(--bd);border:
 .hide{display:none}h3{margin:14px 0 8px;font-size:1.02rem}
 #toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:10px 16px;border-radius:12px;display:none;z-index:9;box-shadow:0 10px 24px #0006;max-width:92vw}
 </style></head><body><div class="w">
-<div class="hero"><div style="min-width:0"><b>📈 סורק מניות ותיקי דמו</b> <span class="tag" style="background:#fff3;color:#fff">v4</span><div class="mu" id="st">טוען…</div><button class="s" style="margin-top:8px" onclick="loadAll()">🔄 רענן</button></div><svg width="70" height="58" viewBox="0 0 86 70"><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M12 22v30M34 14v34M56 24v30M76 8v32"/></g><rect x="6" y="30" width="12" height="16" rx="3" fill="#fca5a5"/><rect x="28" y="22" width="12" height="20" rx="3" fill="#86efac"/><rect x="50" y="34" width="12" height="14" rx="3" fill="#fca5a5"/><rect x="70" y="14" width="12" height="20" rx="3" fill="#86efac"/><path d="M6 60Q30 52 44 40T80 6" fill="none" stroke="#fde68a" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/></svg></div>
+<div class="hero"><div style="min-width:0"><b>📈 סורק מניות ותיקי דמו</b> <span class="tag" style="background:#fff3;color:#fff">v5</span><div class="mu" id="st">טוען…</div><button class="s" style="margin-top:8px" onclick="loadAll()">🔄 רענן</button></div><svg width="70" height="58" viewBox="0 0 86 70"><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M12 22v30M34 14v34M56 24v30M76 8v32"/></g><rect x="6" y="30" width="12" height="16" rx="3" fill="#fca5a5"/><rect x="28" y="22" width="12" height="20" rx="3" fill="#86efac"/><rect x="50" y="34" width="12" height="14" rx="3" fill="#fca5a5"/><rect x="70" y="14" width="12" height="20" rx="3" fill="#86efac"/><path d="M6 60Q30 52 44 40T80 6" fill="none" stroke="#fde68a" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/></svg></div>
 <div class="tabs" id="tabs"></div>
 
 <section id="p-scan" class="card"><div class="intro"><span class="ic">🔍</span><div>המניות שהמערכת מצאה לפי 66 בדיקות. <b style="color:#16a34a">ירוק</b> = כניסה מאושרת, <b style="color:#d97706">כתום</b> = המתן לפריצה, <b style="color:#dc2626">אדום</b> = לא להיכנס. 🔔 = קרובה לשער הכניסה.</div></div><div class="row">
@@ -111,7 +111,7 @@ async function testConn(){
    const t=await fetch("https://api.github.com/repos/"+m,{headers:H()});const j=t.ok?await t.json():{};
    h+="✅ הריפו נמצא: <b>"+esc(m)+"</b><br>";
    h+=j.permissions&&j.permissions.push===false?"❌ אין לטוקן הרשאת כתיבה. הוסף Contents: Read and write.":"✅ הכל תקין. אפשר לעבוד.";
-   toast(j.permissions&&j.permissions.push===false?"אין הרשאת כתיבה":"✅ החיבור תקין");return say(h)}
+   toast("החיבור תקין");return say(h+"<br>⚠️ הרשאת הכתיבה נבדקת רק בשמירה בפועל. אם מתקבל 403: ערוך את הטוקן וקבע Contents ו-Actions = Read and write.")}
   say(h+"❌ הריפו <b dir=ltr>"+esc(RP())+"</b> לא נמצא ברשימת הריפו שהטוקן רואה. בחר את הנכון:<div style='margin-top:8px;display:flex;flex-wrap:wrap;gap:6px'>"+list.map(n=>"<button class=s dir=ltr onclick=\"pick('"+n+"')\">"+esc(n)+"</button>").join("")+"</div>")
  }catch(e){say("❌ שגיאת רשת: "+esc(e.message))}}
 function saveSet(){L.gh_repo=$("gr").value.replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\s]/g,"");$("gr").value=L.gh_repo;L.gh_branch=$("gb").value.trim()||"main";L.gh_token=$("gt").value.replace(/\s/g,"");toast("נשמר")}
@@ -123,12 +123,12 @@ async function save(p,obj){
   const u=`https://api.github.com/repos/${RP()}/contents/${p}`;let sha;
   const g=await fetch(u+"?ref="+(L.gh_branch||"main"),{headers:H()});if(g.ok)sha=(await g.json()).sha;
   const body={message:"update "+p+" [skip ci]",branch:L.gh_branch||"main",sha,content:btoa(unescape(encodeURIComponent(JSON.stringify(obj,null,2))))};
-  const r=await fetch(u,{method:"PUT",headers:H(),body:JSON.stringify(body)});if(!r.ok){let m="";try{m=(await r.json()).message}catch(e){}throw new Error("שמירה נכשלה ("+r.status+"): "+(r.status==404?"הריפו או הטוקן לא נכונים. בדוק שם owner/repo והרשאת Contents = Read and write. לחץ 'בדוק חיבור' בהגדרות":m))}
+  const r=await fetch(u,{method:"PUT",headers:H(),body:JSON.stringify(body)});if(!r.ok){let m="";try{m=(await r.json()).message}catch(e){}throw new Error("שמירה נכשלה ("+r.status+"): "+(r.status==403?"לטוקן אין הרשאת כתיבה. ב-GitHub ערוך את הטוקן ← Repository permissions ← Contents = Read and write ← Update":r.status==404?"הריפו או הטוקן לא נכונים. בדוק שם owner/repo והרשאת Contents = Read and write. לחץ 'בדוק חיבור' בהגדרות":m))}
 }
 async function dispatch(inputs){
   const r=await fetch(`https://api.github.com/repos/${RP()}/actions/workflows/scanner.yml/dispatches`,{method:"POST",headers:H(),body:JSON.stringify({ref:L.gh_branch||"main",inputs:inputs||{}})});
-  if(!r.ok)throw new Error("הפעלת הסריקה נכשלה: "+r.status)}
-async function commit(p,obj,msg){try{await save(p,obj);if($("rn").checked)await dispatch();toast(msg||"נשמר. יתעדכן אחרי הרצת הסורק (כדקה)")}catch(e){toast(e.message)}}
+  if(!r.ok)throw new Error("הפעלת הסריקה נכשלה ("+r.status+"): "+(r.status==403?"לטוקן אין הרשאת Actions = Read and write":r.status==404?"לא נמצא הקובץ .github/workflows/scanner.yml בריפו":"נסה שוב"))}
+async function commit(p,obj,msg){try{await save(p,obj)}catch(e){toast(e.message);await loadAll();return false}try{if($("rn").checked)await dispatch();toast(msg||"נשמר. יתעדכן אחרי הרצת הסורק (כדקה)")}catch(e){toast("נשמר, אבל "+e.message)}return true}
 
 async function loadAll(){
   $("st").textContent="טוען…";
@@ -187,9 +187,9 @@ function botRemove(t){cfg.bot.actions=(cfg.bot.actions||[]).slice(-50);cfg.bot.a
 function myOrders(){return mo.orders.filter(i=>!i.cancel).map(i=>({...i,...(ms.orders[i.id]||{status:"pending",side:"",entry:+i.entry,target:+i.target,stop:i.stop,owner:"ידני"}),id:i.id}))}
 function rMy(){$("mc").value=mo.capital;$("myK").innerHTML=kpis(ms.summary||{});$("myL").innerHTML=lists(myOrders().map(o=>({...o,owner:"ידני"})))}
 function saveCap(){mo.capital=Math.max(100,+$("mc").value||10000);commit("manual_orders.json",mo)}
-function addOrder(){const t=$("oT").value.trim().toUpperCase(),a=+$("oA").value,e=+$("oE").value,x=+$("oX").value,s=+$("oS").value||0;
+async function addOrder(){const t=$("oT").value.trim().toUpperCase(),a=+$("oA").value,e=+$("oE").value,x=+$("oX").value,s=+$("oS").value||0;
   if(!t||a<=0||e<=0||x<=e)return toast("מלא מניה, סכום, כניסה ומכירה (גבוה מהכניסה)");
-  mo.orders.push({id:Date.now(),ticker:t,amount:a,entry:e,target:x,stop:s,created_ts:Date.now()/1000});["oT","oA","oE","oX","oS"].forEach(i=>$(i).value="");rMy();commit("manual_orders.json",mo)}
+  mo.orders.push({id:Date.now(),ticker:t,amount:a,entry:e,target:x,stop:s,created_ts:Date.now()/1000});rMy();if(await commit("manual_orders.json",mo))["oT","oA","oE","oX","oS"].forEach(i=>$(i).value="")}
 function mAct(id,k){const i=mo.orders.find(o=>o.id==id);if(i){i[k]=true;commit("manual_orders.json",mo)}}
 function mTarget(id){const i=mo.orders.find(o=>o.id==id),v=+prompt("שער מכירה חדש $",i.target);if(v>0){i.target=v;commit("manual_orders.json",mo)}}
 
