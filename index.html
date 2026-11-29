@@ -37,7 +37,7 @@ button.d{background:linear-gradient(180deg,#fff,#fef2f2);color:var(--bd);border:
 .hide{display:none}h3{margin:14px 0 8px;font-size:1.02rem}
 #toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:10px 16px;border-radius:12px;display:none;z-index:9;box-shadow:0 10px 24px #0006;max-width:92vw}
 </style></head><body><div class="w">
-<div class="hero"><div style="min-width:0"><b>📈 סורק מניות ותיקי דמו</b> <span class="tag" style="background:#fff3;color:#fff">v3</span><div class="mu" id="st">טוען…</div><button class="s" style="margin-top:8px" onclick="loadAll()">🔄 רענן</button></div><svg width="70" height="58" viewBox="0 0 86 70"><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M12 22v30M34 14v34M56 24v30M76 8v32"/></g><rect x="6" y="30" width="12" height="16" rx="3" fill="#fca5a5"/><rect x="28" y="22" width="12" height="20" rx="3" fill="#86efac"/><rect x="50" y="34" width="12" height="14" rx="3" fill="#fca5a5"/><rect x="70" y="14" width="12" height="20" rx="3" fill="#86efac"/><path d="M6 60Q30 52 44 40T80 6" fill="none" stroke="#fde68a" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/></svg></div>
+<div class="hero"><div style="min-width:0"><b>📈 סורק מניות ותיקי דמו</b> <span class="tag" style="background:#fff3;color:#fff">v4</span><div class="mu" id="st">טוען…</div><button class="s" style="margin-top:8px" onclick="loadAll()">🔄 רענן</button></div><svg width="70" height="58" viewBox="0 0 86 70"><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M12 22v30M34 14v34M56 24v30M76 8v32"/></g><rect x="6" y="30" width="12" height="16" rx="3" fill="#fca5a5"/><rect x="28" y="22" width="12" height="20" rx="3" fill="#86efac"/><rect x="50" y="34" width="12" height="14" rx="3" fill="#fca5a5"/><rect x="70" y="14" width="12" height="20" rx="3" fill="#86efac"/><path d="M6 60Q30 52 44 40T80 6" fill="none" stroke="#fde68a" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/></svg></div>
 <div class="tabs" id="tabs"></div>
 
 <section id="p-scan" class="card"><div class="intro"><span class="ic">🔍</span><div>המניות שהמערכת מצאה לפי 66 בדיקות. <b style="color:#16a34a">ירוק</b> = כניסה מאושרת, <b style="color:#d97706">כתום</b> = המתן לפריצה, <b style="color:#dc2626">אדום</b> = לא להיכנס. 🔔 = קרובה לשער הכניסה.</div></div><div class="row">
@@ -76,7 +76,7 @@ button.d{background:linear-gradient(180deg,#fff,#fef2f2);color:var(--bd);border:
 <div><label>יעד רווח לסריקה האוטומטית %</label><input id="wp" type="number" step="0.5" style="width:90px" onchange="saveTarget()"></div></div><div id="wl" style="margin-top:10px"></div></section>
 
 <section id="p-set" class="card hide"><div class="intro"><span class="ic">🔐</span><div>חיבור לריפו כדי שהאתר יוכל לשמור שינויים ולהפעיל סריקות.</div></div><div class="row"><div><label>ריפו (owner/repo)</label><input dir="ltr" id="gr" style="width:200px"></div><div><label>branch</label><input dir="ltr" id="gb" value="main" style="width:70px"></div>
-<div><label>GitHub Token (fine-grained: Contents + Actions, Read/Write, לריפו הזה בלבד)</label><input dir="ltr" id="gt" type="password" style="width:260px"></div><button onclick="saveSet()">שמור</button><button class="s" onclick="testConn()">בדוק חיבור</button></div>
+<div><label>GitHub Token (fine-grained: Contents + Actions, Read/Write, לריפו הזה בלבד)</label><input dir="ltr" id="gt" type="password" style="width:260px"></div><button onclick="saveSet()">שמור</button><button class="s" onclick="testConn()">בדוק חיבור</button></div><div id="diag" class="mu" style="margin-top:10px;line-height:1.7"></div>
 <div class="mu" style="margin-top:8px">הטוקן נשמר רק בדפדפן שלך (localStorage). בלעדיו האתר במצב קריאה בלבד.</div>
 <label class="tag" style="padding:8px;display:inline-block;margin-top:8px"><input id="rn" type="checkbox" checked> הרץ סורק מיד אחרי כל שינוי</label></section>
 </div><div id="toast"></div>
@@ -89,14 +89,31 @@ function toast(m){const t=$("toast");t.textContent=m;t.style.display="block";set
 let scan={results:[]},bot={},ms={orders:{}},mo={capital:10000,orders:[]},cfg={bot:{},watchlist:[],profit_target_pct:6},mscan={};
 const guess=()=>{const h=location.hostname.split(".");return h[1]=="github"&&h[2]=="io"?h[0]+"/"+location.pathname.split("/")[1]:""};
 $("gr").value=L.gh_repo||guess();$("gb").value=L.gh_branch||"main";$("gt").value=L.gh_token||"";
+const CL=x=>String(x||"").replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\s]/g,"");
+const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function pick(n){L.gh_repo=n;$("gr").value=n;toast("נבחר: "+n+" — לחץ בדוק חיבור שוב");testConn()}
 async function testConn(){
- const base=RP(),vs=[...new Set([base,base.replace(/-+$/,""),base.replace(/^-+/,""),base.replace(/^-+|-+$/g,"")])];
- let last="";
- for(const v of vs){try{const r=await fetch("https://api.github.com/repos/"+v,{headers:H()});const j=await r.json();
-  if(r.ok){if(v!==base){L.gh_repo=v;$("gr").value=v}
-   return toast(j.permissions&&!j.permissions.push?"מחובר, אבל לטוקן אין הרשאת כתיבה (Contents: Read and write)":"✅ החיבור תקין: "+v)}
-  last=r.status+" "+(j.message||"")}catch(e){return toast("שגיאת רשת")}}
- toast("חיבור נכשל ("+last+"). 404 = שם הריפו שגוי או שהטוקן לא נבחר לריפו הזה; 401 = טוקן שגוי/פג תוקף")}
+ const out=$("diag"),say=h=>out.innerHTML=h;
+ L.gh_repo=CL($("gr").value);L.gh_branch=CL($("gb").value)||"main";L.gh_token=CL($("gt").value);
+ if(!L.gh_token)return say("❌ לא הוזן טוקן");
+ say("בודק…");
+ try{
+  const u=await fetch("https://api.github.com/user",{headers:H()});
+  if(u.status==401)return say("❌ <b>הטוקן שגוי או פג תוקף (401).</b> צור טוקן חדש והדבק אותו שוב (בלי רווחים).");
+  const me=u.ok?(await u.json()).login:"?";
+  const rr=await fetch("https://api.github.com/user/repos?per_page=100&sort=updated",{headers:H()});
+  const list=rr.ok?(await rr.json()).map(x=>x.full_name):[];
+  let h="✅ הטוקן תקין (משתמש: <b>"+esc(me)+"</b>)<br>";
+  if(!list.length)return say(h+"❌ <b>לטוקן אין גישה לאף ריפו.</b> ב-GitHub: Settings ← Developer settings ← Fine-grained tokens ← ערוך ← Repository access ← Only select repositories ← בחר את הריפו, ושמור.");
+  const want=RP().toLowerCase(),alt=want.replace(/^-+|-+$/g,"");
+  const m=list.find(n=>n.toLowerCase()==want)||list.find(n=>n.toLowerCase()==alt);
+  if(m){L.gh_repo=m;$("gr").value=m;
+   const t=await fetch("https://api.github.com/repos/"+m,{headers:H()});const j=t.ok?await t.json():{};
+   h+="✅ הריפו נמצא: <b>"+esc(m)+"</b><br>";
+   h+=j.permissions&&j.permissions.push===false?"❌ אין לטוקן הרשאת כתיבה. הוסף Contents: Read and write.":"✅ הכל תקין. אפשר לעבוד.";
+   toast(j.permissions&&j.permissions.push===false?"אין הרשאת כתיבה":"✅ החיבור תקין");return say(h)}
+  say(h+"❌ הריפו <b dir=ltr>"+esc(RP())+"</b> לא נמצא ברשימת הריפו שהטוקן רואה. בחר את הנכון:<div style='margin-top:8px;display:flex;flex-wrap:wrap;gap:6px'>"+list.map(n=>"<button class=s dir=ltr onclick=\"pick('"+n+"')\">"+esc(n)+"</button>").join("")+"</div>")
+ }catch(e){say("❌ שגיאת רשת: "+esc(e.message))}}
 function saveSet(){L.gh_repo=$("gr").value.replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\s]/g,"");$("gr").value=L.gh_repo;L.gh_branch=$("gb").value.trim()||"main";L.gh_token=$("gt").value.replace(/\s/g,"");toast("נשמר")}
 const RP=()=>(L.gh_repo||guess()).replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\s]/g,"").replace(/^https?:\/\/github\.com\//,"").replace(/\.git$/,"").replace(/\/+$/,"");
 const H=()=>({Authorization:"Bearer "+L.gh_token,Accept:"application/vnd.github+json"});
