@@ -150,11 +150,14 @@ def pct_target(cfg):
 def evaluate(tickers, tp):
     out = []
     for t in tickers:
-        df, info, bench, news, sec = sc.fetch_market_bundle(t)
-        if df is None:
-            continue
-        e66 = sc.run_66_checks_before_entry_exit(df, info, bench, news, sec, tp)
-        out.append({"ticker": t, "news": news, "sec": sec, **sc.compute_entry_exit_after_66_checks(e66, tp)})
+        try:  # מניה אחת עם נתונים חסרים לא מפילה את כל ההרצה
+            df, info, bench, news, sec = sc.fetch_market_bundle(t)
+            if df is None:
+                continue
+            e66 = sc.run_66_checks_before_entry_exit(df, info, bench, news, sec, tp)
+            out.append({"ticker": t, "news": news, "sec": sec, **sc.compute_entry_exit_after_66_checks(e66, tp)})
+        except Exception as ex:
+            print(f"[skip] {t}: {ex}")
     return out
 
 
@@ -280,8 +283,12 @@ def main():
     jsave(SCAN, {"updatedAt": stamp(), "targetPct": round(tp * 100, 1), "mode": "auto",
                  "scannedCount": len(results), "results": results})
 
-    bot_step(cfg, ev, evaluated)
-    manual_step(ev)
+    import traceback
+    for name, fn in (("bot", lambda: bot_step(cfg, ev, evaluated)), ("manual", lambda: manual_step(ev))):
+        try:
+            fn()
+        except Exception:
+            print(f"[error] {name} step failed:"); traceback.print_exc()
 
     near_new = [e for e in evaluated if e["nearEntry"] and e["ticker"] not in prev_near
                 and e["weightedScore"] >= sc.MIN_SCORE_TO_ALERT]
@@ -289,7 +296,10 @@ def main():
         lines = ["<b>עדכון תיקים</b>"] + EV[:10]
         lines += [f"🔔 קרובה לכניסה: <b>{e['ticker']}</b> ${e['price']:.2f} → כניסה ${e['entry']:.2f} | "
                   f"יעד ${e['targetPrice']:.2f} (+{e['targetPct']}%) | ציון {e['scorePct']}%" for e in near_new[:5]]
-        sc.send_telegram_message("\n".join(lines))
+        try:
+            sc.send_telegram_message("\n".join(lines))
+        except Exception as ex:
+            print(f"[telegram] {ex}")
 
 
 if __name__ == "__main__":
