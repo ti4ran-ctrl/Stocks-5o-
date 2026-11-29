@@ -75,8 +75,8 @@ button.d{background:linear-gradient(180deg,#fff,#fef2f2);color:var(--bd);border:
 <section id="p-wl" class="card hide"><div class="intro"><span class="ic">⭐</span><div>מניות שהבוט והסורק עוקבים אחריהן בכל הרצה.</div></div><div class="row"><div><label>הוסף למעקב (נסרק ונסחר ע"י הבוט)</label><input id="wi" placeholder="AAPL"></div><button onclick="addWatch()">הוסף</button>
 <div><label>יעד רווח לסריקה האוטומטית %</label><input id="wp" type="number" step="0.5" style="width:90px" onchange="saveTarget()"></div></div><div id="wl" style="margin-top:10px"></div></section>
 
-<section id="p-set" class="card hide"><div class="intro"><span class="ic">🔐</span><div>חיבור לריפו כדי שהאתר יוכל לשמור שינויים ולהפעיל סריקות.</div></div><div class="row"><div><label>ריפו (owner/repo)</label><input id="gr" style="width:200px"></div><div><label>branch</label><input id="gb" value="main" style="width:70px"></div>
-<div><label>GitHub Token (fine-grained: Contents + Actions, Read/Write, לריפו הזה בלבד)</label><input id="gt" type="password" style="width:260px"></div><button onclick="saveSet()">שמור</button><button class="s" onclick="testConn()">בדוק חיבור</button></div>
+<section id="p-set" class="card hide"><div class="intro"><span class="ic">🔐</span><div>חיבור לריפו כדי שהאתר יוכל לשמור שינויים ולהפעיל סריקות.</div></div><div class="row"><div><label>ריפו (owner/repo)</label><input dir="ltr" id="gr" style="width:200px"></div><div><label>branch</label><input dir="ltr" id="gb" value="main" style="width:70px"></div>
+<div><label>GitHub Token (fine-grained: Contents + Actions, Read/Write, לריפו הזה בלבד)</label><input dir="ltr" id="gt" type="password" style="width:260px"></div><button onclick="saveSet()">שמור</button><button class="s" onclick="testConn()">בדוק חיבור</button></div>
 <div class="mu" style="margin-top:8px">הטוקן נשמר רק בדפדפן שלך (localStorage). בלעדיו האתר במצב קריאה בלבד.</div>
 <label class="tag" style="padding:8px;display:inline-block;margin-top:8px"><input id="rn" type="checkbox" checked> הרץ סורק מיד אחרי כל שינוי</label></section>
 </div><div id="toast"></div>
@@ -88,12 +88,17 @@ function tab(k){document.querySelectorAll(".tab").forEach(b=>b.classList.toggle(
 function toast(m){const t=$("toast");t.textContent=m;t.style.display="block";setTimeout(()=>t.style.display="none",3500)}
 let scan={results:[]},bot={},ms={orders:{}},mo={capital:10000,orders:[]},cfg={bot:{},watchlist:[],profit_target_pct:6},mscan={};
 const guess=()=>{const h=location.hostname.split(".");return h[1]=="github"&&h[2]=="io"?h[0]+"/"+location.pathname.split("/")[1]:""};
-$("gr").value=RP();$("gb").value=L.gh_branch||"main";$("gt").value=L.gh_token||"";
-async function testConn(){try{const r=await fetch("https://api.github.com/repos/"+RP(),{headers:H()});const j=await r.json();
- if(!r.ok)return toast("חיבור נכשל ("+r.status+"): "+(r.status==404?"שם ריפו שגוי או שהטוקן לא מקבל גישה אליו":j.message));
- toast(j.permissions&&!j.permissions.push?"מחובר, אבל לטוקן אין הרשאת כתיבה":"✅ החיבור תקין")}catch(e){toast("שגיאת רשת")}}
-function saveSet(){L.gh_repo=$("gr").value.trim();L.gh_branch=$("gb").value.trim()||"main";L.gh_token=$("gt").value.trim();toast("נשמר")}
-const RP=()=>(L.gh_repo||guess()).replace(/^https?:\/\/github\.com\//,"").replace(/\.git$/,"").replace(/\/$/,"").trim();
+$("gr").value=L.gh_repo||guess();$("gb").value=L.gh_branch||"main";$("gt").value=L.gh_token||"";
+async function testConn(){
+ const base=RP(),vs=[...new Set([base,base.replace(/-+$/,""),base.replace(/^-+/,""),base.replace(/^-+|-+$/g,"")])];
+ let last="";
+ for(const v of vs){try{const r=await fetch("https://api.github.com/repos/"+v,{headers:H()});const j=await r.json();
+  if(r.ok){if(v!==base){L.gh_repo=v;$("gr").value=v}
+   return toast(j.permissions&&!j.permissions.push?"מחובר, אבל לטוקן אין הרשאת כתיבה (Contents: Read and write)":"✅ החיבור תקין: "+v)}
+  last=r.status+" "+(j.message||"")}catch(e){return toast("שגיאת רשת")}}
+ toast("חיבור נכשל ("+last+"). 404 = שם הריפו שגוי או שהטוקן לא נבחר לריפו הזה; 401 = טוקן שגוי/פג תוקף")}
+function saveSet(){L.gh_repo=$("gr").value.replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\s]/g,"");$("gr").value=L.gh_repo;L.gh_branch=$("gb").value.trim()||"main";L.gh_token=$("gt").value.replace(/\s/g,"");toast("נשמר")}
+const RP=()=>(L.gh_repo||guess()).replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\s]/g,"").replace(/^https?:\/\/github\.com\//,"").replace(/\.git$/,"").replace(/\/+$/,"");
 const H=()=>({Authorization:"Bearer "+L.gh_token,Accept:"application/vnd.github+json"});
 const rd=async(p,d)=>{try{const r=await fetch("./"+p+"?t="+Date.now());return r.ok?await r.json():d}catch(e){return d}};
 async function save(p,obj){
@@ -109,10 +114,14 @@ async function dispatch(inputs){
 async function commit(p,obj,msg){try{await save(p,obj);if($("rn").checked)await dispatch();toast(msg||"נשמר. יתעדכן אחרי הרצת הסורק (כדקה)")}catch(e){toast(e.message)}}
 
 async function loadAll(){
+  $("st").textContent="טוען…";
+  try{
   [scan,bot,ms,mo,mscan]=await Promise.all([rd("latest_scan.json",{results:[]}),rd("demo_portfolio.json",{}),rd("manual_state.json",{orders:{}}),rd("manual_orders.json",{capital:10000,orders:[]}),rd("manual_scan.json",{})]);
   const c=await rd("config.json",null);if(c)cfg={...cfg,...c};cfg.bot=cfg.bot||{};
+  scan=scan||{};scan.results=Array.isArray(scan.results)?scan.results:[];bot=bot&&typeof bot=="object"?bot:{};ms=ms||{};ms.orders=ms.orders||{};mo=mo||{};mo.orders=Array.isArray(mo.orders)?mo.orders:[];mo.capital=mo.capital||10000;mscan=mscan||{};
   $("st").textContent=`עדכון אחרון: ${scan.updatedAt||"—"} | ${scan.results.length} מניות בסריקה | יעד ${scan.targetPct||6}%`;
-  rScan();rBot();rMy();rWatch();rMan()}
+  }catch(e){$("st").textContent="שגיאה בטעינת הנתונים: "+e.message;return}
+  for(const f of [rScan,rBot,rMy,rWatch,rMan]){try{f()}catch(e){console.error(f.name,e);$("st").textContent+=" | תקלה ב-"+f.name+": "+e.message}}}
 
 function card(r){
   const no=r.gateVerdict.includes("לא להיכנס"),br=r.gateVerdict.includes("פריצה"),g=((r.targetPrice-r.entry)/r.entry*100);
