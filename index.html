@@ -2,38 +2,57 @@
 <html lang="he" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>סורק מניות ותיקי דמו</title>
 <style>
-:root{--bg:#f4f6f8;--card:#fff;--tx:#0f172a;--mu:#556070;--ln:#e2e8f0;--ac:#0f766e;--ok:#15803d;--wr:#b45309;--bd:#b91c1c}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--tx)}
-.w{max-width:980px;margin:auto;padding:14px 12px 60px}.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:14px;margin-bottom:12px}
-.tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px}.tab{border:1px solid var(--ln);background:#fff;padding:8px 13px;border-radius:10px;font-weight:700;cursor:pointer;white-space:nowrap}
-.tab.on{background:var(--ac);color:#fff;border-color:var(--ac)}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:end}
-label{display:block;font-size:.78rem;color:var(--mu);font-weight:600;margin-bottom:3px}input,select{border:1px solid var(--ln);border-radius:9px;padding:8px 10px;font-size:.92rem;max-width:100%}
-button{border:0;background:var(--ac);color:#fff;padding:8px 12px;border-radius:9px;font-weight:700;cursor:pointer}button.s{background:#ecfdf5;color:var(--ac);border:1px solid #a7f3d0}button.d{background:#fef2f2;color:var(--bd);border:1px solid #fecaca}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px;margin-top:12px}.it{border:1px solid var(--ln);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px}
-.hd{display:flex;justify-content:space-between}.b{font-weight:800;font-size:1.05rem}.mu{color:var(--mu);font-size:.8rem}.pos{color:var(--ok);font-weight:700}.neg{color:var(--bd);font-weight:700}.wr{color:var(--wr);font-weight:700}
-.io{display:grid;grid-template-columns:1fr 1fr;gap:6px}.en{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:10px;padding:7px}.ex{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:7px}
-.no{background:#fef2f2;border:1px solid #fecaca;color:var(--bd);border-radius:10px;padding:8px;font-weight:800}.bar{height:8px;background:var(--ln);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac)}
-.kp{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:8px;margin-bottom:10px}.kp div{background:#f8fafc;border:1px solid var(--ln);border-radius:10px;padding:8px}.kp b{display:block;font-size:1.05rem}
-.lr{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:9px 10px;border:1px solid var(--ln);border-radius:10px;margin-bottom:6px}.lr.cl{background:#e5e7eb;color:#4b5563;border-color:#cbd5e1}
-.tag{background:#ecfdf5;color:var(--ac);border-radius:99px;padding:2px 8px;font-size:.74rem;font-weight:800}.cl .tag{background:#cbd5e1;color:#374151}.hide{display:none}h3{margin:10px 0 6px;font-size:1rem}
-#toast{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:9px 14px;border-radius:10px;display:none;z-index:9}
+:root{--bg:#eef2f7;--tx:#0f172a;--mu:#64748b;--ln:#e2e8f0;--ac:#0d9488;--ok:#16a34a;--wr:#d97706;--bd:#dc2626}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:radial-gradient(900px 420px at 90% -5%,#c7d2fe88,transparent),radial-gradient(800px 380px at 0% 0%,#99f6e488,transparent),var(--bg);background-attachment:fixed}
+.w{max-width:980px;margin:auto;padding:14px 12px 70px}
+.card{background:linear-gradient(180deg,#fff,#f8fafc);border:1px solid #e5eaf2;border-radius:20px;padding:14px;margin-bottom:14px;box-shadow:0 1px 0 #fff inset,0 3px 0 #dfe6f0,0 16px 26px -14px #0f172a44}
+.hero{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#fff;border-radius:22px;padding:16px 18px;margin-bottom:14px;background:linear-gradient(135deg,#0f766e,#4f46e5);box-shadow:0 6px 0 #3730a3,0 22px 30px -14px #4f46e5bb}
+.hero b{font-size:1.25rem;text-shadow:0 2px 0 #0004}.hero .mu{color:#e0e7ff}.hero svg{filter:drop-shadow(0 6px 4px #0004);flex:none}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin-bottom:6px}
+.tab{color:var(--tx);border:1px solid var(--ln);background:linear-gradient(180deg,#fff,#f1f5f9);padding:10px 14px;border-radius:14px;font-weight:800;cursor:pointer;white-space:nowrap;box-shadow:0 4px 0 #d5deea;transition:.12s}
+.tab:active,button:active{transform:translateY(3px);box-shadow:0 1px 0 #0003}
+.tab.on{background:linear-gradient(180deg,#2dd4bf,#0d9488);color:#fff;border-color:#0d9488;box-shadow:0 4px 0 #0f766e,0 10px 16px -6px #0d948899}
+.intro{display:flex;gap:12px;align-items:center;background:linear-gradient(135deg,#eef2ff,#ecfeff);border:1px solid #dbeafe;border-radius:16px;padding:10px 14px;margin-bottom:12px;font-size:.88rem;color:#334155;box-shadow:0 3px 0 #dbe7f7}
+.intro .ic{font-size:2rem;filter:drop-shadow(0 4px 2px #0003)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+label{display:block;font-size:.78rem;color:var(--mu);font-weight:700;margin-bottom:3px}
+input,select{border:1px solid #cfd8e6;border-radius:11px;padding:9px 11px;font-size:.93rem;max-width:100%;background:#fff;box-shadow:inset 0 2px 3px #0f172a14;color:var(--tx)}
+input:focus{outline:2px solid #5eead4}
+button{border:0;color:#fff;padding:9px 14px;border-radius:12px;font-weight:800;cursor:pointer;background:linear-gradient(180deg,#2dd4bf,#0d9488);box-shadow:0 4px 0 #0f766e,0 8px 12px -6px #0d948899;transition:.12s}
+button.s{background:linear-gradient(180deg,#fff,#f0fdfa);color:var(--ac);border:1px solid #bfe3dd;box-shadow:0 4px 0 #cde7e3}
+button.d{background:linear-gradient(180deg,#fff,#fef2f2);color:var(--bd);border:1px solid #fecaca;box-shadow:0 4px 0 #f3c9c9}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;margin-top:12px}
+.it{border:1px solid #e5eaf2;border-radius:18px;padding:13px;display:flex;flex-direction:column;gap:9px;background:linear-gradient(180deg,#fff,#f8fafc);box-shadow:0 4px 0 #dfe6f0,0 14px 20px -12px #0f172a55;transition:.15s}.it:hover{transform:translateY(-3px)}
+.hd{display:flex;justify-content:space-between}.b{font-weight:800;font-size:1.05rem}.mu{color:var(--mu);font-size:.8rem}.pos{color:var(--ok);font-weight:800}.neg{color:var(--bd);font-weight:800}.wr{color:var(--wr);font-weight:800}
+.io{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.en{background:linear-gradient(180deg,#f0fdf4,#dcfce7);border:1px solid #bbf7d0;border-radius:13px;padding:8px;box-shadow:0 3px 0 #bbf7d0}
+.ex{background:linear-gradient(180deg,#fffbeb,#fef3c7);border:1px solid #fde68a;border-radius:13px;padding:8px;box-shadow:0 3px 0 #fde68a}
+.no{background:linear-gradient(180deg,#fef2f2,#fee2e2);border:1px solid #fecaca;color:var(--bd);border-radius:13px;padding:9px;font-weight:800;box-shadow:0 3px 0 #fecaca}
+.bar{height:10px;background:#e2e8f0;border-radius:9px;overflow:hidden;box-shadow:inset 0 2px 3px #0003}.bar i{display:block;height:100%;background:linear-gradient(90deg,#2dd4bf,#4f46e5);border-radius:9px}
+.kp{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:10px;margin-bottom:12px}
+.kp div{background:linear-gradient(180deg,#fff,#f1f5f9);border:1px solid var(--ln);border-radius:14px;padding:10px;box-shadow:0 4px 0 #dfe6f0}.kp b{display:block;font-size:1.08rem;margin-top:2px}
+.lr{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:10px 12px;border:1px solid var(--ln);border-radius:14px;margin-bottom:9px;background:linear-gradient(180deg,#fff,#f8fafc);box-shadow:0 3px 0 #dfe6f0}
+.lr.cl{background:linear-gradient(180deg,#e5e7eb,#d1d5db);color:#4b5563;border-color:#cbd5e1;box-shadow:0 3px 0 #b8c0cc}
+.tag{background:#ccfbf1;color:#0f766e;border-radius:99px;padding:2px 9px;font-size:.74rem;font-weight:800}.cl .tag{background:#cbd5e1;color:#374151}
+.hide{display:none}h3{margin:14px 0 8px;font-size:1.02rem}
+#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:10px 16px;border-radius:12px;display:none;z-index:9;box-shadow:0 10px 24px #0006;max-width:92vw}
 </style></head><body><div class="w">
-<div class="card row" style="justify-content:space-between"><div><b>סורק מניות ותיקי דמו</b><div class="mu" id="st">טוען…</div></div><button class="s" onclick="loadAll()">רענן</button></div>
+<div class="hero"><div><b>📈 סורק מניות ותיקי דמו</b><div class="mu" id="st">טוען…</div><button class="s" style="margin-top:8px" onclick="loadAll()">🔄 רענן</button></div><svg width="86" height="70" viewBox="0 0 86 70"><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M12 22v30M34 14v34M56 24v30M76 8v32"/></g><rect x="6" y="30" width="12" height="16" rx="3" fill="#fca5a5"/><rect x="28" y="22" width="12" height="20" rx="3" fill="#86efac"/><rect x="50" y="34" width="12" height="14" rx="3" fill="#fca5a5"/><rect x="70" y="14" width="12" height="20" rx="3" fill="#86efac"/><path d="M6 60Q30 52 44 40T80 6" fill="none" stroke="#fde68a" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/></svg></div>
 <div class="tabs" id="tabs"></div>
 
-<section id="p-scan" class="card"><div class="row">
+<section id="p-scan" class="card"><div class="intro"><span class="ic">🔍</span><div>המניות שהמערכת מצאה לפי 66 בדיקות. <b style="color:#16a34a">ירוק</b> = כניסה מאושרת, <b style="color:#d97706">כתום</b> = המתן לפריצה, <b style="color:#dc2626">אדום</b> = לא להיכנס. 🔔 = קרובה לשער הכניסה.</div></div><div class="row">
 <div><label>סימול</label><input id="fq" oninput="rScan()" style="width:90px"></div>
 <div><label>מצב</label><select id="fv" onchange="rScan()"><option value="">הכל</option><option>מאושר</option><option>פריצה</option><option>לא להיכנס</option></select></div>
 <div><label>רווח מינימלי %</label><input id="fp" type="number" value="0" style="width:80px" oninput="rScan()"></div>
 <label class="tag" style="padding:8px"><input id="fn" type="checkbox" checked onchange="rScan()"> רק קרובות לשער כניסה (עד 2%)</label></div>
 <div class="grid" id="scanG"></div></section>
 
-<section id="p-man" class="card hide"><div class="row">
+<section id="p-man" class="card hide"><div class="intro"><span class="ic">🧪</span><div>הקלד מניות והגדר יעד רווח, ותקבל שער כניסה ושער יציאה לפי כל האינדיקטורים.</div></div><div class="row">
 <div><label>מניות (מופרד בפסיקים)</label><input id="mt" placeholder="AAPL,NVDA" style="width:200px"></div>
 <div><label>יעד רווח %</label><input id="mp" type="number" value="6" step="0.5" style="width:80px"></div>
 <button onclick="runManualScan()">סרוק</button></div><div class="mu" id="mst" style="margin-top:6px"></div><div class="grid" id="manG"></div></section>
 
-<section id="p-bot" class="card hide"><div class="kp" id="botK"></div>
+<section id="p-bot" class="card hide"><div class="intro"><span class="ic">🤖</span><div>הבוט קונה ומוכר לבד, רק כשהמחיר באמת מגיע לשער. הגדר הון התחלתי וראה רווח והפסד. מניות שנמכרו יורדות לרשימה האפורה.</div></div><div class="kp" id="botK"></div>
 <div class="row"><div><label>הון התחלתי $</label><input id="bc" type="number" style="width:110px"></div>
 <div><label>מקס' פוזיציות</label><input id="bm" type="number" style="width:80px"></div>
 <div><label>% מההון לעסקה</label><input id="bpt" type="number" step="0.1" style="width:80px"></div>
@@ -42,7 +61,7 @@ button{border:0;background:var(--ac);color:#fff;padding:8px 12px;border-radius:9
 <button onclick="saveBot(false)">שמור הגדרות</button><button class="d" onclick="if(confirm('לאפס את התיק להון שהוגדר?'))saveBot(true)">אפס תיק</button></div>
 <div id="botL"></div></section>
 
-<section id="p-my" class="card hide"><div class="row">
+<section id="p-my" class="card hide"><div class="intro"><span class="ic">🎯</span><div>קבע שער כניסה ושער מכירה. לא יקנה עד שהמחיר מגיע לשער, ולא ימכור עד שמגיע ליעד. נמכרו = אפור עם הרווחיות.</div></div><div class="row">
 <div><label>הון התחלתי $</label><input id="mc" type="number" style="width:105px" onchange="saveCap()"></div>
 <div><label>מניה</label><input id="oT" style="width:80px" placeholder="NVDA"></div>
 <div><label>סכום $</label><input id="oA" type="number" style="width:90px"></div>
@@ -53,35 +72,39 @@ button{border:0;background:var(--ac);color:#fff;padding:8px 12px;border-radius:9
 <div class="mu" style="margin:6px 0">הפקודה תיקנה רק כשהמחיר באמת מגיע לשער הכניסה, ותימכר בשער המכירה/סטופ. הבדיקה רצה בשרת גם כשהאתר סגור.</div>
 <div class="kp" id="myK"></div><div id="myL"></div></section>
 
-<section id="p-wl" class="card hide"><div class="row"><div><label>הוסף למעקב (נסרק ונסחר ע"י הבוט)</label><input id="wi" placeholder="AAPL"></div><button onclick="addWatch()">הוסף</button>
+<section id="p-wl" class="card hide"><div class="intro"><span class="ic">⭐</span><div>מניות שהבוט והסורק עוקבים אחריהן בכל הרצה.</div></div><div class="row"><div><label>הוסף למעקב (נסרק ונסחר ע"י הבוט)</label><input id="wi" placeholder="AAPL"></div><button onclick="addWatch()">הוסף</button>
 <div><label>יעד רווח לסריקה האוטומטית %</label><input id="wp" type="number" step="0.5" style="width:90px" onchange="saveTarget()"></div></div><div id="wl" style="margin-top:10px"></div></section>
 
-<section id="p-set" class="card hide"><div class="row"><div><label>ריפו (owner/repo)</label><input id="gr" style="width:200px"></div><div><label>branch</label><input id="gb" value="main" style="width:70px"></div>
-<div><label>GitHub Token (fine-grained: Contents + Actions, Read/Write, לריפו הזה בלבד)</label><input id="gt" type="password" style="width:260px"></div><button onclick="saveSet()">שמור</button></div>
+<section id="p-set" class="card hide"><div class="intro"><span class="ic">🔐</span><div>חיבור לריפו כדי שהאתר יוכל לשמור שינויים ולהפעיל סריקות.</div></div><div class="row"><div><label>ריפו (owner/repo)</label><input id="gr" style="width:200px"></div><div><label>branch</label><input id="gb" value="main" style="width:70px"></div>
+<div><label>GitHub Token (fine-grained: Contents + Actions, Read/Write, לריפו הזה בלבד)</label><input id="gt" type="password" style="width:260px"></div><button onclick="saveSet()">שמור</button><button class="s" onclick="testConn()">בדוק חיבור</button></div>
 <div class="mu" style="margin-top:8px">הטוקן נשמר רק בדפדפן שלך (localStorage). בלעדיו האתר במצב קריאה בלבד.</div>
 <label class="tag" style="padding:8px;display:inline-block;margin-top:8px"><input id="rn" type="checkbox" checked> הרץ סורק מיד אחרי כל שינוי</label></section>
 </div><div id="toast"></div>
 <script>
 const $=i=>document.getElementById(i),L=localStorage,f2=x=>Number(x||0).toFixed(2),sg=x=>(x>=0?"+":"")+f2(x);
-const TABS=[["scan","סורק אוטומטי"],["man","בדיקה ידנית"],["bot","תיק בוט"],["my","תיק דמו שלי"],["wl","מעקב"],["set","הגדרות"]];
+const TABS=[["scan","🔍 סורק"],["man","🧪 בדיקה ידנית"],["bot","🤖 תיק בוט"],["my","🎯 תיק דמו שלי"],["wl","⭐ מעקב"],["set","🔐 הגדרות"]];
 $("tabs").innerHTML=TABS.map(([k,t])=>`<button class="tab" data-k="${k}" onclick="tab('${k}')">${t}</button>`).join("");
 function tab(k){document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.k==k));TABS.forEach(([x])=>$("p-"+x).classList.toggle("hide",x!=k))}
 function toast(m){const t=$("toast");t.textContent=m;t.style.display="block";setTimeout(()=>t.style.display="none",3500)}
 let scan={results:[]},bot={},ms={orders:{}},mo={capital:10000,orders:[]},cfg={bot:{},watchlist:[],profit_target_pct:6},mscan={};
 const guess=()=>{const h=location.hostname.split(".");return h[1]=="github"&&h[2]=="io"?h[0]+"/"+location.pathname.split("/")[1]:""};
-$("gr").value=L.gh_repo||guess();$("gb").value=L.gh_branch||"main";$("gt").value=L.gh_token||"";
+$("gr").value=RP();$("gb").value=L.gh_branch||"main";$("gt").value=L.gh_token||"";
+async function testConn(){try{const r=await fetch("https://api.github.com/repos/"+RP(),{headers:H()});const j=await r.json();
+ if(!r.ok)return toast("חיבור נכשל ("+r.status+"): "+(r.status==404?"שם ריפו שגוי או שהטוקן לא מקבל גישה אליו":j.message));
+ toast(j.permissions&&!j.permissions.push?"מחובר, אבל לטוקן אין הרשאת כתיבה":"✅ החיבור תקין")}catch(e){toast("שגיאת רשת")}}
 function saveSet(){L.gh_repo=$("gr").value.trim();L.gh_branch=$("gb").value.trim()||"main";L.gh_token=$("gt").value.trim();toast("נשמר")}
+const RP=()=>(L.gh_repo||guess()).replace(/^https?:\/\/github\.com\//,"").replace(/\.git$/,"").replace(/\/$/,"").trim();
 const H=()=>({Authorization:"Bearer "+L.gh_token,Accept:"application/vnd.github+json"});
 const rd=async(p,d)=>{try{const r=await fetch("./"+p+"?t="+Date.now());return r.ok?await r.json():d}catch(e){return d}};
 async function save(p,obj){
-  if(!L.gh_token||!(L.gh_repo||guess()))throw new Error("הגדר ריפו וטוקן בלשונית הגדרות");
-  const u=`https://api.github.com/repos/${L.gh_repo||guess()}/contents/${p}`;let sha;
+  if(!L.gh_token||!(RP()))throw new Error("הגדר ריפו וטוקן בלשונית הגדרות");
+  const u=`https://api.github.com/repos/${RP()}/contents/${p}`;let sha;
   const g=await fetch(u+"?ref="+(L.gh_branch||"main"),{headers:H()});if(g.ok)sha=(await g.json()).sha;
   const body={message:"update "+p+" [skip ci]",branch:L.gh_branch||"main",sha,content:btoa(unescape(encodeURIComponent(JSON.stringify(obj,null,2))))};
-  const r=await fetch(u,{method:"PUT",headers:H(),body:JSON.stringify(body)});if(!r.ok)throw new Error("שמירה נכשלה: "+r.status);
+  const r=await fetch(u,{method:"PUT",headers:H(),body:JSON.stringify(body)});if(!r.ok){let m="";try{m=(await r.json()).message}catch(e){}throw new Error("שמירה נכשלה ("+r.status+"): "+(r.status==404?"הריפו או הטוקן לא נכונים. בדוק שם owner/repo והרשאת Contents = Read and write. לחץ 'בדוק חיבור' בהגדרות":m))}
 }
 async function dispatch(inputs){
-  const r=await fetch(`https://api.github.com/repos/${L.gh_repo||guess()}/actions/workflows/scanner.yml/dispatches`,{method:"POST",headers:H(),body:JSON.stringify({ref:L.gh_branch||"main",inputs:inputs||{}})});
+  const r=await fetch(`https://api.github.com/repos/${RP()}/actions/workflows/scanner.yml/dispatches`,{method:"POST",headers:H(),body:JSON.stringify({ref:L.gh_branch||"main",inputs:inputs||{}})});
   if(!r.ok)throw new Error("הפעלת הסריקה נכשלה: "+r.status)}
 async function commit(p,obj,msg){try{await save(p,obj);if($("rn").checked)await dispatch();toast(msg||"נשמר. יתעדכן אחרי הרצת הסורק (כדקה)")}catch(e){toast(e.message)}}
 
@@ -130,7 +153,7 @@ function lists(a){const g=s=>a.filter(o=>s.includes(o.status));
   <h3>נמכרו / סגורות</h3>${g(["closed","rejected"]).reverse().map(ordRow).join("")||'<div class="mu">אין</div>'}`}
 
 function rBot(){const b=cfg.bot,s=bot.summary||{};$("bc").value=bot.initial_capital||b.initial_capital||10000;$("bm").value=b.max_positions||6;$("bpt").value=b.per_trade_pct||16.7;$("bs").value=b.min_score||.65;$("be").checked=b.enabled!==false;
-  $("botK").innerHTML=kpis(s);$("botL").innerHTML=lists(bot.orders||[])}
+  if(!bot.orders){$("botK").innerHTML='<div style="grid-column:1/-1">⏳ הסורק עוד לא רץ בפורמט החדש. היכנס ל-Actions ← Run workflow.</div>';$("botL").innerHTML="";return}$("botK").innerHTML=kpis(s);$("botL").innerHTML=lists(bot.orders)}
 function saveBot(reset){const b=cfg.bot;b.initial_capital=Math.max(100,+$("bc").value||10000);b.max_positions=+$("bm").value||6;b.per_trade_pct=+$("bpt").value||16.7;b.min_score=+$("bs").value||.65;b.enabled=$("be").checked;
   if(reset)b.reset_id=String(Date.now());commit("config.json",cfg)}
 function botRemove(t){cfg.bot.actions=(cfg.bot.actions||[]).slice(-50);cfg.bot.actions.push({id:String(Date.now()),type:"close",ticker:t});commit("config.json",cfg,"הבקשה נשלחה; המניה תיסגר בהרצה הבאה")}
