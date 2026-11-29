@@ -1,134 +1,202 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="he" dir="rtl"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f2a47">
 <title>סורק מניות ותיקי דמו</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#eef2f7;--tx:#0f172a;--mu:#64748b;--ln:#e2e8f0;--ac:#0d9488;--ok:#16a34a;--wr:#d97706;--bd:#dc2626}
-*{box-sizing:border-box;min-width:0}html,body{overflow-x:clip;max-width:100%;touch-action:pan-y pinch-zoom}.w{overflow-x:clip}body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:radial-gradient(900px 420px at 90% -5%,#c7d2fe88,transparent),radial-gradient(800px 380px at 0% 0%,#99f6e488,transparent),var(--bg);background-attachment:fixed}
-.w{max-width:980px;margin:auto;padding:14px 12px 70px}
-.card{background:linear-gradient(180deg,#fff,#f8fafc);border:1px solid #e5eaf2;border-radius:20px;padding:14px;margin-bottom:14px;box-shadow:0 1px 0 #fff inset,0 3px 0 #dfe6f0,0 16px 26px -14px #0f172a44}
-.hero{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#fff;border-radius:22px;padding:16px 18px;margin-bottom:14px;background:linear-gradient(135deg,#0f766e,#4f46e5);box-shadow:0 6px 0 #3730a3,0 22px 30px -14px #4f46e5bb}
-.hero b{font-size:1.25rem;text-shadow:0 2px 0 #0004}.hero .mu{color:#e0e7ff}.hero svg{filter:drop-shadow(0 6px 4px #0004);flex:none}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin-bottom:6px}
-.tab{color:var(--tx);border:1px solid var(--ln);background:linear-gradient(180deg,#fff,#f1f5f9);padding:10px 14px;border-radius:14px;font-weight:800;cursor:pointer;white-space:nowrap;box-shadow:0 4px 0 #d5deea;transition:.12s}
-.tab:active,button:active{transform:translateY(3px);box-shadow:0 1px 0 #0003}
-.tab.on{background:linear-gradient(180deg,#2dd4bf,#0d9488);color:#fff;border-color:#0d9488;box-shadow:0 4px 0 #0f766e,0 10px 16px -6px #0d948899}
-.intro{display:flex;gap:12px;align-items:center;background:linear-gradient(135deg,#eef2ff,#ecfeff);border:1px solid #dbeafe;border-radius:16px;padding:10px 14px;margin-bottom:12px;font-size:.88rem;color:#334155;box-shadow:0 3px 0 #dbe7f7}
-.intro .ic{font-size:2rem;filter:drop-shadow(0 4px 2px #0003)}
-.row{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
-label{display:block;font-size:.78rem;color:var(--mu);font-weight:700;margin-bottom:3px}
-input,select{border:1px solid #cfd8e6;border-radius:11px;padding:9px 11px;font-size:.93rem;max-width:100%;background:#fff;box-shadow:inset 0 2px 3px #0f172a14;color:var(--tx)}
-input:focus{outline:2px solid #5eead4}
-button{border:0;color:#fff;padding:9px 14px;border-radius:12px;font-weight:800;cursor:pointer;background:linear-gradient(180deg,#2dd4bf,#0d9488);box-shadow:0 4px 0 #0f766e,0 8px 12px -6px #0d948899;transition:.12s}
-button.s{background:linear-gradient(180deg,#fff,#f0fdfa);color:var(--ac);border:1px solid #bfe3dd;box-shadow:0 4px 0 #cde7e3}
-button.d{background:linear-gradient(180deg,#fff,#fef2f2);color:var(--bd);border:1px solid #fecaca;box-shadow:0 4px 0 #f3c9c9}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;margin-top:12px}
-.it{border:1px solid #e5eaf2;border-radius:18px;padding:13px;display:flex;flex-direction:column;gap:9px;background:linear-gradient(180deg,#fff,#f8fafc);box-shadow:0 4px 0 #dfe6f0,0 14px 20px -12px #0f172a55;transition:.15s}.it:hover{transform:translateY(-3px)}
-.hd{display:flex;justify-content:space-between}.b{font-weight:800;font-size:1.05rem}.mu{color:var(--mu);font-size:.8rem}.pos{color:var(--ok);font-weight:800}.neg{color:var(--bd);font-weight:800}.wr{color:var(--wr);font-weight:800}
-.io{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.en{background:linear-gradient(180deg,#f0fdf4,#dcfce7);border:1px solid #bbf7d0;border-radius:13px;padding:8px;box-shadow:0 3px 0 #bbf7d0}
-.ex{background:linear-gradient(180deg,#fffbeb,#fef3c7);border:1px solid #fde68a;border-radius:13px;padding:8px;box-shadow:0 3px 0 #fde68a}
-.no{background:linear-gradient(180deg,#fef2f2,#fee2e2);border:1px solid #fecaca;color:var(--bd);border-radius:13px;padding:9px;font-weight:800;box-shadow:0 3px 0 #fecaca}
-.bar{height:10px;background:#e2e8f0;border-radius:9px;overflow:hidden;box-shadow:inset 0 2px 3px #0003}.bar i{display:block;height:100%;background:linear-gradient(90deg,#2dd4bf,#4f46e5);border-radius:9px}
-.kp{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:10px;margin-bottom:12px}
-.kp div{background:linear-gradient(180deg,#fff,#f1f5f9);border:1px solid var(--ln);border-radius:14px;padding:10px;box-shadow:0 4px 0 #dfe6f0}.kp b{display:block;font-size:1.08rem;margin-top:2px}
-.lr{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:10px 12px;border:1px solid var(--ln);border-radius:14px;margin-bottom:9px;background:linear-gradient(180deg,#fff,#f8fafc);box-shadow:0 3px 0 #dfe6f0}
-.lr.cl{background:linear-gradient(180deg,#e5e7eb,#d1d5db);color:#4b5563;border-color:#cbd5e1;box-shadow:0 3px 0 #b8c0cc}
-.tag{background:#ccfbf1;color:#0f766e;border-radius:99px;padding:2px 9px;font-size:.74rem;font-weight:800}.cl .tag{background:#cbd5e1;color:#374151}
-.hide{display:none}h3{margin:14px 0 8px;font-size:1.02rem}
-#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:10px 16px;border-radius:12px;display:none;z-index:9;box-shadow:0 10px 24px #0006;max-width:92vw}
-</style></head><body><div class="w">
-<div class="hero"><div style="min-width:0"><b>📈 סורק מניות ותיקי דמו</b> <span class="tag" style="background:#fff3;color:#fff">v5</span><div class="mu" id="st">טוען…</div><button class="s" style="margin-top:8px" onclick="loadAll()">🔄 רענן</button></div><svg width="70" height="58" viewBox="0 0 86 70"><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M12 22v30M34 14v34M56 24v30M76 8v32"/></g><rect x="6" y="30" width="12" height="16" rx="3" fill="#fca5a5"/><rect x="28" y="22" width="12" height="20" rx="3" fill="#86efac"/><rect x="50" y="34" width="12" height="14" rx="3" fill="#fca5a5"/><rect x="70" y="14" width="12" height="20" rx="3" fill="#86efac"/><path d="M6 60Q30 52 44 40T80 6" fill="none" stroke="#fde68a" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/></svg></div>
-<div class="tabs" id="tabs"></div>
+:root{--bg:#f4f6f9;--card:#fff;--ink:#0f172a;--mut:#64748b;--line:#e4e8ef;--navy:#0f2a47;--acc:#0b7285;--accd:#095a69;
+--up:#15803d;--upbg:#ecfdf3;--dn:#b91c1c;--dnbg:#fef2f2;--wr:#b45309;--wrbg:#fffbeb;--r:14px;--nav:64px}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;max-width:100%;overflow-x:hidden;overflow-x:clip;touch-action:pan-y}
+body{font-family:Heebo,-apple-system,"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.45;
+padding-bottom:calc(var(--nav) + env(safe-area-inset-bottom) + 18px);overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+.num{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap;font-variant-numeric:tabular-nums}
+.hide{display:none!important}
+.top{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;padding:calc(env(safe-area-inset-top) + 12px) 16px 12px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.top h1{margin:0;font-size:1.08rem;font-weight:700;letter-spacing:.2px}
+.top .sub{font-size:.76rem;color:#b9c8da;margin-top:2px;line-height:1.35}
+.ib{flex:none;width:42px;height:42px;border-radius:12px;border:1px solid #ffffff33;background:#ffffff14;color:#fff;display:grid;place-items:center;cursor:pointer;padding:0}
+.ib svg{width:20px;height:20px}.ib:active{background:#ffffff2e}
+main{max-width:760px;margin:0 auto;padding:16px 14px}
+.ph{margin:2px 2px 14px}.ph h2{margin:0;font-size:1.2rem;font-weight:800}.ph p{margin:3px 0 0;color:var(--mut);font-size:.85rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin-bottom:14px;box-shadow:0 1px 2px #0f172a0a}
+.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.f .full{grid-column:1/-1}
+.fld label{display:block;font-size:.78rem;font-weight:600;color:var(--mut);margin-bottom:5px}
+input,select{width:100%;height:46px;border:1px solid #cfd6e1;border-radius:10px;padding:0 12px;font:inherit;font-size:16px;background:#fff;color:var(--ink);appearance:none;-webkit-appearance:none}
+input[dir=ltr]{text-align:left}
+input:focus,select:focus{outline:2px solid #67b5c4;outline-offset:0;border-color:var(--acc)}
+select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2364748b' stroke-width='2'/%3E%3C/svg%3E") no-repeat left 12px center;padding-left:32px}
+.btn{height:46px;border:0;border-radius:10px;background:var(--acc);color:#fff;font:inherit;font-weight:700;font-size:.95rem;padding:0 16px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.1s}
+.btn:active{transform:scale(.98);background:var(--accd)}
+.btn.ghost{background:#fff;color:var(--acc);border:1px solid #b5d5dc}.btn.ghost:active{background:#eef7f9}
+.btn.danger{background:#fff;color:var(--dn);border:1px solid #f1c4c4}.btn.danger:active{background:var(--dnbg)}
+.btn.sm{height:38px;font-size:.84rem;padding:0 12px}.btn.blk{width:100%}
+.btns{display:flex;gap:10px;flex-wrap:wrap}.btns .btn{flex:1 1 140px}
+.chk{display:flex;align-items:center;gap:10px;min-height:46px;font-weight:600;font-size:.92rem}
+input[type=checkbox]{-webkit-appearance:checkbox;appearance:auto;width:22px;height:22px;flex:none;padding:0;border-radius:6px;accent-color:var(--acc)}
+.hint{color:var(--mut);font-size:.8rem;margin-top:8px}
+.sec{font-size:.78rem;font-weight:700;color:var(--mut);letter-spacing:.4px;margin:20px 2px 8px;display:flex;justify-content:space-between}
+.list{display:grid;gap:12px}
+.sc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px;box-shadow:0 1px 2px #0f172a0a;display:grid;gap:12px}
+.sc-h{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.tk{font-size:1.2rem;font-weight:800;letter-spacing:.3px}
+.px{text-align:start;flex:none}.px .big{font-size:1.2rem;font-weight:700}
+.chg{font-size:.82rem;font-weight:700}.up{color:var(--up)}.dn{color:var(--dn)}.wr{color:var(--wr)}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:99px;font-size:.74rem;font-weight:700}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.pill.ok{background:var(--upbg);color:var(--up)}.pill.wr{background:var(--wrbg);color:var(--wr)}.pill.no{background:var(--dnbg);color:var(--dn)}
+.pill.nt{background:#eef2f7;color:#475569}.pill.nt::before{display:none}.pill.near{background:#e0f2f6;color:var(--accd)}
+.score{display:grid;gap:5px}.score .l{display:flex;justify-content:space-between;font-size:.78rem;color:var(--mut);font-weight:600}.score .l b{color:var(--ink)}
+.bar{height:7px;background:#e8ecf2;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#3aa0b3,var(--navy));border-radius:9px}
+.lv{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lv>div{border-radius:11px;padding:10px 12px;border:1px solid var(--line);background:#f8fafc}
+.lv .in{background:var(--upbg);border-color:#c9ecd6}.lv .out{background:var(--wrbg);border-color:#f1e0b0}
+.lv small{display:block;color:var(--mut);font-size:.74rem;font-weight:600}.lv b{display:block;font-size:1.12rem;margin:1px 0}.lv em{font-style:normal;font-size:.76rem;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.8rem;color:var(--mut)}.meta b{color:var(--ink);font-weight:700}
+.alert{background:var(--dnbg);border:1px solid #f4cccc;color:var(--dn);border-radius:10px;padding:9px 12px;font-size:.84rem;font-weight:600}
+.note{margin:0;font-size:.8rem;color:var(--mut);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.empty{background:#fff;border:1px dashed #cdd5e0;border-radius:var(--r);padding:26px 16px;text-align:center;color:var(--mut);font-size:.9rem}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.k{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;box-shadow:0 1px 2px #0f172a0a}
+.k>span{display:block;font-size:.76rem;color:var(--mut);font-weight:600}.k>b{display:block;font-size:1.12rem;margin-top:2px;font-weight:700}
+.k.main{grid-column:1/-1;background:linear-gradient(135deg,#0f2a47,#14456b);border:0;color:#fff}.k.main>span{color:#b9c8da}.k.main>b{font-size:1.7rem;font-weight:800}
+.k.main em{display:block;margin-top:2px;font-style:normal;font-weight:700;font-size:.9rem}.k.main .up{color:#6ee7a0}.k.main .dn{color:#fca5a5}
+.ord{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:grid;gap:10px;box-shadow:0 1px 2px #0f172a0a}
+.ord.cl{background:#eceef2;border-color:#d3d8e0;color:#5b6676;box-shadow:none}
+.oh{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.oh .t{font-size:1.08rem;font-weight:800}.chip2{display:inline-block;margin-inline-start:8px;padding:2px 9px;border-radius:99px;font-size:.72rem;font-weight:700;background:#e0f2f6;color:var(--accd);vertical-align:middle}
+.ord.cl .chip2{background:#d5dae2;color:#4b5563}
+.pl{text-align:start;font-weight:800;font-size:1rem}.pl small{display:block;font-weight:700;font-size:.78rem}
+.od{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px;font-size:.82rem}.od>div>span{color:var(--mut)}.od b{font-weight:700;color:var(--ink)}.ord.cl .od b{color:#3b4452}
+.oa{display:flex;gap:8px;flex-wrap:wrap}.oa .btn{flex:1 1 90px}
+.dg{margin-top:12px;font-size:.86rem;line-height:1.8}.dg .ok{color:var(--up);font-weight:700}.dg .bad{color:var(--dn);font-weight:700}
+.dg .opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+nav{position:fixed;bottom:0;inset-inline:0;z-index:30;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(6,1fr);padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -4px 16px #0f172a0d}
+nav button{height:var(--nav);border:0;background:none;color:#8a95a6;font:inherit;font-size:.66rem;font-weight:600;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;position:relative;padding:0 2px}
+nav svg{width:22px;height:22px}
+nav button.on{color:var(--acc)}nav button.on::before{content:"";position:absolute;top:0;width:28px;height:3px;border-radius:0 0 3px 3px;background:var(--acc)}
+#toast{position:fixed;inset-inline:14px;bottom:calc(var(--nav) + env(safe-area-inset-bottom) + 14px);margin:auto;max-width:460px;background:#0f172a;color:#fff;padding:12px 16px;border-radius:12px;font-size:.88rem;z-index:50;display:none;box-shadow:0 10px 28px #0f172a55}
+.sheet{position:fixed;inset:0;z-index:60;background:#0f172a66;display:flex;align-items:flex-end;justify-content:center}
+.sheet>div{width:100%;max-width:520px;background:#fff;border-radius:18px 18px 0 0;padding:18px 16px calc(env(safe-area-inset-bottom) + 18px);display:grid;gap:14px}
+.sheet h4{margin:0;font-size:1.05rem}.sheet p{margin:0;color:var(--mut);font-size:.88rem}
+@media(min-width:700px){.list{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<header class="top"><div style="min-width:0"><h1>סורק מניות ותיקי דמו</h1><div class="sub" id="st">טוען…</div></div>
+<button class="ib" onclick="loadAll()" aria-label="רענן"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></button></header>
 
-<section id="p-scan" class="card"><div class="intro"><span class="ic">🔍</span><div>המניות שהמערכת מצאה לפי 66 בדיקות. <b style="color:#16a34a">ירוק</b> = כניסה מאושרת, <b style="color:#d97706">כתום</b> = המתן לפריצה, <b style="color:#dc2626">אדום</b> = לא להיכנס. 🔔 = קרובה לשער הכניסה.</div></div><div class="row">
-<div><label>סימול</label><input id="fq" oninput="rScan()" style="width:90px"></div>
-<div><label>מצב</label><select id="fv" onchange="rScan()"><option value="">הכל</option><option>מאושר</option><option>פריצה</option><option>לא להיכנס</option></select></div>
-<div><label>רווח מינימלי %</label><input id="fp" type="number" value="0" style="width:80px" oninput="rScan()"></div>
-<label class="tag" style="padding:8px"><input id="fn" type="checkbox" checked onchange="rScan()"> רק קרובות לשער כניסה (עד 2%)</label></div>
-<div class="grid" id="scanG"></div></section>
+<main>
+<section id="p-scan"><div class="ph"><h2>סורק אוטומטי</h2><p>מניות שעוברות את 66 הבדיקות ונמצאות קרובות לשער כניסה.</p></div>
+<div class="card"><div class="f">
+<div class="fld"><label>חיפוש סימול</label><input id="fq" dir="ltr" autocapitalize="characters" oninput="rScan()"></div>
+<div class="fld"><label>רווח מינימלי %</label><input id="fp" type="number" inputmode="decimal" value="0" oninput="rScan()"></div>
+<div class="fld full"><label>מצב</label><select id="fv" onchange="rScan()"><option value="">הכל</option><option value="מאושר">כניסה מאושרת</option><option value="פריצה">ממתין לפריצה</option><option value="לא להיכנס">לא להיכנס</option></select></div>
+<label class="chk full"><input id="fn" type="checkbox" checked onchange="rScan()">להציג רק מניות קרובות לשער כניסה (עד 2%)</label></div></div>
+<div class="list" id="scanG"></div></section>
 
-<section id="p-man" class="card hide"><div class="intro"><span class="ic">🧪</span><div>הקלד מניות והגדר יעד רווח, ותקבל שער כניסה ושער יציאה לפי כל האינדיקטורים.</div></div><div class="row">
-<div><label>מניות (מופרד בפסיקים)</label><input id="mt" placeholder="AAPL,NVDA" style="width:200px"></div>
-<div><label>יעד רווח %</label><input id="mp" type="number" value="6" step="0.5" style="width:80px"></div>
-<button onclick="runManualScan()">סרוק</button></div><div class="mu" id="mst" style="margin-top:6px"></div><div class="grid" id="manG"></div></section>
+<section id="p-man" class="hide"><div class="ph"><h2>בדיקה ידנית</h2><p>קבל שער כניסה ושער יציאה לכל מניה לפי יעד הרווח שתגדיר.</p></div>
+<div class="card"><div class="f"><div class="fld"><label>מניות (מופרד בפסיקים)</label><input id="mt" dir="ltr" placeholder="AAPL, NVDA" autocapitalize="characters"></div>
+<div class="fld"><label>יעד רווח %</label><input id="mp" type="number" inputmode="decimal" value="6" step="0.5"></div>
+<button class="btn full" onclick="runManualScan()">הרץ בדיקה</button></div><div class="hint" id="mst"></div></div>
+<div class="list" id="manG"></div></section>
 
-<section id="p-bot" class="card hide"><div class="intro"><span class="ic">🤖</span><div>הבוט קונה ומוכר לבד, רק כשהמחיר באמת מגיע לשער. הגדר הון התחלתי וראה רווח והפסד. מניות שנמכרו יורדות לרשימה האפורה.</div></div><div class="kp" id="botK"></div>
-<div class="row"><div><label>הון התחלתי $</label><input id="bc" type="number" style="width:110px"></div>
-<div><label>מקס' פוזיציות</label><input id="bm" type="number" style="width:80px"></div>
-<div><label>% מההון לעסקה</label><input id="bpt" type="number" step="0.1" style="width:80px"></div>
-<div><label>ציון מינימלי (0-1)</label><input id="bs" type="number" step="0.01" style="width:80px"></div>
-<label class="tag" style="padding:8px"><input id="be" type="checkbox"> בוט פעיל</label>
-<button onclick="saveBot(false)">שמור הגדרות</button><button class="d" onclick="if(confirm('לאפס את התיק להון שהוגדר?'))saveBot(true)">אפס תיק</button></div>
+<section id="p-bot" class="hide"><div class="ph"><h2>תיק בוט</h2><p>הבוט קונה ומוכר אוטומטית, רק כשהמחיר מגיע לשער.</p></div>
+<div class="kpis" id="botK"></div>
+<div class="card"><div class="f"><div class="fld"><label>הון התחלתי ($)</label><input id="bc" type="number" inputmode="decimal"></div>
+<div class="fld"><label>מקסימום פוזיציות</label><input id="bm" type="number" inputmode="numeric"></div>
+<div class="fld"><label>% מההון לעסקה</label><input id="bpt" type="number" inputmode="decimal" step="0.1"></div>
+<div class="fld"><label>ציון מינימלי (0 עד 1)</label><input id="bs" type="number" inputmode="decimal" step="0.01"></div>
+<label class="chk full"><input id="be" type="checkbox">הבוט פעיל</label>
+<div class="btns full"><button class="btn" onclick="saveBot(false)">שמור הגדרות</button><button class="btn danger" onclick="resetBot()">אפס תיק</button></div></div></div>
 <div id="botL"></div></section>
 
-<section id="p-my" class="card hide"><div class="intro"><span class="ic">🎯</span><div>קבע שער כניסה ושער מכירה. לא יקנה עד שהמחיר מגיע לשער, ולא ימכור עד שמגיע ליעד. נמכרו = אפור עם הרווחיות.</div></div><div class="row">
-<div><label>הון התחלתי $</label><input id="mc" type="number" style="width:105px" onchange="saveCap()"></div>
-<div><label>מניה</label><input id="oT" style="width:80px" placeholder="NVDA"></div>
-<div><label>סכום $</label><input id="oA" type="number" style="width:90px"></div>
-<div><label>שער כניסה</label><input id="oE" type="number" step="0.01" style="width:90px"></div>
-<div><label>שער מכירה</label><input id="oX" type="number" step="0.01" style="width:90px"></div>
-<div><label>סטופ (אופציונלי)</label><input id="oS" type="number" step="0.01" style="width:90px"></div>
-<button onclick="addOrder()">הצב פקודה</button></div>
-<div class="mu" style="margin:6px 0">הפקודה תיקנה רק כשהמחיר באמת מגיע לשער הכניסה, ותימכר בשער המכירה/סטופ. הבדיקה רצה בשרת גם כשהאתר סגור.</div>
-<div class="kp" id="myK"></div><div id="myL"></div></section>
+<section id="p-my" class="hide"><div class="ph"><h2>תיק הדמו שלי</h2><p>הגדר שער כניסה ושער מכירה. הקנייה והמכירה מתבצעות רק כשהמחיר מגיע אליהם.</p></div>
+<div class="kpis" id="myK"></div>
+<div class="card"><div class="f"><div class="fld"><label>הון התחלתי ($)</label><input id="mc" type="number" inputmode="decimal" onchange="saveCap()"></div>
+<div class="fld"><label>מניה</label><input id="oT" dir="ltr" autocapitalize="characters" placeholder="NVDA"></div>
+<div class="fld"><label>סכום ($)</label><input id="oA" type="number" inputmode="decimal"></div>
+<div class="fld"><label>שער כניסה</label><input id="oE" type="number" inputmode="decimal" step="0.01"></div>
+<div class="fld"><label>שער מכירה</label><input id="oX" type="number" inputmode="decimal" step="0.01"></div>
+<div class="fld"><label>סטופ לוס (אופציונלי)</label><input id="oS" type="number" inputmode="decimal" step="0.01"></div>
+<button class="btn full" onclick="addOrder()">הצב פקודה</button></div>
+<div class="hint">הבדיקה רצה בשרת גם כשהאתר סגור. מניה שנמכרה מוצגת באפור עם הרווחיות שלה.</div></div>
+<div id="myL"></div></section>
 
-<section id="p-wl" class="card hide"><div class="intro"><span class="ic">⭐</span><div>מניות שהבוט והסורק עוקבים אחריהן בכל הרצה.</div></div><div class="row"><div><label>הוסף למעקב (נסרק ונסחר ע"י הבוט)</label><input id="wi" placeholder="AAPL"></div><button onclick="addWatch()">הוסף</button>
-<div><label>יעד רווח לסריקה האוטומטית %</label><input id="wp" type="number" step="0.5" style="width:90px" onchange="saveTarget()"></div></div><div id="wl" style="margin-top:10px"></div></section>
+<section id="p-wl" class="hide"><div class="ph"><h2>רשימת מעקב</h2><p>מניות שהבוט והסורק עוקבים אחריהן בכל הרצה.</p></div>
+<div class="card"><div class="f"><div class="fld"><label>הוסף מניה</label><input id="wi" dir="ltr" autocapitalize="characters" placeholder="AAPL"></div>
+<div class="fld"><label>יעד רווח לסריקה %</label><input id="wp" type="number" inputmode="decimal" step="0.5" onchange="saveTarget()"></div>
+<button class="btn full" onclick="addWatch()">הוסף למעקב</button></div></div><div class="list" id="wl"></div></section>
 
-<section id="p-set" class="card hide"><div class="intro"><span class="ic">🔐</span><div>חיבור לריפו כדי שהאתר יוכל לשמור שינויים ולהפעיל סריקות.</div></div><div class="row"><div><label>ריפו (owner/repo)</label><input dir="ltr" id="gr" style="width:200px"></div><div><label>branch</label><input dir="ltr" id="gb" value="main" style="width:70px"></div>
-<div><label>GitHub Token (fine-grained: Contents + Actions, Read/Write, לריפו הזה בלבד)</label><input dir="ltr" id="gt" type="password" style="width:260px"></div><button onclick="saveSet()">שמור</button><button class="s" onclick="testConn()">בדוק חיבור</button></div><div id="diag" class="mu" style="margin-top:10px;line-height:1.7"></div>
-<div class="mu" style="margin-top:8px">הטוקן נשמר רק בדפדפן שלך (localStorage). בלעדיו האתר במצב קריאה בלבד.</div>
-<label class="tag" style="padding:8px;display:inline-block;margin-top:8px"><input id="rn" type="checkbox" checked> הרץ סורק מיד אחרי כל שינוי</label></section>
-</div><div id="toast"></div>
+<section id="p-set" class="hide"><div class="ph"><h2>הגדרות חיבור</h2><p>חיבור לריפו ב-GitHub כדי לשמור שינויים ולהפעיל סריקות.</p></div>
+<div class="card"><div class="f"><div class="fld"><label>ריפו (owner/repo)</label><input id="gr" dir="ltr" autocapitalize="off" autocorrect="off"></div>
+<div class="fld"><label>Branch</label><input id="gb" dir="ltr" value="main" autocapitalize="off"></div>
+<div class="fld full"><label>GitHub Token (Contents ו-Actions: Read and write)</label><input id="gt" dir="ltr" type="password" autocapitalize="off" autocorrect="off"></div>
+<div class="btns full"><button class="btn" onclick="saveSet()">שמור</button><button class="btn ghost" onclick="testConn()">בדוק חיבור</button></div>
+<label class="chk full"><input id="rn" type="checkbox" checked>הרץ סורק מיד אחרי כל שינוי</label></div>
+<div class="dg" id="diag"></div><div class="hint">הטוקן נשמר רק בדפדפן שלך (localStorage). בלעדיו האתר במצב קריאה בלבד.</div></div></section>
+</main>
+
+<nav id="nav"></nav><div id="toast"></div>
+<div class="sheet hide" id="sheet"><div><h4 id="shT"></h4><p id="shP"></p><input id="shI" type="number" inputmode="decimal" step="0.01"><div class="btns"><button class="btn ghost" id="shN">ביטול</button><button class="btn" id="shY">אישור</button></div></div></div>
+
 <script>
 const $=i=>document.getElementById(i),L=localStorage,f2=x=>Number(x||0).toFixed(2),sg=x=>(x>=0?"+":"")+f2(x);
-const TABS=[["scan","🔍 סורק"],["man","🧪 בדיקה ידנית"],["bot","🤖 תיק בוט"],["my","🎯 תיק דמו שלי"],["wl","⭐ מעקב"],["set","🔐 הגדרות"]];
-$("tabs").innerHTML=TABS.map(([k,t])=>`<button class="tab" data-k="${k}" onclick="tab('${k}')">${t}</button>`).join("");
-function tab(k){document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.k==k));TABS.forEach(([x])=>$("p-"+x).classList.toggle("hide",x!=k))}
-function toast(m){const t=$("toast");t.textContent=m;t.style.display="block";setTimeout(()=>t.style.display="none",3500)}
+const N=x=>`<span class="num">${x}</span>`,USD=x=>N("$"+f2(x)),USDs=x=>N((x>=0?"+$":"-$")+f2(Math.abs(x))),PCT=x=>N(sg(x)+"%");
+const IC={
+scan:'<path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/>',man:'<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>',
+bot:'<rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 16h6"/>',
+my:'<rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7M3 13h18"/>',
+wl:'<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.9z"/>',
+set:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>'};
+const TABS=[["scan","סורק"],["man","בדיקה"],["bot","בוט"],["my","התיק שלי"],["wl","מעקב"],["set","הגדרות"]];
+$("nav").innerHTML=TABS.map(([k,t])=>`<button data-k="${k}" onclick="tab('${k}')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>${t}</button>`).join("");
+function tab(k){document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.k==k));TABS.forEach(([x])=>$("p-"+x).classList.toggle("hide",x!=k));scrollTo(0,0)}
+let tt;function toast(m){const t=$("toast");t.textContent=m;t.style.display="block";clearTimeout(tt);tt=setTimeout(()=>t.style.display="none",4200)}
+function ask(title,o={}){return new Promise(res=>{$("shT").textContent=title;$("shP").textContent=o.text||"";$("shP").classList.toggle("hide",!o.text);
+ const i=$("shI");i.classList.toggle("hide",!o.input);i.value=o.val??"";const y=$("shY");y.textContent=o.ok||"אישור";y.className="btn"+(o.danger?" danger":"");
+ const done=v=>{$("sheet").classList.add("hide");res(v)};$("shN").onclick=()=>done(null);y.onclick=()=>done(o.input?(i.value===""?null:i.value):true);$("sheet").classList.remove("hide");if(o.input)setTimeout(()=>i.focus(),50)})}
+
 let scan={results:[]},bot={},ms={orders:{}},mo={capital:10000,orders:[]},cfg={bot:{},watchlist:[],profit_target_pct:6},mscan={};
 const guess=()=>{const h=location.hostname.split(".");return h[1]=="github"&&h[2]=="io"?h[0]+"/"+location.pathname.split("/")[1]:""};
 $("gr").value=L.gh_repo||guess();$("gb").value=L.gh_branch||"main";$("gt").value=L.gh_token||"";
-const CL=x=>String(x||"").replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\s]/g,"");
+const CL=x=>String(x||"").replace(/[‎‏‪-‮⁦-⁩\s]/g,"");
 const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function pick(n){L.gh_repo=n;$("gr").value=n;toast("נבחר: "+n+" — לחץ בדוק חיבור שוב");testConn()}
+const RP=()=>(L.gh_repo||guess()).replace(/[‎‏‪-‮⁦-⁩\s]/g,"").replace(/^https?:\/\/github\.com\//,"").replace(/\.git$/,"").replace(/\/+$/,"");
+const H=()=>({Authorization:"Bearer "+L.gh_token,Accept:"application/vnd.github+json"});
+function saveSet(){L.gh_repo=CL($("gr").value);$("gr").value=L.gh_repo;L.gh_branch=CL($("gb").value)||"main";L.gh_token=CL($("gt").value);toast("ההגדרות נשמרו")}
+function pick(n){L.gh_repo=n;$("gr").value=n;testConn()}
 async function testConn(){
- const out=$("diag"),say=h=>out.innerHTML=h;
+ const say=h=>$("diag").innerHTML=h,OK=t=>`<div><span class="ok">✓</span> ${t}</div>`,BAD=t=>`<div><span class="bad">✕</span> ${t}</div>`;
  L.gh_repo=CL($("gr").value);L.gh_branch=CL($("gb").value)||"main";L.gh_token=CL($("gt").value);
- if(!L.gh_token)return say("❌ לא הוזן טוקן");
- say("בודק…");
+ if(!L.gh_token)return say(BAD("לא הוזן טוקן"));say("בודק…");
  try{
   const u=await fetch("https://api.github.com/user",{headers:H()});
-  if(u.status==401)return say("❌ <b>הטוקן שגוי או פג תוקף (401).</b> צור טוקן חדש והדבק אותו שוב (בלי רווחים).");
+  if(u.status==401)return say(BAD("הטוקן שגוי או פג תוקף (401). צור טוקן חדש והדבק אותו שוב."));
   const me=u.ok?(await u.json()).login:"?";
   const rr=await fetch("https://api.github.com/user/repos?per_page=100&sort=updated",{headers:H()});
-  const list=rr.ok?(await rr.json()).map(x=>x.full_name):[];
-  let h="✅ הטוקן תקין (משתמש: <b>"+esc(me)+"</b>)<br>";
-  if(!list.length)return say(h+"❌ <b>לטוקן אין גישה לאף ריפו.</b> ב-GitHub: Settings ← Developer settings ← Fine-grained tokens ← ערוך ← Repository access ← Only select repositories ← בחר את הריפו, ושמור.");
+  const list=rr.ok?(await rr.json()).map(x=>x.full_name):[];let h=OK("הטוקן תקין, משתמש: <b dir=ltr>"+esc(me)+"</b>");
+  if(!list.length)return say(h+BAD("לטוקן אין גישה לאף ריפו. ב-GitHub ערוך את הטוקן ובחר Only select repositories עם הריפו שלך."));
   const want=RP().toLowerCase(),alt=want.replace(/^-+|-+$/g,"");
   const m=list.find(n=>n.toLowerCase()==want)||list.find(n=>n.toLowerCase()==alt);
-  if(m){L.gh_repo=m;$("gr").value=m;
-   const t=await fetch("https://api.github.com/repos/"+m,{headers:H()});const j=t.ok?await t.json():{};
-   h+="✅ הריפו נמצא: <b>"+esc(m)+"</b><br>";
-   h+=j.permissions&&j.permissions.push===false?"❌ אין לטוקן הרשאת כתיבה. הוסף Contents: Read and write.":"✅ הכל תקין. אפשר לעבוד.";
-   toast("החיבור תקין");return say(h+"<br>⚠️ הרשאת הכתיבה נבדקת רק בשמירה בפועל. אם מתקבל 403: ערוך את הטוקן וקבע Contents ו-Actions = Read and write.")}
-  say(h+"❌ הריפו <b dir=ltr>"+esc(RP())+"</b> לא נמצא ברשימת הריפו שהטוקן רואה. בחר את הנכון:<div style='margin-top:8px;display:flex;flex-wrap:wrap;gap:6px'>"+list.map(n=>"<button class=s dir=ltr onclick=\"pick('"+n+"')\">"+esc(n)+"</button>").join("")+"</div>")
- }catch(e){say("❌ שגיאת רשת: "+esc(e.message))}}
-function saveSet(){L.gh_repo=$("gr").value.replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\s]/g,"");$("gr").value=L.gh_repo;L.gh_branch=$("gb").value.trim()||"main";L.gh_token=$("gt").value.replace(/\s/g,"");toast("נשמר")}
-const RP=()=>(L.gh_repo||guess()).replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\s]/g,"").replace(/^https?:\/\/github\.com\//,"").replace(/\.git$/,"").replace(/\/+$/,"");
-const H=()=>({Authorization:"Bearer "+L.gh_token,Accept:"application/vnd.github+json"});
+  if(m){L.gh_repo=m;$("gr").value=m;toast("החיבור תקין");
+   return say(h+OK("הריפו נמצא: <b dir=ltr>"+esc(m)+"</b>")+`<div class="hint">הרשאת הכתיבה נבדקת בשמירה בפועל. אם מתקבל 403, הגדר ב-GitHub את Contents ו-Actions כ-Read and write.</div>`)}
+  say(h+BAD("הריפו <b dir=ltr>"+esc(RP())+"</b> לא נמצא. בחר את הנכון:")+"<div class=opts>"+list.map(n=>`<button class="btn ghost sm" dir="ltr" onclick="pick('${n}')">${esc(n)}</button>`).join("")+"</div>")
+ }catch(e){say(BAD("שגיאת רשת: "+esc(e.message)))}}
 const rd=async(p,d)=>{try{const r=await fetch("./"+p+"?t="+Date.now());return r.ok?await r.json():d}catch(e){return d}};
 async function save(p,obj){
-  if(!L.gh_token||!(RP()))throw new Error("הגדר ריפו וטוקן בלשונית הגדרות");
+  if(!L.gh_token||!RP())throw new Error("הגדר ריפו וטוקן בלשונית הגדרות");
   const u=`https://api.github.com/repos/${RP()}/contents/${p}`;let sha;
   const g=await fetch(u+"?ref="+(L.gh_branch||"main"),{headers:H()});if(g.ok)sha=(await g.json()).sha;
   const body={message:"update "+p+" [skip ci]",branch:L.gh_branch||"main",sha,content:btoa(unescape(encodeURIComponent(JSON.stringify(obj,null,2))))};
-  const r=await fetch(u,{method:"PUT",headers:H(),body:JSON.stringify(body)});if(!r.ok){let m="";try{m=(await r.json()).message}catch(e){}throw new Error("שמירה נכשלה ("+r.status+"): "+(r.status==403?"לטוקן אין הרשאת כתיבה. ב-GitHub ערוך את הטוקן ← Repository permissions ← Contents = Read and write ← Update":r.status==404?"הריפו או הטוקן לא נכונים. בדוק שם owner/repo והרשאת Contents = Read and write. לחץ 'בדוק חיבור' בהגדרות":m))}
-}
+  const r=await fetch(u,{method:"PUT",headers:H(),body:JSON.stringify(body)});
+  if(!r.ok){let m="";try{m=(await r.json()).message}catch(e){}throw new Error("השמירה נכשלה ("+r.status+"): "+(r.status==403?"לטוקן אין הרשאת כתיבה. ב-GitHub הגדר Contents = Read and write.":r.status==404?"הריפו או הטוקן לא נכונים. לחץ 'בדוק חיבור' בהגדרות.":m))}}
 async function dispatch(inputs){
   const r=await fetch(`https://api.github.com/repos/${RP()}/actions/workflows/scanner.yml/dispatches`,{method:"POST",headers:H(),body:JSON.stringify({ref:L.gh_branch||"main",inputs:inputs||{}})});
-  if(!r.ok)throw new Error("הפעלת הסריקה נכשלה ("+r.status+"): "+(r.status==403?"לטוקן אין הרשאת Actions = Read and write":r.status==404?"לא נמצא הקובץ .github/workflows/scanner.yml בריפו":"נסה שוב"))}
-async function commit(p,obj,msg){try{await save(p,obj)}catch(e){toast(e.message);await loadAll();return false}try{if($("rn").checked)await dispatch();toast(msg||"נשמר. יתעדכן אחרי הרצת הסורק (כדקה)")}catch(e){toast("נשמר, אבל "+e.message)}return true}
+  if(!r.ok)throw new Error("הפעלת הסריקה נכשלה ("+r.status+"): "+(r.status==403?"לטוקן אין הרשאת Actions = Read and write":r.status==404?"לא נמצא הקובץ scanner.yml ב-.github/workflows":"נסה שוב"))}
+async function commit(p,obj,msg){try{await save(p,obj)}catch(e){toast(e.message);await loadAll();return false}
+  try{if($("rn").checked)await dispatch();toast(msg||"נשמר. העדכון יופיע אחרי הרצת הסורק (כדקה)")}catch(e){toast("נשמר, אבל "+e.message)}return true}
 
 async function loadAll(){
   $("st").textContent="טוען…";
@@ -136,65 +204,76 @@ async function loadAll(){
   [scan,bot,ms,mo,mscan]=await Promise.all([rd("latest_scan.json",{results:[]}),rd("demo_portfolio.json",{}),rd("manual_state.json",{orders:{}}),rd("manual_orders.json",{capital:10000,orders:[]}),rd("manual_scan.json",{})]);
   const c=await rd("config.json",null);if(c)cfg={...cfg,...c};cfg.bot=cfg.bot||{};
   scan=scan||{};scan.results=Array.isArray(scan.results)?scan.results:[];bot=bot&&typeof bot=="object"?bot:{};ms=ms||{};ms.orders=ms.orders||{};mo=mo||{};mo.orders=Array.isArray(mo.orders)?mo.orders:[];mo.capital=mo.capital||10000;mscan=mscan||{};
-  $("st").textContent=`עדכון אחרון: ${scan.updatedAt||"—"} | ${scan.results.length} מניות בסריקה | יעד ${scan.targetPct||6}%`;
+  $("st").innerHTML=`עודכן <bdi dir="ltr">${esc(scan.updatedAt||"—")}</bdi> · ${scan.results.length} מניות · יעד <bdi dir="ltr">${scan.targetPct||6}%</bdi>`;
   }catch(e){$("st").textContent="שגיאה בטעינת הנתונים: "+e.message;return}
-  for(const f of [rScan,rBot,rMy,rWatch,rMan]){try{f()}catch(e){console.error(f.name,e);$("st").textContent+=" | תקלה ב-"+f.name+": "+e.message}}}
+  for(const f of [rScan,rBot,rMy,rWatch,rMan]){try{f()}catch(e){console.error(f.name,e);$("st").textContent+=" · תקלה ב-"+f.name}}}
 
 function card(r){
-  const no=r.gateVerdict.includes("לא להיכנס"),br=r.gateVerdict.includes("פריצה"),g=((r.targetPrice-r.entry)/r.entry*100);
-  return `<div class="it"><div class="hd"><div><span class="b">${r.ticker}</span> <span class="tag">${r.sentiment?.label||""}</span><div class="mu">${r.gateVerdict}${r.nearEntry?" • 🔔 קרובה לכניסה":""}</div></div>
-  <div class="b">$${f2(r.price)}<div class="mu ${r.changePct>=0?"pos":"neg"}">${sg(r.changePct)}%</div></div></div>
-  ${no?`<div class="no">לא להיכנס — ${r.waitInstruction||""}</div>`:""}
-  <div><div class="mu">ציון ${r.scorePct}% • סטופ $${f2(r.stopLoss)} (-${r.stopPct}%)</div><div class="bar"><i style="width:${r.scorePct}%"></i></div></div>
-  <div class="io"><div class="en"><div class="mu">${br?"שער פריצה":"שער כניסה"}</div><div class="b">$${f2(r.entry)}</div><div class="mu ${no||br?"wr":"pos"}">${sg(r.deltaToEntryPct)}% מהמחיר</div></div>
-  <div class="ex"><div class="mu">שער יציאה</div><div class="b">$${f2(r.targetPrice)}</div><div class="mu wr">+${g.toFixed(1)}% • יחס 1:${r.rrRatio}</div></div></div>
-  <div class="mu">${r.news?.summaryHe||""} ${r.institutionalSummary?"• "+r.institutionalSummary:""}</div>
-  <button class="s" onclick="prefill('${r.ticker}',${r.entry},${r.targetPrice},${r.stopLoss})">העתק לתיק הדמו שלי</button></div>`}
+  const v=r.gateVerdict||"",no=v.includes("לא להיכנס"),br=v.includes("פריצה"),g=r.entry?(r.targetPrice-r.entry)/r.entry*100:0;
+  const pill=no?'<span class="pill no">לא להיכנס</span>':br?'<span class="pill wr">ממתין לפריצה</span>':'<span class="pill ok">כניסה מאושרת</span>';
+  const note=[r.news?.summaryHe,r.institutionalSummary].filter(Boolean).join(" · ");
+  return `<article class="sc"><div class="sc-h"><div><div class="tk num">${esc(r.ticker)}</div><div class="pills">${pill}${r.nearEntry?'<span class="pill near">קרובה לכניסה</span>':""}${r.sentiment?.label?`<span class="pill nt">${esc(r.sentiment.label)}</span>`:""}</div></div>
+  <div class="px"><div class="big">${USD(r.price)}</div><div class="chg ${r.changePct>=0?"up":"dn"}">${PCT(r.changePct||0)}</div></div></div>
+  ${no&&r.waitInstruction?`<div class="alert">${esc(r.waitInstruction)}</div>`:""}
+  <div class="score"><div class="l"><span>ציון איכות</span><b>${N((r.scorePct||0)+"%")}</b></div><div class="bar"><i style="width:${Math.min(100,r.scorePct||0)}%"></i></div></div>
+  <div class="lv"><div class="in"><small>${br?"שער פריצה":"שער כניסה"}</small><b>${USD(r.entry)}</b><em class="${no||br?"wr":"up"}">${PCT(r.deltaToEntryPct||0)} מהמחיר</em></div>
+  <div class="out"><small>שער יציאה</small><b>${USD(r.targetPrice)}</b><em class="wr">${N("+"+g.toFixed(1)+"%")} רווח</em></div></div>
+  <div class="meta"><span>סטופ <b>${USD(r.stopLoss)}</b> (${N("-"+(r.stopPct??"")+"%")})</span><span>סיכוי/סיכון <b>${N("1:"+(r.rrRatio??""))}</b></span></div>
+  ${note?`<p class="note">${esc(note)}</p>`:""}
+  <button class="btn ghost blk" onclick="prefill('${esc(r.ticker)}',${r.entry},${r.targetPrice},${r.stopLoss})">הוסף לתיק הדמו שלי</button></article>`}
 function rScan(){const q=$("fq").value.trim().toUpperCase(),v=$("fv").value,mp=+$("fp").value||0,n=$("fn").checked;
-  const a=scan.results.filter(r=>(!q||r.ticker.includes(q))&&(!v||r.gateVerdict.includes(v))&&r.targetPct>=mp&&(!n||r.nearEntry));
-  $("scanG").innerHTML=a.length?a.map(card).join(""):`<div class="mu">אין מניות שעומדות בסינון כרגע. בטל את "קרובות לשער" או הורד את הרווח המינימלי.</div>`}
-function rMan(){$("manG").innerHTML=(mscan.results||[]).map(card).join("");if(mscan.updatedAt)$("mst").textContent=`תוצאות אחרונות: ${mscan.updatedAt} | יעד ${mscan.targetPct}%`}
-async function runManualScan(){const t=$("mt").value.trim(),p=$("mp").value;if(!t)return;const before=mscan.updatedAt;
+  const a=scan.results.filter(r=>(!q||r.ticker.includes(q))&&(!v||(r.gateVerdict||"").includes(v))&&(r.targetPct||0)>=mp&&(!n||r.nearEntry));
+  $("scanG").innerHTML=a.length?a.map(card).join(""):`<div class="empty">אין כרגע מניות שעומדות בסינון.<br>בטל את "קרובות לשער כניסה" או הורד את הרווח המינימלי.</div>`}
+function rMan(){const a=mscan.results||[];$("manG").innerHTML=a.map(card).join("");if(mscan.updatedAt)$("mst").textContent=`תוצאות אחרונות: ${mscan.updatedAt} · יעד ${mscan.targetPct}%`}
+async function runManualScan(){const t=$("mt").value.trim(),p=$("mp").value;if(!t)return toast("הזן לפחות מניה אחת");const before=mscan.updatedAt;
   try{await dispatch({tickers:t,profit_target_pct:String(p)})}catch(e){return toast(e.message)}
-  $("mst").textContent="הסריקה רצה… (עד כ-2 דקות)";
+  $("mst").textContent="הבדיקה רצה… עד כשתי דקות";
   for(let i=0;i<24;i++){await new Promise(r=>setTimeout(r,10000));mscan=await rd("manual_scan.json",{});if(mscan.updatedAt!=before){rMan();return}}
-  $("mst").textContent="עדיין לא הסתיים — לחץ רענן בעוד רגע"}
-
+  $("mst").textContent="עדיין לא הסתיים. לחץ על רענון בעוד רגע."}
 function prefill(t,e,x,s){tab("my");$("oT").value=t;$("oE").value=e;$("oX").value=x;$("oS").value=s}
 
-function ordRow(o){const done=o.status=="closed";const live=o.last_price;
-  const pnl=done?o.pnl_dollar:(o.unrealized_dollar||0),pc=done?o.pnl_pct:(o.unrealized_pct||0);
-  const st={pending:"ממתין לשער "+f2(o.entry),open:"פתוחה",closed:o.reason||"נסגרה",rejected:o.reason||"נדחתה"}[o.status]||o.status;
-  return `<div class="lr ${done||o.status=="rejected"?"cl":""}"><div><span class="tag">#${o.id%10000}</span> <b>${o.ticker}</b> <span class="mu">${st}</span><br>
-  <span class="mu">${o.status=="pending"?`כניסה $${f2(o.entry)} (${o.side=="above"?"עלייה אליו":"ירידה אליו"})`:`כניסה $${f2(o.fill)}`}${done?` ← יציאה $${f2(o.exit)}`:` | יעד $${f2(o.target)}`}${live&&!done?` | עכשיו $${f2(live)}`:""}${o.stop&&!done?` | סטופ $${f2(o.stop)}`:""}</span></div>
-  <div style="text-align:left">${o.status=="pending"||o.status=="rejected"?"":`<div class="${pnl>=0?"pos":"neg"}">${sg(pnl)}$ (${sg(pc)}%)</div>`}<div id="act${o.owner}${o.id}">${act(o)}</div></div></div>`}
-function act(o){if(o.owner=="בוט")return o.status=="open"||o.status=="pending"?`<button class="d" onclick="botRemove('${o.ticker}')">הסר</button>`:"";
-  if(o.status=="pending")return `<button class="d" onclick="mAct(${o.id},'cancel')">בטל</button> <button class="s" onclick="mTarget(${o.id})">יעד</button>`;
-  if(o.status=="open")return `<button class="s" onclick="mTarget(${o.id})">יעד</button> <button class="d" onclick="mAct(${o.id},'sell_now')">מכור</button>`;return ""}
-function kpis(s){return `<div><span class="mu">שווי תיק</span><b>$${(s.total_equity||0).toLocaleString()}</b></div><div><span class="mu">רווח/הפסד כולל</span><b class="${s.total_pnl>=0?"pos":"neg"}">${sg(s.total_pnl)}$ (${sg(s.total_pnl_pct)}%)</b></div>
-  <div><span class="mu">מזומן</span><b>$${(s.cash||0).toLocaleString()}</b></div><div><span class="mu">ממומש / לא ממומש</span><b>${sg(s.realized_pnl)} / ${sg(s.unrealized_pnl)}</b></div>
-  <div><span class="mu">פתוחות / ממתינות / סגורות</span><b>${s.open_count||0} / ${s.pending_count||0} / ${s.closed_count||0} (${s.win_rate||0}%)</b></div>`}
-function lists(a){const g=s=>a.filter(o=>s.includes(o.status));
-  return `<h3>פתוחות</h3>${g(["open"]).map(ordRow).join("")||'<div class="mu">אין</div>'}<h3>ממתינות לשער כניסה</h3>${g(["pending"]).map(ordRow).join("")||'<div class="mu">אין</div>'}
-  <h3>נמכרו / סגורות</h3>${g(["closed","rejected"]).reverse().map(ordRow).join("")||'<div class="mu">אין</div>'}`}
+function ordRow(o){const done=o.status=="closed",rej=o.status=="rejected",live=o.last_price;
+  const pnl=done?o.pnl_dollar:(o.unrealized_dollar||0),pc=done?o.pnl_pct:(o.unrealized_pct||0),show=o.status=="open"||done;
+  const st={pending:"ממתין לשער",open:"פתוחה",closed:o.reason||"נסגרה",rejected:o.reason||"נדחתה"}[o.status]||o.status;
+  const cell=(l,v)=>`<div><span>${l}</span> <b>${v}</b></div>`;
+  let d="";
+  if(o.status=="pending")d=cell("שער כניסה",USD(o.entry))+cell("כיוון",o.side=="above"?"עלייה אליו":"ירידה אליו")+cell("יעד",USD(o.target))+(o.stop?cell("סטופ",USD(o.stop)):"")+(live?cell("מחיר עכשיו",USD(live)):"");
+  else if(done)d=cell("כניסה",USD(o.fill))+cell("יציאה",USD(o.exit))+cell("יעד",USD(o.target))+cell("נסגרה",esc(o.closed_at||""));
+  else if(!rej)d=cell("כניסה",USD(o.fill))+cell("מחיר עכשיו",USD(live||o.fill))+cell("יעד",USD(o.target))+(o.stop?cell("סטופ",USD(o.stop)):"");
+  const a=act(o);
+  return `<div class="ord ${done||rej?"cl":""}"><div class="oh"><div><span class="t num">${esc(o.ticker)}</span><span class="chip2">${esc(st)}</span></div>
+  ${show?`<div class="pl ${pnl>=0?"up":"dn"}">${USDs(pnl)}<small>${PCT(pc)}</small></div>`:""}</div>${d?`<div class="od">${d}</div>`:""}${a?`<div class="oa">${a}</div>`:""}</div>`}
+function act(o){if(o.owner=="בוט")return o.status=="open"||o.status=="pending"?`<button class="btn danger sm" onclick="botRemove('${o.ticker}')">הסר מהתיק</button>`:"";
+  if(o.status=="pending")return `<button class="btn ghost sm" onclick="mTarget(${o.id})">שנה יעד</button><button class="btn danger sm" onclick="mAct(${o.id},'cancel')">בטל פקודה</button>`;
+  if(o.status=="open")return `<button class="btn ghost sm" onclick="mTarget(${o.id})">שנה יעד</button><button class="btn danger sm" onclick="mSell(${o.id})">מכור עכשיו</button>`;return ""}
+function kpis(s){const t=s.total_pnl||0;return `<div class="k main"><span>שווי תיק</span><b>${USD(s.total_equity||0)}</b><em class="${t>=0?"up":"dn"}">${USDs(t)} · ${PCT(s.total_pnl_pct||0)}</em></div>
+  <div class="k"><span>מזומן פנוי</span><b>${USD(s.cash||0)}</b></div><div class="k"><span>שיעור הצלחה</span><b>${N((s.win_rate||0)+"%")}</b></div>
+  <div class="k"><span>רווח ממומש</span><b class="${(s.realized_pnl||0)>=0?"up":"dn"}">${USDs(s.realized_pnl||0)}</b></div><div class="k"><span>רווח לא ממומש</span><b class="${(s.unrealized_pnl||0)>=0?"up":"dn"}">${USDs(s.unrealized_pnl||0)}</b></div>`}
+function lists(a){const g=s=>a.filter(o=>s.includes(o.status)),blk=(t,x,e)=>`<div class="sec"><span>${t}</span><span>${x.length}</span></div><div class="list">${x.length?x.map(ordRow).join(""):`<div class="empty">${e}</div>`}</div>`;
+  return blk("פוזיציות פתוחות",g(["open"]),"אין פוזיציות פתוחות")+blk("ממתינות לשער כניסה",g(["pending"]),"אין פקודות ממתינות")+blk("נמכרו / סגורות",g(["closed","rejected"]).reverse(),"עדיין לא נסגרו עסקאות")}
 
 function rBot(){const b=cfg.bot,s=bot.summary||{};$("bc").value=bot.initial_capital||b.initial_capital||10000;$("bm").value=b.max_positions||6;$("bpt").value=b.per_trade_pct||16.7;$("bs").value=b.min_score||.65;$("be").checked=b.enabled!==false;
-  if(!bot.orders){$("botK").innerHTML='<div style="grid-column:1/-1">⏳ הסורק עוד לא רץ בפורמט החדש. היכנס ל-Actions ← Run workflow.</div>';$("botL").innerHTML="";return}$("botK").innerHTML=kpis(s);$("botL").innerHTML=lists(bot.orders)}
+  if(!bot.orders){$("botK").innerHTML='<div class="empty" style="grid-column:1/-1">הסורק עדיין לא רץ בפורמט החדש. היכנס ל-Actions בגיטהאב ולחץ Run workflow.</div>';$("botL").innerHTML="";return}
+  $("botK").innerHTML=kpis(s);$("botL").innerHTML=lists(bot.orders)}
 function saveBot(reset){const b=cfg.bot;b.initial_capital=Math.max(100,+$("bc").value||10000);b.max_positions=+$("bm").value||6;b.per_trade_pct=+$("bpt").value||16.7;b.min_score=+$("bs").value||.65;b.enabled=$("be").checked;
   if(reset)b.reset_id=String(Date.now());commit("config.json",cfg)}
-function botRemove(t){cfg.bot.actions=(cfg.bot.actions||[]).slice(-50);cfg.bot.actions.push({id:String(Date.now()),type:"close",ticker:t});commit("config.json",cfg,"הבקשה נשלחה; המניה תיסגר בהרצה הבאה")}
+async function resetBot(){if(await ask("איפוס תיק הבוט",{text:"כל העסקאות יימחקו והתיק יתחיל מחדש מההון שהוגדר.",ok:"אפס תיק",danger:true}))saveBot(true)}
+async function botRemove(t){if(!await ask("הסרת "+t,{text:"פוזיציה פתוחה תיסגר במחיר השוק בהרצה הבאה.",ok:"הסר",danger:true}))return;cfg.bot.actions=(cfg.bot.actions||[]).slice(-50);cfg.bot.actions.push({id:String(Date.now()),type:"close",ticker:t});commit("config.json",cfg,"הבקשה נשלחה. המניה תיסגר בהרצה הבאה")}
 
-function myOrders(){return mo.orders.filter(i=>!i.cancel).map(i=>({...i,...(ms.orders[i.id]||{status:"pending",side:"",entry:+i.entry,target:+i.target,stop:i.stop,owner:"ידני"}),id:i.id}))}
-function rMy(){$("mc").value=mo.capital;$("myK").innerHTML=kpis(ms.summary||{});$("myL").innerHTML=lists(myOrders().map(o=>({...o,owner:"ידני"})))}
+function myOrders(){return mo.orders.filter(i=>!i.cancel).map(i=>({...i,...(ms.orders[i.id]||{status:"pending",side:"",entry:+i.entry,target:+i.target,stop:i.stop}),id:i.id,owner:"ידני"}))}
+function rMy(){$("mc").value=mo.capital;$("myK").innerHTML=kpis(ms.summary||{});$("myL").innerHTML=lists(myOrders())}
 function saveCap(){mo.capital=Math.max(100,+$("mc").value||10000);commit("manual_orders.json",mo)}
 async function addOrder(){const t=$("oT").value.trim().toUpperCase(),a=+$("oA").value,e=+$("oE").value,x=+$("oX").value,s=+$("oS").value||0;
-  if(!t||a<=0||e<=0||x<=e)return toast("מלא מניה, סכום, כניסה ומכירה (גבוה מהכניסה)");
-  mo.orders.push({id:Date.now(),ticker:t,amount:a,entry:e,target:x,stop:s,created_ts:Date.now()/1000});rMy();if(await commit("manual_orders.json",mo))["oT","oA","oE","oX","oS"].forEach(i=>$(i).value="")}
+  if(!t||a<=0||e<=0||x<=e)return toast("מלא מניה, סכום, שער כניסה ושער מכירה (גבוה מהכניסה)");
+  mo.orders.push({id:Date.now(),ticker:t,amount:a,entry:e,target:x,stop:s,created_ts:Date.now()/1000});rMy();
+  if(await commit("manual_orders.json",mo))["oT","oA","oE","oX","oS"].forEach(i=>$(i).value="")}
 function mAct(id,k){const i=mo.orders.find(o=>o.id==id);if(i){i[k]=true;commit("manual_orders.json",mo)}}
-function mTarget(id){const i=mo.orders.find(o=>o.id==id),v=+prompt("שער מכירה חדש $",i.target);if(v>0){i.target=v;commit("manual_orders.json",mo)}}
+async function mSell(id){if(await ask("מכירה מיידית",{text:"הפוזיציה תימכר במחיר השוק בהרצה הבאה.",ok:"מכור",danger:true}))mAct(id,"sell_now")}
+async function mTarget(id){const i=mo.orders.find(o=>o.id==id),v=await ask("שער מכירה חדש",{input:true,val:i.target,ok:"עדכן"});if(v&&+v>0){i.target=+v;commit("manual_orders.json",mo)}}
 
-function rWatch(){$("wp").value=cfg.profit_target_pct||6;$("wl").innerHTML=(cfg.watchlist||[]).map(t=>{const r=scan.results.find(x=>x.ticker==t);
-  return `<div class="lr"><div><b>${t}</b> ${r?`$${f2(r.price)} • ${r.gateVerdict} • כניסה $${f2(r.entry)} • יציאה $${f2(r.targetPrice)}`:'<span class="mu">אין נתון עדיין</span>'}</div><button class="d" onclick="delWatch('${t}')">הסר</button></div>`}).join("")||'<div class="mu">הרשימה ריקה</div>'}
+function rWatch(){$("wp").value=cfg.profit_target_pct||6;const w=cfg.watchlist||[];$("wl").innerHTML=w.map(t=>{const r=scan.results.find(x=>x.ticker==t);
+  return `<div class="ord"><div class="oh"><div><span class="t num">${esc(t)}</span>${r?`<span class="chip2">${USD(r.price)}</span>`:""}</div><button class="btn danger sm" onclick="delWatch('${esc(t)}')">הסר</button></div>
+  ${r?`<div class="od"><div><span>שער כניסה</span> <b>${USD(r.entry)}</b></div><div><span>שער יציאה</span> <b>${USD(r.targetPrice)}</b></div></div>`:'<div class="hint" style="margin:0">אין נתונים עדיין. יופיעו אחרי הרצת הסורק.</div>'}</div>`}).join("")||'<div class="empty">רשימת המעקב ריקה</div>'}
 function addWatch(){const t=$("wi").value.trim().toUpperCase();if(!t)return;cfg.watchlist=[...new Set([...(cfg.watchlist||[]),t])];$("wi").value="";rWatch();commit("config.json",cfg)}
 function delWatch(t){cfg.watchlist=cfg.watchlist.filter(x=>x!=t);rWatch();commit("config.json",cfg)}
 function saveTarget(){cfg.profit_target_pct=Math.max(.5,+$("wp").value||6);commit("config.json",cfg)}
