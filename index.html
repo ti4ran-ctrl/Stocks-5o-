@@ -225,11 +225,16 @@ const rd=async(p,d)=>{if(L.gh_token&&RP()){try{const t=await raw(p);SRC="ריפ�
   try{SRC="אתר";const r=await fetch("./"+p+"?t="+Date.now(),{cache:"no-store"});return r.ok?await r.json():d}catch(e){return d}};
 async function save(p,obj){
   if(!L.gh_token||!RP())throw new Error("הגדר ריפו וטוקן בלשונית הגדרות");
-  const u=`https://api.github.com/repos/${RP()}/contents/${p}`;let sha;
-  const g=await fetch(u+"?ref="+(L.gh_branch||"main"),{headers:H()});if(g.ok)sha=(await g.json()).sha;
-  const body={message:"update "+p,branch:L.gh_branch||"main",sha,content:btoa(unescape(encodeURIComponent(JSON.stringify(obj,null,2))))};
-  const r=await fetch(u,{method:"PUT",headers:H(),body:JSON.stringify(body)});
-  if(!r.ok){let m="";try{m=(await r.json()).message}catch(e){}throw new Error("השמירה נכשלה ("+r.status+"): "+(r.status==403?"לטוקן אין הרשאת כתיבה. ב-GitHub הגדר Contents = Read and write.":r.status==404?"הריפו או הטוקן לא נכונים. לחץ 'בדוק חיבור' בהגדרות.":m))}}
+  const br=L.gh_branch||"main",u=`https://api.github.com/repos/${RP()}/contents/${p}`;
+  const content=btoa(unescape(encodeURIComponent(JSON.stringify(obj,null,2))));
+  for(let k=0;k<4;k++){
+    // fresh sha every attempt; GitHub caches GET responses, so bypass the cache
+    let sha;const g=await fetch(`${u}?ref=${encodeURIComponent(br)}&t=${Date.now()}`,{headers:H(),cache:"no-store"});if(g.ok)sha=(await g.json()).sha;
+    const r=await fetch(u,{method:"PUT",headers:H(),body:JSON.stringify({message:"update "+p,branch:br,sha,content})});
+    if(r.ok)return;
+    if((r.status==409||r.status==422)&&k<3){await new Promise(z=>setTimeout(z,1200*(k+1)));continue}
+    let m="";try{m=(await r.json()).message}catch(e){}
+    throw new Error("השמירה נכשלה ("+r.status+"): "+(r.status==403?"לטוקן אין הרשאת כתיבה. ב-GitHub הגדר Contents = Read and write.":r.status==404?"הריפו או הטוקן לא נכונים. לחץ 'בדוק חיבור' בהגדרות.":r.status==409?"הקובץ התעדכן במקביל. נסה שוב בעוד כמה שניות.":m))}}
 async function dispatch(inputs){
   const r=await fetch(`https://api.github.com/repos/${RP()}/actions/workflows/scanner.yml/dispatches`,{method:"POST",headers:H(),body:JSON.stringify({ref:L.gh_branch||"main",inputs:inputs||{}})});
   if(!r.ok)throw new Error("הפעלת הסריקה נכשלה ("+r.status+"): "+(r.status==403?"לטוקן אין הרשאת Actions = Read and write":r.status==404?"לא נמצא הקובץ scanner.yml ב-.github/workflows":"נסה שוב"))}
