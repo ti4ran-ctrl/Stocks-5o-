@@ -21,7 +21,7 @@
       "id": 2,
       "owner": "בוט",
       "ticker": "V",
-      "status": "pending",
+      "status": "open",
       "side": "below",
       "entry": 425.5,
       "target": 451.03,
@@ -31,8 +31,13 @@
       "trail": true,
       "score": 0.925,
       "created_at": "29/11 21:01 UTC",
-      "last_price": 428.86,
-      "last_ts": 1796072100.0
+      "last_price": 424.89,
+      "last_ts": 1796145900.0,
+      "fill": 425.5,
+      "shares": 3.9248,
+      "opened_at": "01/12 17:27 UTC",
+      "unrealized_dollar": -2.41,
+      "unrealized_pct": -0.14
     },
     {
       "id": 3,
@@ -48,13 +53,13 @@
       "trail": true,
       "score": 0.915,
       "created_at": "29/11 21:01 UTC",
-      "last_price": 664.46,
+      "last_price": 662.64,
       "fill": 660.74,
       "shares": 2.5275,
       "opened_at": "01/12 03:26 UTC",
-      "last_ts": 1796072100.0,
-      "unrealized_dollar": 9.4,
-      "unrealized_pct": 0.56
+      "last_ts": 1796145900.0,
+      "unrealized_dollar": 4.8,
+      "unrealized_pct": 0.29
     },
     {
       "id": 4,
@@ -70,13 +75,13 @@
       "trail": true,
       "score": 0.91,
       "created_at": "29/11 21:01 UTC",
-      "last_price": 59.11,
+      "last_price": 59.45,
       "fill": 58.38,
       "shares": 28.6057,
       "opened_at": "01/12 03:26 UTC",
-      "last_ts": 1796072100.0,
-      "unrealized_dollar": 20.88,
-      "unrealized_pct": 1.25
+      "last_ts": 1796145900.0,
+      "unrealized_dollar": 30.61,
+      "unrealized_pct": 1.83
     },
     {
       "id": 5,
@@ -92,13 +97,13 @@
       "trail": true,
       "score": 0.895,
       "created_at": "29/11 21:01 UTC",
-      "last_price": 352.39,
+      "last_price": 350.7,
       "fill": 355.64,
       "shares": 4.6958,
       "opened_at": "01/12 03:26 UTC",
-      "last_ts": 1796072100.0,
-      "unrealized_dollar": -15.28,
-      "unrealized_pct": -0.91
+      "last_ts": 1796145900.0,
+      "unrealized_dollar": -23.2,
+      "unrealized_pct": -1.39
     },
     {
       "id": 6,
@@ -114,8 +119,8 @@
       "trail": true,
       "score": 0.893,
       "created_at": "29/11 21:01 UTC",
-      "last_price": 128.59,
-      "last_ts": 1796072100.0
+      "last_price": 131.39,
+      "last_ts": 1796145900.0
     }
   ],
   "next_id": 7,
@@ -125,14 +130,14 @@
     "initial_capital": 10000.0,
     "cash": 0.0,
     "realized_pnl": 0,
-    "unrealized_pnl": 15.0,
-    "total_equity": 10015.0,
-    "total_pnl": 15.0,
-    "total_pnl_pct": 0.15,
+    "unrealized_pnl": 9.8,
+    "total_equity": 10009.8,
+    "total_pnl": 9.8,
+    "total_pnl_pct": 0.1,
     "win_rate": 0.0,
-    "open_count": 3,
-    "pending_count": 3,
+    "open_count": 4,
+    "pending_count": 2,
     "closed_count": 0,
-    "updated_at": "01/12 08:17 UTC"
+    "updated_at": "01/12 17:27 UTC"
   }
 }
