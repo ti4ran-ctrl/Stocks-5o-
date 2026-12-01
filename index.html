@@ -26,9 +26,10 @@ padding:calc(env(safe-area-inset-top) + 12px) 16px 12px;display:flex;align-items
 box-shadow:0 1px 0 rgba(255,255,255,.45) inset,0 -2px 0 rgba(0,0,0,.25) inset,0 8px 22px -6px rgba(34,211,238,.75)}
 .logo svg{width:22px;height:22px}
 .top h1{margin:0;font-size:1.05rem;font-weight:800;letter-spacing:.2px}
+.lb{display:none;font-size:.7rem;font-weight:800;color:var(--up);border:1px solid rgba(52,211,153,.35);background:rgba(52,211,153,.1);border-radius:99px;padding:0 7px;margin-inline-end:4px}.lb.on{display:inline-block}.lb.on::before,.ld{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--up);box-shadow:0 0 8px var(--up);margin-inline-end:5px;vertical-align:middle;animation:pulse 1.6s infinite}@keyframes pulse{50%{opacity:.35}}
 .top .sub{font-size:.74rem;color:var(--mut);margin-top:2px;line-height:1.35}
 .ib{flex:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--glass);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0;box-shadow:var(--sh)}
-.ib svg{width:20px;height:20px}.ib:active{transform:translateY(1px)}
+.ib svg{width:20px;height:20px}.ib.busy svg{animation:spin 1s linear infinite;color:var(--acc)}@keyframes spin{to{transform:rotate(360deg)}}.ib:active{transform:translateY(1px)}
 main{max-width:760px;margin:0 auto;padding:18px 14px}
 .ph{margin:2px 2px 16px}.ph h2{margin:0;font-size:1.35rem;font-weight:800;background:linear-gradient(90deg,#fff,#a5f3fc 70%,#818cf8);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
 .ph p{margin:4px 0 0;color:var(--mut);font-size:.85rem}
@@ -109,8 +110,8 @@ nav button.on::before{content:"";position:absolute;top:-1px;width:30px;height:3p
 .sheet h4{margin:0;font-size:1.05rem}.sheet p{margin:0;color:var(--mut);font-size:.88rem}
 @media(min-width:700px){.list{grid-template-columns:1fr 1fr}}
 </style></head><body>
-<header class="top"><div class="brand"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 8-9"/><path d="M15 6h5v5"/></svg></span><div style="min-width:0"><h1>סורק מניות ותיקי דמו</h1><div class="sub" id="st">טוען…</div></div></div>
-<button class="ib" onclick="loadAll()" aria-label="רענן"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></button></header>
+<header class="top"><div class="brand"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 8-9"/><path d="M15 6h5v5"/></svg></span><div style="min-width:0"><h1>סורק מניות ותיקי דמו</h1><div class="sub"><span class="lb" id="liveB">חי</span> <span id="st">טוען…</span></div></div></div>
+<div style="display:flex;gap:8px;flex:none"><button class="ib" id="scanNow" onclick="scanNow()" aria-label="סרוק עכשיו"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></button><button class="ib" onclick="loadAll()" aria-label="רענן"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></button></div></header>
 
 <main>
 <section id="p-scan"><div class="ph"><h2>סורק אוטומטי</h2><p>מניות שעוברות את 66 הבדיקות ונמצאות קרובות לשער כניסה.</p></div>
@@ -158,7 +159,7 @@ nav button.on::before{content:"";position:absolute;top:-1px;width:30px;height:3p
 <div class="card"><div class="f"><div class="fld"><label>ריפו (owner/repo)</label><input id="gr" dir="ltr" autocapitalize="off" autocorrect="off"></div>
 <div class="fld"><label>Branch</label><input id="gb" dir="ltr" value="main" autocapitalize="off"></div>
 <div class="fld full"><label>GitHub Token (Contents ו-Actions: Read and write)</label><input id="gt" dir="ltr" type="password" autocapitalize="off" autocorrect="off"></div>
-<div class="btns full"><button class="btn" onclick="saveSet()">שמור</button><button class="btn ghost" onclick="testConn()">בדוק חיבור</button></div>
+<div class="fld full"><label>מפתח Finnhub למחירים חיים (חינמי, אופציונלי)</label><input id="fk" dir="ltr" type="password" autocapitalize="off" autocorrect="off" placeholder="finnhub.io → Get free API key"></div><div class="btns full"><button class="btn" onclick="saveSet()">שמור</button><button class="btn ghost" onclick="testConn()">בדוק חיבור</button></div>
 <label class="chk full"><input id="rn" type="checkbox" checked>הרץ סורק מיד אחרי כל שינוי</label></div>
 <div class="dg" id="diag"></div><div class="hint">הטוקן נשמר רק בדפדפן שלך (localStorage). בלעדיו האתר במצב קריאה בלבד.</div></div></section>
 </main>
@@ -185,12 +186,12 @@ function ask(title,o={}){return new Promise(res=>{$("shT").textContent=title;$("
 
 let scan={results:[]},bot={},ms={orders:{}},mo={capital:10000,orders:[]},cfg={bot:{},watchlist:[],profit_target_pct:6},mscan={};
 const guess=()=>{const h=location.hostname.split(".");return h[1]=="github"&&h[2]=="io"?h[0]+"/"+location.pathname.split("/")[1]:""};
-$("gr").value=L.gh_repo||guess();$("gb").value=L.gh_branch||"main";$("gt").value=L.gh_token||"";
+$("gr").value=L.gh_repo||guess();$("gb").value=L.gh_branch||"main";$("gt").value=L.gh_token||"";$("fk").value=L.fh_key||"";
 const CL=x=>String(x||"").replace(/[‎‏‪-‮⁦-⁩\s]/g,"");
 const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const RP=()=>(L.gh_repo||guess()).replace(/[‎‏‪-‮⁦-⁩\s]/g,"").replace(/^https?:\/\/github\.com\//,"").replace(/\.git$/,"").replace(/\/+$/,"");
 const H=()=>({Authorization:"Bearer "+L.gh_token,Accept:"application/vnd.github+json"});
-function saveSet(){L.gh_repo=CL($("gr").value);$("gr").value=L.gh_repo;L.gh_branch=CL($("gb").value)||"main";L.gh_token=CL($("gt").value);toast("ההגדרות נשמרו")}
+function saveSet(){L.fh_key=CL($("fk").value);startLive();L.gh_repo=CL($("gr").value);$("gr").value=L.gh_repo;L.gh_branch=CL($("gb").value)||"main";L.gh_token=CL($("gt").value);toast("ההגדרות נשמרו")}
 function pick(n){L.gh_repo=n;$("gr").value=n;testConn()}
 async function testConn(){
  const say=h=>$("diag").innerHTML=h,OK=t=>`<div><span class="ok">✓</span> ${t}</div>`,BAD=t=>`<div><span class="bad">✕</span> ${t}</div>`;
@@ -220,6 +221,11 @@ async function testConn(){
   say(h+BAD("הריפו <b dir=ltr>"+esc(RP())+"</b> לא נמצא. בחר את הנכון:")+"<div class=opts>"+list.map(n=>`<button class="btn ghost sm" dir="ltr" onclick="pick('${n}')">${esc(n)}</button>`).join("")+"</div>")
  }catch(e){say(BAD("שגיאת רשת: "+esc(e.message)))}}
 let SRC="אתר";
+function localStamp(t){if(!t)return "—";let m=String(t).match(/^(\d{2})\/(\d{2})\s+(\d{2}):(\d{2})\s*UTC/),d;
+ if(m){const y=new Date().getUTCFullYear();d=new Date(Date.UTC(y,+m[2]-1,+m[1],+m[3],+m[4]));if(d-Date.now()>864e5)d.setUTCFullYear(y-1)}
+ else if(m=String(t).match(/^(\d{4})-(\d{2})-(\d{2})\s+(\d{2}):(\d{2})/))d=new Date(Date.UTC(+m[1],+m[2]-1,+m[3],+m[4],+m[5]));
+ if(!d||isNaN(d))return t;const p=n=>String(n).padStart(2,"0");return `${p(d.getDate())}/${p(d.getMonth()+1)} ${p(d.getHours())}:${p(d.getMinutes())}`}
+const nowHM=()=>new Date().toLocaleTimeString("he-IL",{hour:"2-digit",minute:"2-digit"});
 const raw=async(p,repo)=>{const r=await fetch(`https://api.github.com/repos/${repo||RP()}/contents/${p}?ref=${encodeURIComponent(L.gh_branch||"main")}&t=${Date.now()}`,{headers:{...H(),Accept:"application/vnd.github.raw"},cache:"no-store"});if(r.status==404)return null;if(!r.ok)throw new Error(r.status);return await r.text()};
 const rd=async(p,d)=>{if(L.gh_token&&RP()){try{const t=await raw(p);SRC="ריפו (חי)";return t==null?d:JSON.parse(t)}catch(e){}}
   try{SRC="אתר";const r=await fetch("./"+p+"?t="+Date.now(),{cache:"no-store"});return r.ok?await r.json():d}catch(e){return d}};
@@ -241,22 +247,48 @@ async function dispatch(inputs){
 async function commit(p,obj,msg){try{await save(p,obj)}catch(e){toast(e.message);await loadAll();return false}
   try{if($("rn").checked)await dispatch();toast(msg||"נשמר. העדכון יופיע אחרי הרצת הסורק (כדקה)")}catch(e){toast("נשמר, אבל "+e.message)}return true}
 
+/* ---- live prices (Finnhub WebSocket: real-time trades, works from the browser) ---- */
+const LIVE={};let ws=null,wsSubs=new Set(),liveT=null,liveOK=false;
+const lp=(t,fb)=>LIVE[t]?LIVE[t].p:fb;
+function liveTickers(){const s=new Set();
+  (cfg.watchlist||[]).forEach(t=>s.add(t));(bot.orders||[]).forEach(o=>(o.status=="open"||o.status=="pending")&&s.add(o.ticker));
+  myOrders().forEach(o=>(o.status=="open"||o.status=="pending")&&s.add(o.ticker));
+  scan.results.filter(r=>r.nearEntry).forEach(r=>s.add(r.ticker));scan.results.forEach(r=>s.size<45&&s.add(r.ticker));(mscan.results||[]).forEach(r=>s.size<50&&s.add(r.ticker));
+  return [...s].slice(0,50)}
+function subLive(){if(!ws||ws.readyState!==1)return;const want=new Set(liveTickers());
+  wsSubs.forEach(t=>{if(!want.has(t)){ws.send(JSON.stringify({type:"unsubscribe",symbol:t}));wsSubs.delete(t)}});
+  want.forEach(t=>{if(!wsSubs.has(t)){ws.send(JSON.stringify({type:"subscribe",symbol:t}));wsSubs.add(t)}})}
+function startLive(){try{ws&&ws.close()}catch(e){}ws=null;wsSubs=new Set();liveOK=false;liveBadge();if(!L.fh_key)return;
+  ws=new WebSocket("wss://ws.finnhub.io?token="+encodeURIComponent(L.fh_key));
+  ws.onopen=()=>{liveOK=true;liveBadge();subLive()};
+  ws.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(x){return}if(m.type!="trade")return;
+    m.data.forEach(d=>{if(!LIVE[d.s]||d.t>=LIVE[d.s].t)LIVE[d.s]={p:d.p,t:d.t}});clearTimeout(liveT);liveT=setTimeout(renderLive,1200)};
+  ws.onclose=()=>{liveOK=false;liveBadge();if(L.fh_key)setTimeout(startLive,8000)};ws.onerror=()=>{}}
+function liveBadge(){const b=$("liveB");if(b)b.className="lb "+(liveOK?"on":"")}
+function renderLive(){if(document.hidden)return;for(const f of [rScan,rMan,()=>rBot(false),()=>rMy(false),rWatch]){try{f()}catch(e){}}}
+document.addEventListener("visibilitychange",()=>{if(!document.hidden){if(L.fh_key&&(!ws||ws.readyState>1))startLive();loadAll()}});
+async function scanNow(){const b=$("scanNow");if(b.classList.contains("busy"))return;
+  try{await dispatch()}catch(e){return toast(e.message)}
+  b.classList.add("busy");toast("הסריקה התחילה. התוצאות יופיעו תוך 1-2 דקות");const before=scan.updatedAt;
+  for(let i=0;i<20;i++){await new Promise(r=>setTimeout(r,10000));const x=await rd("latest_scan.json",null);if(x&&x.updatedAt&&x.updatedAt!=before){await loadAll();toast("הסריקה הסתיימה ✓");break}}
+  b.classList.remove("busy")}
 async function loadAll(){
   $("st").textContent="טוען…";
   try{
   [scan,bot,ms,mo,mscan]=await Promise.all([rd("latest_scan.json",{results:[]}),rd("demo_portfolio.json",{}),rd("manual_state.json",{orders:{}}),rd("manual_orders.json",{capital:10000,orders:[]}),rd("manual_scan.json",{})]);
   const c=await rd("config.json",null);if(c)cfg={...cfg,...c};cfg.bot=cfg.bot||{};
   scan=scan||{};scan.results=Array.isArray(scan.results)?scan.results:[];bot=bot&&typeof bot=="object"?bot:{};ms=ms||{};ms.orders=ms.orders||{};mo=mo||{};mo.orders=Array.isArray(mo.orders)?mo.orders:[];mo.capital=mo.capital||10000;mscan=mscan||{};
-  $("st").innerHTML=`עודכן <bdi dir="ltr">${esc(scan.updatedAt||"—")}</bdi> · ${scan.results.length} מניות · יעד <bdi dir="ltr">${scan.targetPct||6}%</bdi> · ${SRC}`;
+  $("st").innerHTML=`סריקה אחרונה <bdi dir="ltr">${esc(localStamp(scan.updatedAt))}</bdi> · ${scan.results.length} מניות<br>נטען <bdi dir="ltr">${nowHM()}</bdi> · ${SRC}`;
   }catch(e){$("st").textContent="שגיאה בטעינת הנתונים: "+e.message;return}
-  for(const f of [rScan,rBot,rMy,rWatch,rMan]){try{f()}catch(e){console.error(f.name,e);$("st").textContent+=" · תקלה ב-"+f.name}}}
+  for(const f of [rScan,rBot,rMy,rWatch,rMan]){try{f()}catch(e){console.error(f.name,e);$("st").textContent+=" · תקלה ב-"+f.name}}subLive()}
 
-function card(r){
+function card(r0){
+  const p=lp(r0.ticker,r0.price),prev=r0.price/(1+(r0.changePct||0)/100),r={...r0,price:p,changePct:LIVE[r0.ticker]?(p/prev-1)*100:r0.changePct,deltaToEntryPct:(r0.entry-p)/p*100};
   const v=r.gateVerdict||"",no=v.includes("לא להיכנס"),br=v.includes("פריצה"),g=r.entry?(r.targetPrice-r.entry)/r.entry*100:0;
   const pill=no?'<span class="pill no">לא להיכנס</span>':br?'<span class="pill wr">ממתין לפריצה</span>':'<span class="pill ok">כניסה מאושרת</span>';
   const note=[r.news?.summaryHe,r.institutionalSummary].filter(Boolean).join(" · ");
   return `<article class="sc"><div class="sc-h"><div><div class="tk num">${esc(r.ticker)}</div><div class="pills">${pill}${r.nearEntry?'<span class="pill near">קרובה לכניסה</span>':""}${r.sentiment?.label?`<span class="pill nt">${esc(r.sentiment.label)}</span>`:""}</div></div>
-  <div class="px"><div class="big">${USD(r.price)}</div><div class="chg ${r.changePct>=0?"up":"dn"}">${PCT(r.changePct||0)}</div></div></div>
+  <div class="px"><div class="big">${LIVE[r.ticker]?'<i class="ld"></i>':""}${USD(r.price)}</div><div class="chg ${r.changePct>=0?"up":"dn"}">${PCT(r.changePct||0)}</div></div></div>
   ${no&&r.waitInstruction?`<div class="alert">${esc(r.waitInstruction)}</div>`:""}
   <div class="score"><div class="l"><span>ציון איכות</span><b>${N((r.scorePct||0)+"%")}</b></div><div class="bar"><i style="width:${Math.min(100,r.scorePct||0)}%"></i></div></div>
   <div class="lv"><div class="in"><small>${br?"שער פריצה":"שער כניסה"}</small><b>${USD(r.entry)}</b><em class="${no||br?"wr":"up"}">${PCT(r.deltaToEntryPct||0)} מהמחיר</em></div>
@@ -275,7 +307,8 @@ async function runManualScan(){const t=$("mt").value.trim(),p=$("mp").value;if(!
   $("mst").textContent="עדיין לא הסתיים. לחץ על רענון בעוד רגע."}
 function prefill(t,e,x,s){tab("my");$("oT").value=t;$("oE").value=e;$("oX").value=x;$("oS").value=s}
 
-function ordRow(o){const done=o.status=="closed",rej=o.status=="rejected",live=o.last_price;
+function ordRow(o0){const o={...o0},live=lp(o.ticker,o.last_price);if(o.status=="open"&&LIVE[o.ticker]){o.unrealized_dollar=(live-o.fill)*o.shares;o.unrealized_pct=(live/o.fill-1)*100}
+  const done=o.status=="closed",rej=o.status=="rejected";
   const pnl=done?o.pnl_dollar:(o.unrealized_dollar||0),pc=done?o.pnl_pct:(o.unrealized_pct||0),show=o.status=="open"||done;
   const st={pending:"ממתין לשער",open:"פתוחה",closed:o.reason||"נסגרה",rejected:o.reason||"נדחתה"}[o.status]||o.status;
   const cell=(l,v)=>`<div><span>${l}</span> <b>${v}</b></div>`;
@@ -289,22 +322,25 @@ function ordRow(o){const done=o.status=="closed",rej=o.status=="rejected",live=o
 function act(o){if(o.owner=="בוט")return o.status=="open"||o.status=="pending"?`<button class="btn danger sm" onclick="botRemove('${o.ticker}')">הסר מהתיק</button>`:"";
   if(o.status=="pending")return `<button class="btn ghost sm" onclick="mTarget(${o.id})">שנה יעד</button><button class="btn danger sm" onclick="mAct(${o.id},'cancel')">בטל פקודה</button>`;
   if(o.status=="open")return `<button class="btn ghost sm" onclick="mTarget(${o.id})">שנה יעד</button><button class="btn danger sm" onclick="mSell(${o.id})">מכור עכשיו</button>`;return ""}
-function kpis(s){const t=s.total_pnl||0;return `<div class="k main"><span>שווי תיק</span><b>${USD(s.total_equity||0)}</b><em class="${t>=0?"up":"dn"}">${USDs(t)} · ${PCT(s.total_pnl_pct||0)}</em></div>
+function kpis(s0,orders){const s={...s0};
+  if(orders&&s.initial_capital!=null){let u=0;orders.forEach(o=>{if(o.status=="open"&&o.fill){u+=(lp(o.ticker,o.last_price||o.fill)-o.fill)*o.shares}});
+    s.unrealized_pnl=u;s.total_equity=s.initial_capital+(s.realized_pnl||0)+u;s.total_pnl=s.total_equity-s.initial_capital;s.total_pnl_pct=s.total_pnl/s.initial_capital*100}
+  const t=s.total_pnl||0;return `<div class="k main"><span>שווי תיק</span><b>${USD(s.total_equity||0)}</b><em class="${t>=0?"up":"dn"}">${USDs(t)} · ${PCT(s.total_pnl_pct||0)}</em></div>
   <div class="k"><span>מזומן פנוי</span><b>${USD(s.cash||0)}</b></div><div class="k"><span>שיעור הצלחה</span><b>${N((s.win_rate||0)+"%")}</b></div>
   <div class="k"><span>רווח ממומש</span><b class="${(s.realized_pnl||0)>=0?"up":"dn"}">${USDs(s.realized_pnl||0)}</b></div><div class="k"><span>רווח לא ממומש</span><b class="${(s.unrealized_pnl||0)>=0?"up":"dn"}">${USDs(s.unrealized_pnl||0)}</b></div>`}
 function lists(a){const g=s=>a.filter(o=>s.includes(o.status)),blk=(t,x,e)=>`<div class="sec"><span>${t}</span><span>${x.length}</span></div><div class="list">${x.length?x.map(ordRow).join(""):`<div class="empty">${e}</div>`}</div>`;
   return blk("פוזיציות פתוחות",g(["open"]),"אין פוזיציות פתוחות")+blk("ממתינות לשער כניסה",g(["pending"]),"אין פקודות ממתינות")+blk("נמכרו / סגורות",g(["closed","rejected"]).reverse(),"עדיין לא נסגרו עסקאות")}
 
-function rBot(){const b=cfg.bot,s=bot.summary||{};$("bc").value=bot.initial_capital||b.initial_capital||10000;$("bm").value=b.max_positions||6;$("bpt").value=b.per_trade_pct||16.7;$("bs").value=b.min_score||.65;$("be").checked=b.enabled!==false;
+function rBot(inp=true){const b=cfg.bot,s=bot.summary||{};if(inp){$("bc").value=bot.initial_capital||b.initial_capital||10000;$("bm").value=b.max_positions||6;$("bpt").value=b.per_trade_pct||16.7;$("bs").value=b.min_score||.65;$("be").checked=b.enabled!==false}
   if(!bot.orders){$("botK").innerHTML='<div class="empty" style="grid-column:1/-1">הסורק עדיין לא רץ בפורמט החדש. היכנס ל-Actions בגיטהאב ולחץ Run workflow.</div>';$("botL").innerHTML="";return}
-  $("botK").innerHTML=kpis(s);$("botL").innerHTML=lists(bot.orders)}
+  $("botK").innerHTML=kpis({initial_capital:bot.initial_capital,...s},bot.orders);$("botL").innerHTML=lists(bot.orders)}
 function saveBot(reset){const b=cfg.bot;b.initial_capital=Math.max(100,+$("bc").value||10000);b.max_positions=+$("bm").value||6;b.per_trade_pct=+$("bpt").value||16.7;b.min_score=+$("bs").value||.65;b.enabled=$("be").checked;
   if(reset)b.reset_id=String(Date.now());commit("config.json",cfg)}
 async function resetBot(){if(await ask("איפוס תיק הבוט",{text:"כל העסקאות יימחקו והתיק יתחיל מחדש מההון שהוגדר.",ok:"אפס תיק",danger:true}))saveBot(true)}
 async function botRemove(t){if(!await ask("הסרת "+t,{text:"פוזיציה פתוחה תיסגר במחיר השוק בהרצה הבאה.",ok:"הסר",danger:true}))return;cfg.bot.actions=(cfg.bot.actions||[]).slice(-50);cfg.bot.actions.push({id:String(Date.now()),type:"close",ticker:t});commit("config.json",cfg,"הבקשה נשלחה. המניה תיסגר בהרצה הבאה")}
 
 function myOrders(){return mo.orders.filter(i=>!i.cancel).map(i=>({...i,...(ms.orders[i.id]||{status:"pending",side:"",entry:+i.entry,target:+i.target,stop:i.stop}),id:i.id,owner:"ידני"}))}
-function rMy(){$("mc").value=mo.capital;$("myK").innerHTML=kpis(ms.summary||{});$("myL").innerHTML=lists(myOrders())}
+function rMy(inp=true){if(inp)$("mc").value=mo.capital;const mine=myOrders();$("myK").innerHTML=kpis({initial_capital:mo.capital,...(ms.summary||{})},mine);$("myL").innerHTML=lists(mine)}
 function saveCap(){mo.capital=Math.max(100,+$("mc").value||10000);commit("manual_orders.json",mo)}
 async function addOrder(){const t=$("oT").value.trim().toUpperCase(),a=+$("oA").value,e=+$("oE").value,x=+$("oX").value,s=+$("oS").value||0;
   if(!t||a<=0||e<=0||x<=e)return toast("מלא מניה, סכום, שער כניסה ושער מכירה (גבוה מהכניסה)");
@@ -315,10 +351,10 @@ async function mSell(id){if(await ask("מכירה מיידית",{text:"הפוז�
 async function mTarget(id){const i=mo.orders.find(o=>o.id==id),v=await ask("שער מכירה חדש",{input:true,val:i.target,ok:"עדכן"});if(v&&+v>0){i.target=+v;commit("manual_orders.json",mo)}}
 
 function rWatch(){$("wp").value=cfg.profit_target_pct||6;const w=cfg.watchlist||[];$("wl").innerHTML=w.map(t=>{const r=scan.results.find(x=>x.ticker==t);
-  return `<div class="ord"><div class="oh"><div><span class="t num">${esc(t)}</span>${r?`<span class="chip2">${USD(r.price)}</span>`:""}</div><button class="btn danger sm" onclick="delWatch('${esc(t)}')">הסר</button></div>
+  return `<div class="ord"><div class="oh"><div><span class="t num">${esc(t)}</span>${r||LIVE[t]?`<span class="chip2">${USD(lp(t,r&&r.price))}</span>`:""}</div><button class="btn danger sm" onclick="delWatch('${esc(t)}')">הסר</button></div>
   ${r?`<div class="od"><div><span>שער כניסה</span> <b>${USD(r.entry)}</b></div><div><span>שער יציאה</span> <b>${USD(r.targetPrice)}</b></div></div>`:'<div class="hint" style="margin:0">אין נתונים עדיין. יופיעו אחרי הרצת הסורק.</div>'}</div>`}).join("")||'<div class="empty">רשימת המעקב ריקה</div>'}
 function addWatch(){const t=$("wi").value.trim().toUpperCase();if(!t)return;cfg.watchlist=[...new Set([...(cfg.watchlist||[]),t])];$("wi").value="";rWatch();commit("config.json",cfg)}
 function delWatch(t){cfg.watchlist=cfg.watchlist.filter(x=>x!=t);rWatch();commit("config.json",cfg)}
 function saveTarget(){cfg.profit_target_pct=Math.max(.5,+$("wp").value||6);commit("config.json",cfg)}
-tab("scan");loadAll();
+tab("scan");loadAll().then(startLive);
 </script></body></html>
