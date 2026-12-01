@@ -1,5 +1,84 @@
 {
   "updatedAt": "01/12 18:04 UTC",
   "targetPct": 10.0,
-  "results": []
+  "results": [
+    {
+      "ticker": "DLEKG.TA",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (3 מול 0)",
+        "posHits": 3,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Delek Group (TASE:DLEKG) Stock Looks Stretched Against Its Current Earnings Power",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/delek-group-tase-dlekg-stock-231419642.html?.tsrc=rss",
+            "published": "Sat, 17 Oct 2026 23:14:19 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Polanski urges Miliband to block Rosebank oil field over Israel links",
+            "link": "https://uk.finance.yahoo.com/news/polanski-urges-miliband-block-rosebank-193624819.html?.tsrc=rss",
+            "published": "Wed, 30 Sep 2026 19:36:24 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Delek Group Ltd (DLKGF) (Q2 2026) Earnings Call Highlights: Record Logistics Performance and ...",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/delek-group-ltd-dlkgf-q2-030210139.html?.tsrc=rss",
+            "published": "Fri, 21 Aug 2026 03:02:10 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Israel's NewMed Advances Talks to Enter Venezuela",
+            "link": "https://finance.yahoo.com/energy/articles/israels-newmed-advances-talks-enter-185445096.html?.tsrc=rss",
+            "published": "Mon, 16 Nov 2026 18:54:45 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "price": 8165.0,
+      "changePct": 3.38,
+      "bullCount": 46,
+      "bearCount": 0,
+      "scorePct": 84.8,
+      "weightedScore": 0.848,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "אין פיד אנליסטים חינמי מלא (מומלץ לאמת ידנית)",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 46,
+        "warned": 14,
+        "failed": 0
+      },
+      "breakoutLevel": 8360.17,
+      "supportLevel": 7975.02,
+      "entry": 8051.95,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $8051.95)",
+      "deltaToEntryPct": -1.38,
+      "stopLoss": 7911.22,
+      "stopPct": 1.7,
+      "targetPrice": 8857.15,
+      "targetPct": 10.0,
+      "recommendedExit": 8857.15,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $8857.15 | סטופ $7911.22",
+      "rrRatio": 5.72,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      }
+    }
+  ]
 }
