@@ -1,5 +1,84 @@
 {
   "updatedAt": "01/12 18:20 UTC",
   "targetPct": 10.0,
-  "results": []
+  "results": [
+    {
+      "ticker": "INTC",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 0,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
+            "link": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html?.tsrc=rss",
+            "published": "Tue, 01 Dec 2026 17:13:34 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "President Trump eyes Nvidia next after landing a massive stake in Intel",
+            "link": "https://finance.yahoo.com/technology/articles/president-trump-eyes-nvidia-next-162259671.html?.tsrc=rss",
+            "published": "Tue, 01 Dec 2026 16:22:59 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Intel (INTC) Unveiled Core Series 2 For Real Time Edge AI",
+            "link": "https://finance.yahoo.com/technology/ai/articles/intel-intc-unveiled-core-series-161333206.html?.tsrc=rss",
+            "published": "Tue, 01 Dec 2026 16:13:33 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Wi-Fi Chipset Market Analysis and Strategy Outlook Report 2026-2034 Featuring Qualcomm Technologies, Broadcom, MediaTek, Intel, Texas Instruments, STMicroelectronics, Samsung Electronics, NXP Semiconductors, ON Semiconductor, Espressif Systems",
+            "link": "https://finance.yahoo.com/technology/articles/wi-fi-chipset-market-analysis-150700196.html?.tsrc=rss",
+            "published": "Tue, 01 Dec 2026 15:07:00 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "price": 61.94,
+      "changePct": 4.62,
+      "bullCount": 47,
+      "bearCount": 0,
+      "scorePct": 85.1,
+      "weightedScore": 0.851,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $63.71 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 2.51 | יעד אנליסטים: $89.21",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 47,
+        "warned": 14,
+        "failed": 0
+      },
+      "breakoutLevel": 63.71,
+      "supportLevel": 59.64,
+      "entry": 63.71,
+      "entryType": "קנייה רק בפריצת $63.71",
+      "deltaToEntryPct": 2.86,
+      "stopLoss": 59.46,
+      "stopPct": 6.7,
+      "targetPrice": 71.94,
+      "targetPct": 12.9,
+      "recommendedExit": 71.94,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$63.71: יעד $71.94 | סטופ $59.46",
+      "rrRatio": 1.94,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      }
+    }
+  ]
 }
