@@ -12,13 +12,13 @@
       "created_at": "29/11 21:01 UTC",
       "target": 373.09,
       "stop": 346.17,
-      "last_price": 351.27,
+      "last_price": 351.3,
       "last_ts": 1796155200.0,
       "fill": 348.52,
       "shares": 2.8693,
       "opened_at": "01/12 17:27 UTC",
-      "unrealized_dollar": 7.88,
-      "unrealized_pct": 0.79
+      "unrealized_dollar": 7.98,
+      "unrealized_pct": 0.8
     },
     "1795982701591": {
       "id": 1795982701591,
@@ -44,7 +44,7 @@
       "created_at": "29/11 21:05 UTC",
       "target": 16.18,
       "stop": 13.69,
-      "last_price": 14.75,
+      "last_price": 14.73,
       "last_ts": 1796155200.0
     },
     "1795986825301": {
@@ -59,13 +59,13 @@
       "created_at": "29/11 21:14 UTC",
       "target": 451.03,
       "stop": 419.64,
-      "last_price": 425.83,
+      "last_price": 425.95,
       "last_ts": 1796155200.0,
       "fill": 425.5,
       "shares": 2.3502,
       "opened_at": "01/12 17:27 UTC",
-      "unrealized_dollar": 0.78,
-      "unrealized_pct": 0.08
+      "unrealized_dollar": 1.06,
+      "unrealized_pct": 0.11
     },
     "1795987836796": {
       "id": 1795987836796,
@@ -79,13 +79,13 @@
       "created_at": "29/11 21:31 UTC",
       "target": 700.38,
       "stop": 652.81,
-      "last_price": 663.79,
+      "last_price": 663.46,
       "fill": 660.74,
       "shares": 1.5135,
       "opened_at": "01/12 03:26 UTC",
       "last_ts": 1796155200.0,
-      "unrealized_dollar": 4.62,
-      "unrealized_pct": 0.46
+      "unrealized_dollar": 4.12,
+      "unrealized_pct": 0.41
     },
     "1795990490213": {
       "id": 1795990490213,
@@ -119,7 +119,7 @@
       "created_at": "01/12 08:17 UTC",
       "target": 928.12,
       "stop": 790.55,
-      "last_price": 849.08,
+      "last_price": 849.38,
       "last_ts": 1796155200.0
     },
     "1796147450766": {
@@ -134,13 +134,13 @@
       "created_at": "01/12 17:51 UTC",
       "target": 417.27,
       "stop": 334.38,
-      "last_price": 349.93,
+      "last_price": 350.05,
       "last_ts": 1796155200.0,
       "fill": 348.31,
       "shares": 2.871,
       "opened_at": "01/12 19:31 UTC",
-      "unrealized_dollar": 4.65,
-      "unrealized_pct": 0.47
+      "unrealized_dollar": 5.0,
+      "unrealized_pct": 0.5
     },
     "1796148158520": {
       "id": 1796148158520,
@@ -154,7 +154,7 @@
       "created_at": "01/12 18:03 UTC",
       "target": 372.15,
       "stop": 327.36,
-      "last_price": 345.24,
+      "last_price": 345.61,
       "last_ts": 1796155200.0
     },
     "1796155158856": {
@@ -166,25 +166,39 @@
       "entry": 172.36,
       "amount": 1000.0,
       "created_ts": 1796155158.856,
-      "created_at": "01/12 20:00 UTC",
+      "created_at": "01/12 20:01 UTC",
       "target": 198.05,
       "stop": 154.01,
       "last_ts": 1796155200.0,
-      "last_price": 157.32
+      "last_price": 157.48
+    },
+    "1796155231392": {
+      "id": 1796155231392,
+      "owner": "ידני",
+      "ticker": "CRM",
+      "status": "pending",
+      "side": "below",
+      "entry": 190.43,
+      "amount": 1000.0,
+      "created_ts": 1796155231.392,
+      "created_at": "01/12 20:01 UTC",
+      "target": 220.3,
+      "stop": 188.14,
+      "last_price": 194.27
     }
   },
   "summary": {
     "initial_capital": 10000.0,
-    "cash": 1000.0,
+    "cash": 0.0,
     "realized_pnl": 0,
-    "unrealized_pnl": -7.7,
-    "total_equity": 9992.3,
-    "total_pnl": -7.7,
-    "total_pnl_pct": -0.08,
+    "unrealized_pnl": -7.47,
+    "total_equity": 9992.53,
+    "total_pnl": -7.47,
+    "total_pnl_pct": -0.07,
     "win_rate": 0.0,
     "open_count": 5,
-    "pending_count": 4,
+    "pending_count": 5,
     "closed_count": 0,
-    "updated_at": "01/12 20:00 UTC"
+    "updated_at": "01/12 20:01 UTC"
   }
 }
