@@ -147,6 +147,35 @@ def pct_target(cfg):
     return sc.DEFAULT_PROFIT_TARGET_PCT
 
 
+def refresh_prices(results):
+    """מעדכן מחיר עדכני לכל המניות ברשימה (גם לאלו שנסרקו בהרצה קודמת) בקריאה אחת."""
+    tks = sorted({r["ticker"] for r in results})
+    if not tks:
+        return
+    try:
+        df = yf.download(tks, period="5d", interval="1d", progress=False, auto_adjust=True, group_by="ticker", threads=True)
+    except Exception as ex:
+        print(f"[prices] {ex}"); return
+    for r in results:
+        try:
+            t = r["ticker"]
+            if isinstance(df.columns, pd.MultiIndex):
+                sub = df[t] if t in df.columns.get_level_values(0) else df.xs(t, axis=1, level=1)
+            else:
+                sub = df
+            c = sub["Close"].dropna()
+            if len(c) < 2:
+                continue
+            last, prev = float(c.iloc[-1]), float(c.iloc[-2])
+            r["price"] = round(last, 2)
+            r["changePct"] = round((last / prev - 1) * 100, 2)
+            r["deltaToEntryPct"] = round((r["entry"] - last) / max(last, 0.01) * 100, 2)
+            r["nearEntry"] = r.get("gateVerdict") in (OK, BRK) and abs(r["deltaToEntryPct"]) <= 2.0
+            r["priceAt"] = stamp()
+        except Exception:
+            pass
+
+
 def evaluate(tickers, tp):
     out = []
     for t in tickers:
@@ -280,6 +309,7 @@ def main():
         e["nearEntry"] = e["gateVerdict"] in (OK, BRK) and abs(e["deltaToEntryPct"]) <= 2.0
         merged[e["ticker"]] = e
     results = sorted(merged.values(), key=lambda x: -x["weightedScore"])
+    refresh_prices(results)
     jsave(SCAN, {"updatedAt": stamp(), "targetPct": round(tp * 100, 1), "mode": "auto",
                  "scannedCount": len(results), "results": results})
 
