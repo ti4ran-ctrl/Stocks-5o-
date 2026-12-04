@@ -1,5 +1,5 @@
 {
-  "updatedAt": "04/12 06:15 UTC",
+  "updatedAt": "04/12 06:31 UTC",
   "targetPct": 6.0,
   "mode": "auto",
   "scannedCount": 72,
@@ -165,7 +165,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "ABNB",
@@ -244,10 +244,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796364957.5757139,
-      "scannedAt": "04/12 06:15 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "SPOT",
@@ -301,7 +301,7 @@
       "weightedScore": 0.944,
       "gateVerdict": "מאושר לכניסה",
       "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.71 | יעד אנליסטים: $632.19",
+      "analystSummary": "ממוצע המלצות: 1.71 | יעד אנליסטים: $632.12",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
@@ -326,10 +326,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "V",
@@ -408,10 +408,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796364957.5757139,
-      "scannedAt": "04/12 06:15 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "DIS",
@@ -490,10 +490,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796364957.5757139,
-      "scannedAt": "04/12 06:15 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "MA",
@@ -572,10 +572,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796364957.5757139,
-      "scannedAt": "04/12 06:15 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "COST",
@@ -654,10 +654,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "AVGO",
@@ -666,13 +666,19 @@
         "tone": "MIXED",
         "summaryHe": "ידיעות מעורבות (6 כותרות)",
         "posHits": 1,
-        "negHits": 0,
+        "negHits": 1,
         "items": [
           {
             "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
             "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss",
             "published": "Thu, 03 Dec 2026 20:11:23 +0000",
             "tone": "NEUTRAL"
+          },
+          {
+            "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+            "link": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
+            "published": "Fri, 04 Dec 2026 06:10:13 +0000",
+            "tone": "NEGATIVE"
           },
           {
             "title": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
@@ -685,12 +691,6 @@
             "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html?.tsrc=rss",
             "published": "Thu, 03 Dec 2026 21:42:00 +0000",
             "tone": "POSITIVE"
-          },
-          {
-            "title": "Want Nvidia Without the Drama? Consider Broadcom.",
-            "link": "https://finance.yahoo.com/m/7da1d1c3-ea24-3f6d-ac88-78256d79b343/want-nvidia-without-the.html?.tsrc=rss",
-            "published": "Thu, 03 Dec 2026 20:05:00 +0000",
-            "tone": "NEUTRAL"
           }
         ]
       },
@@ -736,10 +736,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796364957.5757139,
-      "scannedAt": "04/12 06:15 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "TTD",
@@ -818,10 +818,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796364957.5757139,
-      "scannedAt": "04/12 06:15 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "MCD",
@@ -903,7 +903,7 @@
       "scannedTs": 1796361372.812783,
       "scannedAt": "04/12 05:16 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "LLY",
@@ -985,7 +985,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "PYPL",
@@ -1067,7 +1067,7 @@
       "scannedTs": 1796361372.812783,
       "scannedAt": "04/12 05:16 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "AMZN",
@@ -1076,8 +1076,14 @@
         "tone": "MIXED",
         "summaryHe": "ידיעות מעורבות (6 כותרות)",
         "posHits": 0,
-        "negHits": 0,
+        "negHits": 1,
         "items": [
+          {
+            "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+            "link": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
+            "published": "Fri, 04 Dec 2026 06:10:13 +0000",
+            "tone": "NEGATIVE"
+          },
           {
             "title": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
             "link": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-033006490.html?.tsrc=rss",
@@ -1094,12 +1100,6 @@
             "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
             "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
             "published": "Fri, 04 Dec 2026 02:39:11 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Commvault Stock And Its New Cloud Recovery Features Explained",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/commvault-stock-cloud-recovery-features-011152608.html?.tsrc=rss",
-            "published": "Fri, 04 Dec 2026 01:11:52 +0000",
             "tone": "NEUTRAL"
           }
         ]
@@ -1146,10 +1146,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "META",
@@ -1228,10 +1228,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "HD",
@@ -1310,10 +1310,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "CRWD",
@@ -1395,7 +1395,7 @@
       "scannedTs": 1796364957.5757139,
       "scannedAt": "04/12 06:15 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "CVX",
@@ -1477,7 +1477,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "DE",
@@ -1559,7 +1559,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "PLTR",
@@ -1638,10 +1638,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796364957.5757139,
-      "scannedAt": "04/12 06:15 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "TSLA",
@@ -1720,10 +1720,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796364957.5757139,
-      "scannedAt": "04/12 06:15 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "SBUX",
@@ -1802,10 +1802,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "GOOGL",
@@ -1814,8 +1814,20 @@
         "tone": "MIXED",
         "summaryHe": "ידיעות מעורבות (6 כותרות)",
         "posHits": 2,
-        "negHits": 3,
+        "negHits": 1,
         "items": [
+          {
+            "title": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds",
+            "link": "https://stocktwits.com/news-articles/markets/equity/wulf-stock-slumps-4-overnight-anthropic-partner-tera-wulf-reportedly-looks-to-raise-5-b-in-bonds/cN54V0CR9rg?.tsrc=rss",
+            "published": "Fri, 04 Dec 2026 06:09:48 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+            "link": "https://www.cryptoprowl.com/releases/01-quantum-says-its-quantum-safe-products-are-ready-as-nsa-urges-faster-encryption-upgrades-8214?.tsrc=rss",
+            "published": "Fri, 04 Dec 2026 04:58:00 +0000",
+            "tone": "POSITIVE"
+          },
           {
             "title": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
             "link": "https://www.fool.com/investing/2026/12/03/with-the-world-s-biggest-tech-stocks-down-as-much-as-57-here-s-what-the-most-popular-market-indicators-are-signaling/?.tsrc=rss",
@@ -1827,18 +1839,6 @@
             "link": "https://stocktwits.com/news-articles/markets/equity/ibm-shares-rip-as-tech-giants-back-post-quantum-security-acceleration-analyst-calls-it-a-real-moment-for-ibm/cN541CbR9AC?.tsrc=rss",
             "published": "Fri, 04 Dec 2026 03:21:21 +0000",
             "tone": "NEGATIVE"
-          },
-          {
-            "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
-            "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
-            "published": "Fri, 04 Dec 2026 02:39:11 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Google Is Planning Its Next Big Move for Search in 2027: A Personal AI Agent That Knows You and Acts on Your Behalf: Report",
-            "link": "https://finance.yahoo.com/technology/ai/articles/google-planning-next-big-move-023006473.html?.tsrc=rss",
-            "published": "Fri, 04 Dec 2026 02:30:06 +0000",
-            "tone": "NEUTRAL"
           }
         ]
       },
@@ -1884,10 +1884,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "AMD",
@@ -1969,7 +1969,7 @@
       "scannedTs": 1796364957.5757139,
       "scannedAt": "04/12 06:15 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "DDOG",
@@ -2048,10 +2048,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "INTC",
@@ -2133,7 +2133,7 @@
       "scannedTs": 1796364957.5757139,
       "scannedAt": "04/12 06:15 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "MU",
@@ -2215,7 +2215,7 @@
       "scannedTs": 1796364957.5757139,
       "scannedAt": "04/12 06:15 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "WMT",
@@ -2294,10 +2294,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "NKE",
@@ -2376,10 +2376,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "QCOM",
@@ -2461,7 +2461,7 @@
       "scannedTs": 1796364957.5757139,
       "scannedAt": "04/12 06:15 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "TGT",
@@ -2540,10 +2540,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "PANW",
@@ -2625,7 +2625,7 @@
       "scannedTs": 1796364957.5757139,
       "scannedAt": "04/12 06:15 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "CAT",
@@ -2707,7 +2707,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "SMCI",
@@ -2789,7 +2789,7 @@
       "scannedTs": 1796364957.5757139,
       "scannedAt": "04/12 06:15 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "GS",
@@ -2868,10 +2868,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796364957.5757139,
-      "scannedAt": "04/12 06:15 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "NVDA",
@@ -2950,10 +2950,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1796364957.5757139,
-      "scannedAt": "04/12 06:15 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "XOM",
@@ -3035,7 +3035,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "SLB",
@@ -3117,7 +3117,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "OXY",
@@ -3199,7 +3199,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "HOOD",
@@ -3281,7 +3281,7 @@
       "scannedTs": 1796361372.812783,
       "scannedAt": "04/12 05:16 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "AFRM",
@@ -3363,7 +3363,7 @@
       "scannedTs": 1796361372.812783,
       "scannedAt": "04/12 05:16 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "JPM",
@@ -3445,7 +3445,7 @@
       "scannedTs": 1796361372.812783,
       "scannedAt": "04/12 05:16 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "UBER",
@@ -3524,10 +3524,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "AAPL",
@@ -3606,10 +3606,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1796364957.5757139,
-      "scannedAt": "04/12 06:15 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "BA",
@@ -3691,7 +3691,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "SHOP",
@@ -3770,10 +3770,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "NFLX",
@@ -3852,10 +3852,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "UNH",
@@ -3934,10 +3934,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796364957.5757139,
-      "scannedAt": "04/12 06:15 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "BKNG",
@@ -4016,10 +4016,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "MSFT",
@@ -4101,7 +4101,7 @@
       "scannedTs": 1796364957.5757139,
       "scannedAt": "04/12 06:15 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "ADBE",
@@ -4183,7 +4183,7 @@
       "scannedTs": 1796364957.5757139,
       "scannedAt": "04/12 06:15 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "ORCL",
@@ -4265,7 +4265,7 @@
       "scannedTs": 1796364957.5757139,
       "scannedAt": "04/12 06:15 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "NOW",
@@ -4347,7 +4347,7 @@
       "scannedTs": 1796364957.5757139,
       "scannedAt": "04/12 06:15 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "JNJ",
@@ -4429,7 +4429,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "DLEKG.TA",
@@ -4508,10 +4508,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796364957.5757139,
-      "scannedAt": "04/12 06:15 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "ARM",
@@ -4593,7 +4593,7 @@
       "scannedTs": 1796364957.5757139,
       "scannedAt": "04/12 06:15 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "BAC",
@@ -4675,7 +4675,7 @@
       "scannedTs": 1796361372.812783,
       "scannedAt": "04/12 05:16 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "UPST",
@@ -4757,7 +4757,7 @@
       "scannedTs": 1796361372.812783,
       "scannedAt": "04/12 05:16 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "SNOW",
@@ -4839,7 +4839,7 @@
       "scannedTs": 1796364957.5757139,
       "scannedAt": "04/12 06:15 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "LI",
@@ -4921,7 +4921,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "GM",
@@ -5003,7 +5003,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "SOFI",
@@ -5085,7 +5085,7 @@
       "scannedTs": 1796361372.812783,
       "scannedAt": "04/12 05:16 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "CRM",
@@ -5167,7 +5167,7 @@
       "scannedTs": 1796364957.5757139,
       "scannedAt": "04/12 06:15 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "NIO",
@@ -5246,10 +5246,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1796364957.5757139,
-      "scannedAt": "04/12 06:15 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "COIN",
@@ -5331,7 +5331,7 @@
       "scannedTs": 1796361372.812783,
       "scannedAt": "04/12 05:16 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "XPEV",
@@ -5413,7 +5413,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "RIVN",
@@ -5495,7 +5495,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "F",
@@ -5577,7 +5577,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "MARA",
@@ -5659,7 +5659,7 @@
       "scannedTs": 1796361372.812783,
       "scannedAt": "04/12 05:16 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "MDB",
@@ -5738,10 +5738,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1796359559.474478,
-      "scannedAt": "04/12 04:45 UTC",
+      "scannedTs": 1796365873.2294166,
+      "scannedAt": "04/12 06:31 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "LCID",
@@ -5823,7 +5823,7 @@
       "scannedTs": 1796363157.4487214,
       "scannedAt": "04/12 05:45 UTC",
       "nearEntry": true,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     },
     {
       "ticker": "MSTR",
@@ -5905,7 +5905,7 @@
       "scannedTs": 1796361372.812783,
       "scannedAt": "04/12 05:16 UTC",
       "nearEntry": false,
-      "priceAt": "04/12 06:15 UTC"
+      "priceAt": "04/12 06:31 UTC"
     }
   ]
 }
