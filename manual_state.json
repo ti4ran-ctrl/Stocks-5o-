@@ -50,8 +50,8 @@
       "created_at": "29/11 21:05 UTC",
       "target": 16.18,
       "stop": 13.69,
-      "last_price": 14.77,
-      "last_ts": 1796331300.0
+      "last_price": 15.75,
+      "last_ts": 1796394600.0
     },
     "1795986825301": {
       "id": 1795986825301,
@@ -65,13 +65,13 @@
       "created_at": "29/11 21:14 UTC",
       "target": 451.03,
       "stop": 419.64,
-      "last_price": 430.03,
-      "last_ts": 1796331300.0,
+      "last_price": 433.96,
+      "last_ts": 1796394600.0,
       "fill": 425.5,
       "shares": 2.3502,
       "opened_at": "01/12 17:27 UTC",
-      "unrealized_dollar": 10.65,
-      "unrealized_pct": 1.06
+      "unrealized_dollar": 19.89,
+      "unrealized_pct": 1.99
     },
     "1795987836796": {
       "id": 1795987836796,
@@ -85,13 +85,13 @@
       "created_at": "29/11 21:31 UTC",
       "target": 700.38,
       "stop": 652.81,
-      "last_price": 666.83,
+      "last_price": 672.73,
       "fill": 660.74,
       "shares": 1.5135,
       "opened_at": "01/12 03:26 UTC",
-      "last_ts": 1796331300.0,
-      "unrealized_dollar": 9.22,
-      "unrealized_pct": 0.92
+      "last_ts": 1796394600.0,
+      "unrealized_dollar": 18.15,
+      "unrealized_pct": 1.81
     },
     "1795990490213": {
       "id": 1795990490213,
@@ -131,8 +131,8 @@
       "created_at": "01/12 08:17 UTC",
       "target": 928.12,
       "stop": 790.55,
-      "last_price": 842.83,
-      "last_ts": 1796331300.0
+      "last_price": 836.35,
+      "last_ts": 1796394600.0
     },
     "1796147450766": {
       "id": 1796147450766,
@@ -146,19 +146,19 @@
       "created_at": "01/12 17:51 UTC",
       "target": 417.27,
       "stop": 334.38,
-      "last_price": 363.07,
-      "last_ts": 1796331300.0,
+      "last_price": 368.55,
+      "last_ts": 1796394600.0,
       "fill": 348.31,
       "shares": 2.871,
       "opened_at": "01/12 19:31 UTC",
-      "unrealized_dollar": 42.38,
-      "unrealized_pct": 4.24
+      "unrealized_dollar": 58.11,
+      "unrealized_pct": 5.81
     },
     "1796148158520": {
       "id": 1796148158520,
       "owner": "ידני",
       "ticker": "AVGO",
-      "status": "open",
+      "status": "closed",
       "side": "below",
       "entry": 338.32,
       "amount": 1000.0,
@@ -167,12 +167,18 @@
       "target": 372.15,
       "stop": 327.36,
       "last_price": 344.07,
-      "last_ts": 1796331300.0,
+      "last_ts": 1796394600.0,
       "fill": 338.32,
       "shares": 2.9558,
       "opened_at": "02/12 14:46 UTC",
       "unrealized_dollar": 17.0,
-      "unrealized_pct": 1.7
+      "unrealized_pct": 1.7,
+      "exit": 327.36,
+      "reason": "פגעה בסטופ לוס",
+      "closed_at": "04/12 14:31 UTC",
+      "pnl_dollar": -32.4,
+      "pnl_pct": -3.24,
+      "result": "LOSS"
     },
     "1796155158856": {
       "id": 1796155158856,
@@ -186,8 +192,8 @@
       "created_at": "01/12 20:01 UTC",
       "target": 198.05,
       "stop": 154.01,
-      "last_ts": 1796331300.0,
-      "last_price": 150.47
+      "last_ts": 1796394600.0,
+      "last_price": 139.03
     },
     "1796155231392": {
       "id": 1796155231392,
@@ -237,13 +243,13 @@
       "created_at": "02/12 18:12 UTC",
       "target": 194.0,
       "stop": 175.7,
-      "last_price": 182.18,
-      "last_ts": 1796331300.0,
+      "last_price": 181.26,
+      "last_ts": 1796394600.0,
       "fill": 181.33,
       "shares": 5.2943,
       "opened_at": "03/12 14:31 UTC",
-      "unrealized_dollar": 4.5,
-      "unrealized_pct": 0.47
+      "unrealized_dollar": -0.37,
+      "unrealized_pct": -0.04
     },
     "1796333567565": {
       "id": 1796333567565,
@@ -257,7 +263,8 @@
       "created_at": "03/12 21:33 UTC",
       "target": 2.93,
       "stop": 2.43,
-      "last_price": 2.51
+      "last_price": 2.51,
+      "last_ts": 1796394600.0
     },
     "1796336991578": {
       "id": 1796336991578,
@@ -274,16 +281,16 @@
   },
   "summary": {
     "initial_capital": 10000.0,
-    "cash": 993.26,
-    "realized_pnl": -46.73,
-    "unrealized_pnl": 83.75,
-    "total_equity": 10037.02,
-    "total_pnl": 37.02,
-    "total_pnl_pct": 0.37,
-    "win_rate": 33.3,
-    "open_count": 5,
+    "cash": 1960.86,
+    "realized_pnl": -79.13,
+    "unrealized_pnl": 95.78,
+    "total_equity": 10016.65,
+    "total_pnl": 16.65,
+    "total_pnl_pct": 0.17,
+    "win_rate": 25.0,
+    "open_count": 4,
     "pending_count": 4,
-    "closed_count": 3,
-    "updated_at": "04/12 14:15 UTC"
+    "closed_count": 4,
+    "updated_at": "04/12 14:31 UTC"
   }
 }
