@@ -50,8 +50,8 @@
       "created_at": "29/11 21:05 UTC",
       "target": 16.18,
       "stop": 13.69,
-      "last_price": 16.06,
-      "last_ts": 1796396400.0
+      "last_price": 15.83,
+      "last_ts": 1796397300.0
     },
     "1795986825301": {
       "id": 1795986825301,
@@ -65,13 +65,13 @@
       "created_at": "29/11 21:14 UTC",
       "target": 451.03,
       "stop": 419.64,
-      "last_price": 435.67,
-      "last_ts": 1796396400.0,
+      "last_price": 435.04,
+      "last_ts": 1796397300.0,
       "fill": 425.5,
       "shares": 2.3502,
       "opened_at": "01/12 17:27 UTC",
-      "unrealized_dollar": 23.91,
-      "unrealized_pct": 2.39
+      "unrealized_dollar": 22.42,
+      "unrealized_pct": 2.24
     },
     "1795987836796": {
       "id": 1795987836796,
@@ -85,13 +85,13 @@
       "created_at": "29/11 21:31 UTC",
       "target": 700.38,
       "stop": 652.81,
-      "last_price": 675.18,
+      "last_price": 675.06,
       "fill": 660.74,
       "shares": 1.5135,
       "opened_at": "01/12 03:26 UTC",
-      "last_ts": 1796396400.0,
-      "unrealized_dollar": 21.85,
-      "unrealized_pct": 2.19
+      "last_ts": 1796397300.0,
+      "unrealized_dollar": 21.67,
+      "unrealized_pct": 2.17
     },
     "1795990490213": {
       "id": 1795990490213,
@@ -123,7 +123,7 @@
       "id": 1796112981137,
       "owner": "ידני",
       "ticker": "GS",
-      "status": "pending",
+      "status": "open",
       "side": "below",
       "entry": 823.49,
       "amount": 1000.0,
@@ -131,8 +131,13 @@
       "created_at": "01/12 08:17 UTC",
       "target": 928.12,
       "stop": 790.55,
-      "last_price": 827.17,
-      "last_ts": 1796396400.0
+      "last_price": 824.53,
+      "last_ts": 1796397300.0,
+      "fill": 823.49,
+      "shares": 1.2143,
+      "opened_at": "04/12 15:16 UTC",
+      "unrealized_dollar": 1.26,
+      "unrealized_pct": 0.13
     },
     "1796147450766": {
       "id": 1796147450766,
@@ -146,13 +151,13 @@
       "created_at": "01/12 17:51 UTC",
       "target": 417.27,
       "stop": 334.38,
-      "last_price": 364.78,
-      "last_ts": 1796396400.0,
+      "last_price": 365.39,
+      "last_ts": 1796397300.0,
       "fill": 348.31,
       "shares": 2.871,
       "opened_at": "01/12 19:31 UTC",
-      "unrealized_dollar": 47.29,
-      "unrealized_pct": 4.73
+      "unrealized_dollar": 49.04,
+      "unrealized_pct": 4.9
     },
     "1796148158520": {
       "id": 1796148158520,
@@ -192,8 +197,8 @@
       "created_at": "01/12 20:01 UTC",
       "target": 198.05,
       "stop": 154.01,
-      "last_ts": 1796396400.0,
-      "last_price": 138.95
+      "last_ts": 1796397300.0,
+      "last_price": 137.9
     },
     "1796155231392": {
       "id": 1796155231392,
@@ -243,13 +248,13 @@
       "created_at": "02/12 18:12 UTC",
       "target": 194.0,
       "stop": 175.7,
-      "last_price": 180.29,
-      "last_ts": 1796396400.0,
+      "last_price": 180.64,
+      "last_ts": 1796397300.0,
       "fill": 181.33,
       "shares": 5.2943,
       "opened_at": "03/12 14:31 UTC",
-      "unrealized_dollar": -5.53,
-      "unrealized_pct": -0.58
+      "unrealized_dollar": -3.65,
+      "unrealized_pct": -0.38
     },
     "1796333567565": {
       "id": 1796333567565,
@@ -263,8 +268,8 @@
       "created_at": "03/12 21:33 UTC",
       "target": 2.93,
       "stop": 2.43,
-      "last_price": 2.5,
-      "last_ts": 1796396400.0
+      "last_price": 2.46,
+      "last_ts": 1796397300.0
     },
     "1796336991578": {
       "id": 1796336991578,
@@ -283,14 +288,14 @@
     "initial_capital": 10000.0,
     "cash": 1960.86,
     "realized_pnl": -79.13,
-    "unrealized_pnl": 87.52,
-    "total_equity": 10008.39,
-    "total_pnl": 8.39,
-    "total_pnl_pct": 0.08,
+    "unrealized_pnl": 90.74,
+    "total_equity": 10011.61,
+    "total_pnl": 11.61,
+    "total_pnl_pct": 0.12,
     "win_rate": 25.0,
-    "open_count": 4,
-    "pending_count": 4,
+    "open_count": 5,
+    "pending_count": 3,
     "closed_count": 4,
-    "updated_at": "04/12 15:01 UTC"
+    "updated_at": "04/12 15:16 UTC"
   }
 }
