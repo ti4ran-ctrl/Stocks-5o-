@@ -50,8 +50,8 @@
       "created_at": "29/11 21:05 UTC",
       "target": 16.18,
       "stop": 13.69,
-      "last_price": 15.83,
-      "last_ts": 1796397300.0
+      "last_price": 15.77,
+      "last_ts": 1796398200.0
     },
     "1795986825301": {
       "id": 1795986825301,
@@ -65,13 +65,13 @@
       "created_at": "29/11 21:14 UTC",
       "target": 451.03,
       "stop": 419.64,
-      "last_price": 435.04,
-      "last_ts": 1796397300.0,
+      "last_price": 434.52,
+      "last_ts": 1796398200.0,
       "fill": 425.5,
       "shares": 2.3502,
       "opened_at": "01/12 17:27 UTC",
-      "unrealized_dollar": 22.42,
-      "unrealized_pct": 2.24
+      "unrealized_dollar": 21.21,
+      "unrealized_pct": 2.12
     },
     "1795987836796": {
       "id": 1795987836796,
@@ -85,13 +85,13 @@
       "created_at": "29/11 21:31 UTC",
       "target": 700.38,
       "stop": 652.81,
-      "last_price": 675.06,
+      "last_price": 675.33,
       "fill": 660.74,
       "shares": 1.5135,
       "opened_at": "01/12 03:26 UTC",
-      "last_ts": 1796397300.0,
-      "unrealized_dollar": 21.67,
-      "unrealized_pct": 2.17
+      "last_ts": 1796398200.0,
+      "unrealized_dollar": 22.08,
+      "unrealized_pct": 2.21
     },
     "1795990490213": {
       "id": 1795990490213,
@@ -131,13 +131,13 @@
       "created_at": "01/12 08:17 UTC",
       "target": 928.12,
       "stop": 790.55,
-      "last_price": 824.53,
-      "last_ts": 1796397300.0,
+      "last_price": 824.14,
+      "last_ts": 1796398200.0,
       "fill": 823.49,
       "shares": 1.2143,
       "opened_at": "04/12 15:16 UTC",
-      "unrealized_dollar": 1.26,
-      "unrealized_pct": 0.13
+      "unrealized_dollar": 0.79,
+      "unrealized_pct": 0.08
     },
     "1796147450766": {
       "id": 1796147450766,
@@ -151,13 +151,13 @@
       "created_at": "01/12 17:51 UTC",
       "target": 417.27,
       "stop": 334.38,
-      "last_price": 365.39,
-      "last_ts": 1796397300.0,
+      "last_price": 368.04,
+      "last_ts": 1796398200.0,
       "fill": 348.31,
       "shares": 2.871,
       "opened_at": "01/12 19:31 UTC",
-      "unrealized_dollar": 49.04,
-      "unrealized_pct": 4.9
+      "unrealized_dollar": 56.63,
+      "unrealized_pct": 5.66
     },
     "1796148158520": {
       "id": 1796148158520,
@@ -197,8 +197,8 @@
       "created_at": "01/12 20:01 UTC",
       "target": 198.05,
       "stop": 154.01,
-      "last_ts": 1796397300.0,
-      "last_price": 137.9
+      "last_ts": 1796398200.0,
+      "last_price": 137.51
     },
     "1796155231392": {
       "id": 1796155231392,
@@ -248,19 +248,19 @@
       "created_at": "02/12 18:12 UTC",
       "target": 194.0,
       "stop": 175.7,
-      "last_price": 180.64,
-      "last_ts": 1796397300.0,
+      "last_price": 181.62,
+      "last_ts": 1796398200.0,
       "fill": 181.33,
       "shares": 5.2943,
       "opened_at": "03/12 14:31 UTC",
-      "unrealized_dollar": -3.65,
-      "unrealized_pct": -0.38
+      "unrealized_dollar": 1.56,
+      "unrealized_pct": 0.16
     },
     "1796333567565": {
       "id": 1796333567565,
       "owner": "ידני",
       "ticker": "NIO",
-      "status": "pending",
+      "status": "open",
       "side": "below",
       "entry": 2.46,
       "amount": 1000.0,
@@ -269,7 +269,12 @@
       "target": 2.93,
       "stop": 2.43,
       "last_price": 2.46,
-      "last_ts": 1796397300.0
+      "last_ts": 1796398200.0,
+      "fill": 2.46,
+      "shares": 406.5041,
+      "opened_at": "04/12 15:31 UTC",
+      "unrealized_dollar": 2.03,
+      "unrealized_pct": 0.2
     },
     "1796336991578": {
       "id": 1796336991578,
@@ -288,14 +293,14 @@
     "initial_capital": 10000.0,
     "cash": 1960.86,
     "realized_pnl": -79.13,
-    "unrealized_pnl": 90.74,
-    "total_equity": 10011.61,
-    "total_pnl": 11.61,
-    "total_pnl_pct": 0.12,
+    "unrealized_pnl": 104.3,
+    "total_equity": 10025.17,
+    "total_pnl": 25.17,
+    "total_pnl_pct": 0.25,
     "win_rate": 25.0,
-    "open_count": 5,
-    "pending_count": 3,
+    "open_count": 6,
+    "pending_count": 2,
     "closed_count": 4,
-    "updated_at": "04/12 15:16 UTC"
+    "updated_at": "04/12 15:31 UTC"
   }
 }
