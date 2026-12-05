@@ -10,7 +10,8 @@ CFG, BOT, MORD, MST = "config.json", "demo_portfolio.json", "manual_orders.json"
 SCAN, MSCAN = "latest_scan.json", "manual_scan.json"
 OK, BRK = "מאושר לכניסה", "המתן לפריצה בשער"
 DEF_BOT = {"enabled": True, "initial_capital": 10000, "reset_id": "", "max_positions": 6,
-           "per_trade_pct": 16.7, "min_score": 0.65, "order_ttl_days": 3, "actions": []}
+           "per_trade_pct": 16.7, "min_score": 0.65, "order_ttl_days": 3, "actions": [],
+           "max_per_sector": 2, "market_filter": True, "confirm_entry": True}
 EV, _B = [], {}
 
 
@@ -63,9 +64,9 @@ def price_at(t, ts, ev, fb):
 def close(o, px, reason):
     px = round(float(px), 2)
     pnl = round((px - o["fill"]) * o["shares"], 2)
-    o.update(status="closed", exit=px, reason=reason, closed_at=stamp(), pnl_dollar=pnl,
-             pnl_pct=round((px / o["fill"] - 1) * 100, 2), result="WIN" if pnl >= 0 else "LOSS")
-    EV.append(f"{'✅' if pnl >= 0 else '🛑'} [{o['owner']}] נמכרה <b>{o['ticker']}</b> ב-${px:.2f} "
+    o.update(status="closed", exit=px, reason=reason, closed_at=stamp(), closed_ts=time.time(), pnl_dollar=pnl,
+             pnl_pct=round((px / o["fill"] - 1) * 100, 2), result="WIN" if pnl > 0 else ("LOSS" if pnl < 0 else "BE"))
+    EV.append(f"{'✅' if pnl > 0 else '🛑'} [{o['owner']}] נמכרה <b>{o['ticker']}</b> ב-${px:.2f} "
               f"(כניסה ${o['fill']:.2f}) | <b>{pnl:+.2f}$</b> — {reason}")
 
 
@@ -77,15 +78,35 @@ def advance(o):
     since = o.get("last_ts") or o["created_ts"]
     b = b[b.index >= pd.Timestamp(since, unit="s", tz="UTC")]
     for ts, r in b.iterrows():
-        op, hi, lo = float(r["Open"]), float(r["High"]), float(r["Low"])
+        op, hi, lo, cl = float(r["Open"]), float(r["High"]), float(r["Low"]), float(r["Close"])
         if o["status"] == "pending":
             below = o["side"] == "below"
-            if not (lo <= o["entry"] if below else hi >= o["entry"]):
-                continue
-            px = min(op, o["entry"]) if below else max(op, o["entry"])
+            stop0 = float(o.get("stop") or 0)
+            if below and o.get("confirm"):
+                # לא "תופסים סכין נופלת": מחכים שהמחיר יגע בשער ואז ייסגר נר מעליו
+                if lo <= o["entry"]:
+                    o["touched"] = True
+                if not o.get("touched") or cl < o["entry"]:
+                    if stop0 and lo <= stop0:
+                        o.update(status="cancelled", reason="ירדה מתחת לסטופ לפני אישור כניסה")
+                        EV.append(f"⏭️ [{o['owner']}] בוטלה <b>{o['ticker']}</b> — ירדה מתחת לסטופ בלי היפוך")
+                        break
+                    continue
+                px, same_bar = cl, True
+            else:
+                if not (lo <= o["entry"] if below else hi >= o["entry"]):
+                    continue
+                px, same_bar = (min(op, o["entry"]) if below else max(op, o["entry"])), False
+            if stop0 and px <= stop0:  # נפתחה בפער מתחת לסטופ - העסקה כבר לא רלוונטית
+                bad = "cancelled" if o["owner"] == "בוט" else "rejected"
+                o.update(status=bad, reason="נפתחה בפער מתחת לסטופ - לא בוצעה")
+                EV.append(f"⏭️ [{o['owner']}] לא בוצעה <b>{o['ticker']}</b> — פער מתחת לסטופ")
+                break
             o.update(status="open", fill=round(px, 2), shares=round(o["amount"] / px, 4),
                      opened_at=stamp())
             EV.append(f"🎯 [{o['owner']}] נקנתה <b>{o['ticker']}</b> ב-${px:.2f} (${o['amount']:.0f})")
+            if same_bar:
+                continue  # מילוי בסגירת הנר - בודקים יציאה רק מהנר הבא
         stop = float(o.get("stop") or 0)
         if stop and lo <= stop:
             close(o, min(op, stop), "פגעה בסטופ לוס")
@@ -120,10 +141,11 @@ def summarize(orders, cap, ev):
     realized = round(sum(o["pnl_dollar"] for o in closed), 2)
     equity = round(cap + realized + unreal, 2)
     wins = sum(1 for o in closed if o["result"] == "WIN")
+    decided = sum(1 for o in closed if o["result"] in ("WIN", "LOSS"))  # עסקה באיזון לא נספרת
     return {"initial_capital": cap, "cash": cash_of(orders, cap), "realized_pnl": realized,
             "unrealized_pnl": round(unreal, 2), "total_equity": equity,
             "total_pnl": round(equity - cap, 2), "total_pnl_pct": round((equity / cap - 1) * 100, 2),
-            "win_rate": round(wins / len(closed) * 100, 1) if closed else 0.0,
+            "win_rate": round(wins / decided * 100, 1) if decided else 0.0,
             "open_count": sum(1 for o in orders if o["status"] == "open"),
             "pending_count": sum(1 for o in orders if o["status"] == "pending"),
             "closed_count": len(closed), "updated_at": stamp()}
@@ -184,10 +206,30 @@ def evaluate(tickers, tp):
             if df is None:
                 continue
             e66 = sc.run_66_checks_before_entry_exit(df, info, bench, news, sec, tp)
-            out.append({"ticker": t, "news": news, "sec": sec, **sc.compute_entry_exit_after_66_checks(e66, tp)})
+            out.append({"ticker": t, "news": news, "sec": sec, "sector": (info or {}).get("sector") or "",
+                        **sc.compute_entry_exit_after_66_checks(e66, tp)})
         except Exception as ex:
             print(f"[skip] {t}: {ex}")
     return out
+
+
+def market_regime():
+    """שוק בריא: SPY מעל ממוצע 200 ומעל ממוצע 50, ו-VIX מתחת 25."""
+    try:
+        spy = yf.download("SPY", period="1y", interval="1d", progress=False, auto_adjust=True)
+        vix = yf.download("^VIX", period="1mo", interval="1d", progress=False, auto_adjust=True)
+        for d in (spy, vix):
+            if isinstance(d.columns, pd.MultiIndex):
+                d.columns = d.columns.get_level_values(0)
+        c = spy["Close"].dropna()
+        last, s50, s200 = float(c.iloc[-1]), float(c.rolling(50).mean().iloc[-1]), float(c.rolling(200).mean().iloc[-1])
+        v = float(vix["Close"].dropna().iloc[-1])
+        ok = last > s200 and last > s50 and v < 25
+        return {"ok": ok, "spy": round(last, 2), "sma50": round(s50, 2), "sma200": round(s200, 2), "vix": round(v, 1),
+                "text": "שוק בריא - הבוט רשאי לקנות" if ok else "שוק חלש - הבוט לא פותח עסקאות חדשות"}
+    except Exception as ex:
+        print(f"[regime] {ex}")
+        return {"ok": True, "text": "לא ניתן לבדוק מצב שוק"}
 
 
 def bot_step(cfg, ev, evaluated):
@@ -213,17 +255,33 @@ def bot_step(cfg, ev, evaluated):
         advance(o)
         if o["status"] == "pending" and time.time() - o["created_ts"] > b["order_ttl_days"] * 86400:
             o["status"] = "cancelled"  # פקודה שלא הגיעה לשער - משחררת מזומן
+        e = ev.get(o["ticker"])
+        if o["status"] == "pending" and e and e["gateVerdict"] not in (OK, BRK):
+            o["status"] = "cancelled"  # התנאים השתנו מאז שהפקודה הוצבה
+            EV.append(f"⏭️ [בוט] בוטלה פקודה ב-<b>{o['ticker']}</b> — כבר לא עומדת בתנאים")
     orders[:] = [o for o in orders if o["status"] != "cancelled"]
 
-    if b["enabled"]:
-        active = {o["ticker"] for o in orders if o["status"] in ("pending", "open")}
+    regime = market_regime() if b.get("market_filter", True) else {"ok": True, "text": "סינון שוק כבוי"}
+    st["market"] = regime
+    recent_stop = {o["ticker"] for o in orders if o["status"] == "closed" and o.get("result") == "LOSS"
+                   and time.time() - o.get("closed_ts", 0) < 5 * 86400}
+    if b["enabled"] and regime["ok"]:
+        live = [o for o in orders if o["status"] in ("pending", "open")]
+        active = {o["ticker"] for o in live}
+        sectors = {}
+        for o in live:
+            sectors[o.get("sector", "")] = sectors.get(o.get("sector", ""), 0) + 1
         cands = [e for e in evaluated if e["gateVerdict"] in (OK, BRK)
-                 and e["weightedScore"] >= b["min_score"] and e["ticker"] not in active]
+                 and e["weightedScore"] >= b["min_score"] and e["ticker"] not in active
+                 and e["ticker"] not in recent_stop]
         cands.sort(key=lambda e: (abs(e["deltaToEntryPct"]) > 3, -e["weightedScore"]))  # קרובות לשער קודם
         per = round(cap * b["per_trade_pct"] / 100, 2)
         for e in cands:
             if len(active) >= b["max_positions"]:
                 break
+            sec_ = e.get("sector", "")
+            if sec_ and sectors.get(sec_, 0) >= b.get("max_per_sector", 2):
+                continue  # לא שמים יותר מדי ביצים באותו סקטור
             amt = min(per, cash_of(orders, cap))
             if amt < 100:
                 break
@@ -232,7 +290,8 @@ def bot_step(cfg, ev, evaluated):
                            "side": "above" if above else "below", "entry": e["entry"],
                            "target": e["targetPrice"], "stop": e["stopLoss"], "amount": round(amt, 2),
                            "created_ts": time.time(), "trail": True, "score": e["weightedScore"],
-                           "created_at": stamp()})
+                           "created_at": stamp(), "sector": sec_, "confirm": bool(b.get("confirm_entry", True))})
+            sectors[sec_] = sectors.get(sec_, 0) + 1
             st["next_id"] += 1
             active.add(e["ticker"])
             EV.append(f"📌 [בוט] <b>{e['ticker']}</b> ממתינה לשער ${e['entry']:.2f} (עכשיו ${e['price']:.2f}) | יעד ${e['targetPrice']:.2f}")
