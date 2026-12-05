@@ -333,7 +333,7 @@ function lists(a){const g=s=>a.filter(o=>s.includes(o.status)),blk=(t,x,e)=>`<di
 
 function rBot(inp=true){const b=cfg.bot,s=bot.summary||{};if(inp){$("bc").value=bot.initial_capital||b.initial_capital||10000;$("bm").value=b.max_positions||6;$("bpt").value=b.per_trade_pct||16.7;$("bs").value=b.min_score||.65;$("be").checked=b.enabled!==false}
   if(!bot.orders){$("botK").innerHTML='<div class="empty" style="grid-column:1/-1">הסורק עדיין לא רץ בפורמט החדש. היכנס ל-Actions בגיטהאב ולחץ Run workflow.</div>';$("botL").innerHTML="";return}
-  $("botK").innerHTML=kpis({initial_capital:bot.initial_capital,...s},bot.orders);$("botL").innerHTML=lists(bot.orders)}
+  $("botK").innerHTML=kpis({initial_capital:bot.initial_capital,...s},bot.orders);const mk=bot.market;$("botL").innerHTML=(mk?`<div class="card" style="display:flex;gap:10px;align-items:center"><span class="pill ${mk.ok?"ok":"no"}">${mk.ok?"שוק בריא":"שוק חלש"}</span><span class="hint" style="margin:0">${esc(mk.text||"")}${mk.vix!=null?` · <bdi dir="ltr">VIX ${mk.vix}</bdi>`:""}</span></div>`:"")+lists(bot.orders)}
 function saveBot(reset){const b=cfg.bot;b.initial_capital=Math.max(100,+$("bc").value||10000);b.max_positions=+$("bm").value||6;b.per_trade_pct=+$("bpt").value||16.7;b.min_score=+$("bs").value||.65;b.enabled=$("be").checked;
   if(reset)b.reset_id=String(Date.now());commit("config.json",cfg)}
 async function resetBot(){if(await ask("איפוס תיק הבוט",{text:"כל העסקאות יימחקו והתיק יתחיל מחדש מההון שהוגדר.",ok:"אפס תיק",danger:true}))saveBot(true)}
