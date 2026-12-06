@@ -343,7 +343,7 @@ function ordRow(o0){const o={...o0},live=lp(o.ticker,o.last_price);if(o.status==
   const st={pending:"ממתין לשער",open:"פתוחה",closed:o.reason||"נסגרה",rejected:o.reason||"נדחתה"}[o.status]||o.status;
   const cell=(l,v)=>`<div><span>${l}</span> <b>${v}</b></div>`;
   let d="";
-  if(o.status=="pending"&&o.type=="mkt")d=cell("קנייה","בפתיחת הנר הבא")+cell("איתות ב",USD(o.entry))+(o.rsi2!=null?cell("RSI 2",N(o.rsi2)):"");else if(o.status=="pending")d=cell("שער כניסה",USD(o.entry))+cell("כיוון",o.side=="above"?"עלייה אליו":"ירידה אליו")+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"")+(live?cell("מחיר עכשיו",USD(live)):"");
+  if(o.status=="pending"&&o.type=="mkt")d=cell("קנייה","בפתיחת המסחר הבאה (16:30)")+cell("איתות ב",USD(o.entry))+(o.rsi2!=null?cell("RSI 2",N(o.rsi2)):"");else if(o.status=="pending")d=cell("שער כניסה",USD(o.entry))+cell("כיוון",o.side=="above"?"עלייה אליו":"ירידה אליו")+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"")+(live?cell("מחיר עכשיו",USD(live)):"");
   else if(done)d=cell("כניסה",USD(o.fill))+cell("יציאה",USD(o.exit))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+cell("נסגרה",esc(o.closed_at||""));
   else if(!rej)d=cell("כניסה",USD(o.fill))+cell("מחיר עכשיו",USD(live||o.fill))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"");
   const a=act(o);
