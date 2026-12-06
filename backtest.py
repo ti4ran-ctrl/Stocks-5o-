@@ -14,6 +14,7 @@ import numpy as np
 import pandas as pd
 import yfinance as yf
 import scanner as sc
+import rsi2lib as R2
 
 OK, BRK = "מאושר לכניסה", "המתן לפריצה בשער"
 YEARS = max(1, min(10, int(os.getenv("BT_YEARS", "3") or 3)))
@@ -152,25 +153,27 @@ def strat_66(data, tk, info, spy, vix, reg_ok, new_rules):
     return trades
 
 
-def strat_rsi2(data, tk, reg_trend, with_regime):
+def strat_rsi2(data, tk, en, rg, mode, rank=None):
+    """אותם כללים בדיוק כמו בבוט (rsi2lib). כניסה ויציאה בפתיחה של היום שאחרי האיתות."""
     d = data[tk]
-    c = d["Close"]
-    s200, s5, r2, a = c.rolling(200).mean(), c.rolling(5).mean(), rsi(c, 2), atr(d)
-    O, H, Lo, C = d["Open"].values, d["High"].values, d["Low"].values, c.values
-    rg = reg_trend.reindex(d.index).fillna(False).astype(bool).values
-    trades, i = [], WARM
-    while i < len(d) - 1:
-        if C[i] > s200.iloc[i] and r2.iloc[i] < 10 and (rg[i] or not with_regime):
+    O, Lo = d["Open"].values, d["Low"].values
+    cl, s200, s5, r2, at, rs = (en[k].values for k in ("close", "s200", "s5", "r2", "atr", "rs"))
+    rk = rank.reindex(d.index).values if rank is not None else None
+    trades, i, n = [], WARM, len(d)
+    while i < n - 1:
+        if (rg is None or rg[i]) and R2.entry_signal(cl[i], s200[i], r2[i], rs[i], rk[i] if rk is not None else None, mode):
             fi = i + 1
-            px, stop = O[fi], O[fi] - 3 * a.iloc[i]
+            px, stop = O[fi], O[fi] - R2.ATR_STOP * at[i]
             j, done = fi, None
-            while j < len(d):
+            while j < n:
                 if Lo[j] <= stop:
                     done = trade(tk, d.index[fi], px, d.index[j], min(O[j], stop), "סטופ", j - fi); break
-                if C[j] > s5.iloc[j]:
-                    done = trade(tk, d.index[fi], px, d.index[j], C[j], "חזרה מעל ממוצע 5", j - fi); break
-                if j - fi >= 10:
-                    done = trade(tk, d.index[fi], px, d.index[j], C[j], "זמן", j - fi); break
+                if R2.exit_signal(cl[j], s5[j], j - fi + 1):
+                    if j + 1 < n:
+                        done = trade(tk, d.index[fi], px, d.index[j + 1], O[j + 1],
+                                     "התאוששות" if cl[j] > s5[j] else "זמן", j + 1 - fi)
+                    j += 1
+                    break
                 j += 1
             if done:
                 trades.append(done)
@@ -259,14 +262,19 @@ def main():
             infos[t] = yf.Ticker(t).info or {}
         except Exception:
             infos[t] = {}
-    S = {k: [] for k in ("current", "current_new", "rsi2", "rsi2_regime", "breakout")}
+    ENR = {t: R2.enrich(data[t], spy) for t in tks}
+    RANK = pd.DataFrame({t: ENR[t]["ret"] for t in tks}).rank(axis=1, pct=True)
+    S = {k: [] for k in ("current", "current_new", "rsi2", "rsi2_regime", "rsi2_rs", "rsi2_top30", "breakout")}
     for n, t in enumerate(tks, 1):
         print(f"[{n}/{len(tks)}] {t}", flush=True)
         try:
             S["current"] += strat_66(data, t, infos[t], spy, vix, reg_ok, False)
             S["current_new"] += strat_66(data, t, infos[t], spy, vix, reg_ok, True)
-            S["rsi2"] += strat_rsi2(data, t, reg_trend, False)
-            S["rsi2_regime"] += strat_rsi2(data, t, reg_trend, True)
+            rg = reg_trend.reindex(data[t].index).fillna(False).astype(bool).values
+            S["rsi2"] += strat_rsi2(data, t, ENR[t], None, "none")
+            S["rsi2_regime"] += strat_rsi2(data, t, ENR[t], rg, "none")
+            S["rsi2_rs"] += strat_rsi2(data, t, ENR[t], None, "spy")
+            S["rsi2_top30"] += strat_rsi2(data, t, ENR[t], None, "top30", RANK[t])
             S["breakout"] += strat_breakout(data, t, reg_ok)
         except Exception as ex:
             print(f"  skip {t}: {ex}")
@@ -275,6 +283,8 @@ def main():
         "current_new": ("66 בדיקות + הכללים החדשים", "סינון שוק, כניסה רק אחרי היפוך, ביטול בפער, הפסקה אחרי הפסד"),
         "rsi2": ("תיקון במגמה (RSI 2)", "מניה מעל ממוצע 200, ירידה חדה קצרה (RSI2<10). יציאה כשחוזרת מעל ממוצע 5 או אחרי 10 ימים"),
         "rsi2_regime": ("תיקון במגמה + סינון שוק", "כמו הקודם, רק כש-S&P 500 מעל ממוצע 200"),
+        "rsi2_rs": ("תיקון במגמה + חזקה מהשוק", "רק מניות שעלו יותר מ-S&P 500 בחצי השנה האחרונה"),
+        "rsi2_top30": ("תיקון במגמה + 30% החזקות", "רק מניות שנמצאות ב-30% העליונים ברשימה לפי עלייה בחצי שנה"),
         "breakout": ("פריצה עם נפח", "סגירה מעל שיא 20 יום בנפח גבוה, סטופ 2 ATR נגרר, יעד 4 ATR"),
     }
     spy_ret = float(spy.iloc[-1] / spy[spy.index >= start_date].iloc[0] - 1) * 100
