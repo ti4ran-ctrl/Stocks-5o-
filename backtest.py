@@ -153,7 +153,7 @@ def strat_66(data, tk, info, spy, vix, reg_ok, new_rules):
     return trades
 
 
-def strat_rsi2(data, tk, en, rg, mode, rank=None):
+def strat_rsi2(data, tk, en, rg, mode, rank=None, gap_up=None, gap_dn=None):
     """אותם כללים בדיוק כמו בבוט (rsi2lib). כניסה ויציאה בפתיחה של היום שאחרי האיתות."""
     d = data[tk]
     O, Lo = d["Open"].values, d["Low"].values
@@ -163,6 +163,10 @@ def strat_rsi2(data, tk, en, rg, mode, rank=None):
     while i < n - 1:
         if (rg is None or rg[i]) and R2.entry_signal(cl[i], s200[i], r2[i], rs[i], rk[i] if rk is not None else None, mode):
             fi = i + 1
+            gap = O[fi] / cl[i] - 1  # פער הפתיחה מול מחיר האיתות
+            if (gap_up is not None and gap > gap_up) or (gap_dn is not None and gap < -gap_dn):
+                i += 1  # מדלגים על הקנייה
+                continue
             px, stop = O[fi], O[fi] - R2.ATR_STOP * at[i]
             j, done = fi, None
             while j < n:
@@ -264,7 +268,7 @@ def main():
             infos[t] = {}
     ENR = {t: R2.enrich(data[t], spy) for t in tks}
     RANK = pd.DataFrame({t: ENR[t]["ret"] for t in tks}).rank(axis=1, pct=True)
-    S = {k: [] for k in ("current", "current_new", "rsi2", "rsi2_regime", "rsi2_rs", "rsi2_top30", "breakout")}
+    S = {k: [] for k in ("current", "current_new", "rsi2", "rsi2_regime", "rsi2_rs", "rsi2_top30", "top30_gapup3", "top30_gap_band", "breakout")}
     for n, t in enumerate(tks, 1):
         print(f"[{n}/{len(tks)}] {t}", flush=True)
         try:
@@ -275,6 +279,8 @@ def main():
             S["rsi2_regime"] += strat_rsi2(data, t, ENR[t], rg, "none")
             S["rsi2_rs"] += strat_rsi2(data, t, ENR[t], None, "spy")
             S["rsi2_top30"] += strat_rsi2(data, t, ENR[t], None, "top30", RANK[t])
+            S["top30_gapup3"] += strat_rsi2(data, t, ENR[t], None, "top30", RANK[t], gap_up=0.03)
+            S["top30_gap_band"] += strat_rsi2(data, t, ENR[t], None, "top30", RANK[t], gap_up=0.03, gap_dn=0.05)
             S["breakout"] += strat_breakout(data, t, reg_ok)
         except Exception as ex:
             print(f"  skip {t}: {ex}")
@@ -285,6 +291,8 @@ def main():
         "rsi2_regime": ("תיקון במגמה + סינון שוק", "כמו הקודם, רק כש-S&P 500 מעל ממוצע 200"),
         "rsi2_rs": ("תיקון במגמה + חזקה מהשוק", "רק מניות שעלו יותר מ-S&P 500 בחצי השנה האחרונה"),
         "rsi2_top30": ("תיקון במגמה + 30% החזקות", "רק מניות שנמצאות ב-30% העליונים ברשימה לפי עלייה בחצי שנה"),
+        "top30_gapup3": ("30% החזקות + בלי פער למעלה", "כמו 30% החזקות, אבל לא קונים אם הפתיחה גבוהה ביותר מ-3% מהאיתות"),
+        "top30_gap_band": ("30% החזקות + בלי פערים חריגים", "לא קונים אם הפתיחה גבוהה ביותר מ-3% או נמוכה ביותר מ-5% מהאיתות"),
         "breakout": ("פריצה עם נפח", "סגירה מעל שיא 20 יום בנפח גבוה, סטופ 2 ATR נגרר, יעד 4 ATR"),
     }
     spy_ret = float(spy.iloc[-1] / spy[spy.index >= start_date].iloc[0] - 1) * 100
