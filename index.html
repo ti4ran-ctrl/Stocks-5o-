@@ -347,8 +347,8 @@ function ordRow(o0){const o={...o0},live=lp(o.ticker,o.last_price);if(o.status==
   const cell=(l,v)=>`<div><span>${l}</span> <b>${v}</b></div>`;
   let d="";
   if(o.status=="pending"&&o.type=="mkt")d=cell("קנייה","בפתיחת המסחר הבאה (16:30)")+cell("איתות ב",USD(o.entry))+(o.rsi2!=null?cell("RSI 2",N(o.rsi2)):"");else if(o.status=="pending")d=cell("שער כניסה",USD(o.entry))+cell("כיוון",o.side=="above"?"עלייה אליו":"ירידה אליו")+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"")+(live?cell("מחיר עכשיו",USD(live)):"");
-  else if(done)d=cell("כניסה",USD(o.fill))+cell("יציאה",USD(o.exit))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+cell("נסגרה",esc(o.closed_at?localStamp(o.closed_at):""));
-  else if(!rej)d=cell("כניסה",USD(o.fill))+cell("נקנתה",esc(o.opened_at?localStamp(o.opened_at):""))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"");
+  else if(done)d=cell("הושקע",USD(o.amount||o.fill*o.shares))+cell("התקבל במכירה",USD((o.amount||o.fill*o.shares)+(o.pnl_dollar||0)))+cell("כניסה",USD(o.fill))+cell("יציאה",USD(o.exit))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+cell("נסגרה",esc(o.closed_at?localStamp(o.closed_at):""));
+  else if(!rej)d=cell("הושקע",USD(o.amount||o.fill*o.shares))+cell("שווי עכשיו",USD((live||o.fill)*o.shares))+cell("כניסה",USD(o.fill))+cell("נקנתה",esc(o.opened_at?localStamp(o.opened_at):""))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"");
   const a=act(o),cap=o.owner=="בוט"?(bot.initial_capital||cfg.bot.initial_capital||10000):(mo.capital||10000);
   const box=(l,v,c="")=>`<div><small>${l}</small><b class="${c}">${v}</b></div>`;let pb="";
   if(show)pb=box(done?"מחיר יציאה":"מחיר עכשיו",USD(done?o.exit:(live||o.fill)))+box("רווח במניה",PCT(pc),pc>=0?"up":"dn")+box("השפעה על התיק",PCT(pnl/cap*100),pnl>=0?"up":"dn");
@@ -362,6 +362,8 @@ function kpis(s0,orders){const s={...s0};
   if(orders&&s.initial_capital!=null){let u=0;orders.forEach(o=>{if(o.status=="open"&&o.fill){u+=(lp(o.ticker,o.last_price||o.fill)-o.fill)*o.shares}});
     s.unrealized_pnl=u;s.total_equity=s.initial_capital+(s.realized_pnl||0)+u;s.total_pnl=s.total_equity-s.initial_capital;s.total_pnl_pct=s.total_pnl/s.initial_capital*100}
   const t=s.total_pnl||0;return `<div class="k main"><span>שווי תיק · רווח מתחילת התיק</span><b>${USD(s.total_equity||0)}</b><em class="${t>=0?"up":"dn"}">${USDs(t)} · ${PCT(s.total_pnl_pct||0)}</em></div>
+  ${orders?(()=>{const inv=orders.filter(o=>o.status=="open").reduce((a,o)=>a+(o.amount||o.fill*o.shares||0),0),res=orders.filter(o=>o.status=="pending").reduce((a,o)=>a+(o.amount||0),0);
+    return `<div class="k"><span>מושקע במניות</span><b>${USD(inv)}</b></div><div class="k"><span>שמור לקניות ממתינות</span><b>${USD(res)}</b></div>`})():""}
   <div class="k"><span>מזומן פנוי</span><b>${USD(s.cash||0)}</b></div><div class="k"><span>שיעור הצלחה</span><b>${N((s.win_rate||0)+"%")}</b></div>
   <div class="k"><span>רווח ממומש</span><b class="${(s.realized_pnl||0)>=0?"up":"dn"}">${USDs(s.realized_pnl||0)}</b></div><div class="k"><span>רווח לא ממומש</span><b class="${(s.unrealized_pnl||0)>=0?"up":"dn"}">${USDs(s.unrealized_pnl||0)}</b></div>`}
 function lists(a){const g=s=>a.filter(o=>s.includes(o.status)),blk=(t,x,e)=>`<div class="sec"><span>${t}</span><span>${x.length}</span></div><div class="list">${x.length?x.map(ordRow).join(""):`<div class="empty">${e}</div>`}</div>`;
