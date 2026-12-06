@@ -1,0 +1,293 @@
+"""backtest.py - בודק היסטורי.
+מריץ כמה אסטרטגיות על נתוני עבר יומיים ושומר את התוצאות ב-backtest_results.json.
+שימוש: python backtest.py   (משתני סביבה: BT_YEARS=3, BT_TICKERS="AAPL,MSFT", BT_STEP=1)
+
+הנחות חשובות (כדי שהתוצאות יהיו הוגנות):
+- איתות מחושב על סגירת יום t; ביצוע רק מיום t+1 ואילך (אין הצצה לעתיד במחירים).
+- נתונים פונדמנטליים (info) הם המצב של היום, כי אין היסטוריה חינמית שלהם. חדשות ו-SEC לא נכללים.
+- בנר יומי אחד שבו נגעו גם הסטופ וגם היעד - מניחים שהסטופ נפגע קודם (שמרני).
+- אין עמלות ואין החלקה (slippage). בפועל התוצאות יהיו מעט פחות טובות.
+"""
+import os, json, math, time
+from datetime import datetime, timezone
+import numpy as np
+import pandas as pd
+import yfinance as yf
+import scanner as sc
+
+OK, BRK = "מאושר לכניסה", "המתן לפריצה בשער"
+YEARS = max(1, min(10, int(os.getenv("BT_YEARS", "3") or 3)))
+STEP = max(1, int(os.getenv("BT_STEP", "1") or 1))  # 1 = כל יום; 2 = כל יומיים (מהיר יותר)
+TARGET = sc.DEFAULT_PROFIT_TARGET_PCT
+WARM = 260
+
+
+def tickers():
+    raw = os.getenv("BT_TICKERS", "").strip()
+    if raw:
+        return [t.strip().upper() for t in raw.split(",") if t.strip()]
+    try:
+        cfg = json.load(open("config.json", encoding="utf-8"))
+        extra = [str(t).upper() for t in cfg.get("watchlist", [])]
+    except Exception:
+        extra = []
+    return list(dict.fromkeys(sc.BASE_UNIVERSE + extra))
+
+
+def download(tks):
+    df = yf.download(tks + ["SPY", "^VIX"], period=f"{YEARS + 1}y", interval="1d",
+                     auto_adjust=True, group_by="ticker", progress=False, threads=True)
+    out = {}
+    for t in tks + ["SPY", "^VIX"]:
+        try:
+            d = df[t].dropna(subset=["Open", "High", "Low", "Close"]).copy()
+            if len(d) > WARM + 30:
+                out[t] = d
+        except Exception:
+            pass
+    return out
+
+
+def rsi(c, n):
+    d = c.diff()
+    up = d.clip(lower=0).ewm(alpha=1 / n, adjust=False).mean()
+    dn = (-d.clip(upper=0)).ewm(alpha=1 / n, adjust=False).mean()
+    return 100 - 100 / (1 + up / dn.replace(0, np.nan))
+
+
+def atr(d, n=14):
+    pc = d["Close"].shift()
+    tr = pd.concat([d["High"] - d["Low"], (d["High"] - pc).abs(), (d["Low"] - pc).abs()], axis=1).max(axis=1)
+    return tr.rolling(n).mean()
+
+
+def regime_series(data):
+    spy = data["SPY"]["Close"]
+    vix = data["^VIX"]["Close"].reindex(spy.index).ffill()
+    ok = (spy > spy.rolling(200).mean()) & (spy > spy.rolling(50).mean()) & (vix < 25)
+    trend = spy > spy.rolling(200).mean()
+    return ok, trend, spy, vix
+
+
+def bench_at(spy, vix, i):
+    c = spy.iloc[: i + 1]
+    if len(c) < 22:
+        return {}
+    last, prev = float(c.iloc[-1]), float(c.iloc[-2])
+    return {"spy": {"last": last, "chg_pct": (last / prev - 1) * 100, "ret_20d": last / float(c.iloc[-21]) - 1,
+                    "above_sma20": last > float(c.rolling(20).mean().iloc[-1])},
+            "vix": {"last": float(vix.iloc[i])}}
+
+
+def trade(tk, ent_date, px, exit_date, ex, reason, days):
+    return {"ticker": tk, "in": str(ent_date.date()), "out": str(exit_date.date()), "entry": round(px, 2),
+            "exit": round(ex, 2), "pct": round((ex / px - 1) * 100, 2), "days": days, "reason": reason}
+
+
+def run_bracket(d, tk, start, entry, stop, target, side, trail, confirm, ttl=3, max_hold=30):
+    """פקודה ממתינה + סטופ/יעד על נרות יומיים. מחזיר (trade או None, אינדקס סיום)."""
+    O, H, Lo, C = d["Open"].values, d["High"].values, d["Low"].values, d["Close"].values
+    n, i, filled, px, fi = len(d), start, False, None, None
+    while i < n and i < start + ttl and not filled:
+        if confirm and side == "below":
+            if Lo[i] <= stop:
+                return None, i
+            if Lo[i] <= entry and C[i] >= entry:
+                px, fi, filled = C[i], i, True
+                break
+        else:
+            hit = Lo[i] <= entry if side == "below" else H[i] >= entry
+            if hit:
+                px = min(O[i], entry) if side == "below" else max(O[i], entry)
+                if confirm and px <= stop:  # נפתחה מתחת לסטופ
+                    return None, i
+                fi, filled = i, True
+                break
+        i += 1
+    if not filled:
+        return None, i
+    st = stop
+    j = fi + (1 if confirm and side == "below" else 0)
+    while j < n:
+        if Lo[j] <= st:
+            ex = min(O[j], st)
+            return trade(tk, d.index[fi], px, d.index[j], ex, "סטופ" if st < px else "סטופ באיזון", j - fi), j
+        if H[j] >= target:
+            return trade(tk, d.index[fi], px, d.index[j], max(O[j], target), "יעד", j - fi), j
+        if trail and H[j] >= px + 0.5 * (target - px):
+            st = max(st, px * 1.002)
+        if j - fi >= max_hold:
+            return trade(tk, d.index[fi], px, d.index[j], C[j], "זמן", j - fi), j
+        j += 1
+    return None, n
+
+
+def strat_66(data, tk, info, spy, vix, reg_ok, new_rules):
+    d = data[tk]
+    trades, i, cool = [], WARM, -1
+    idx = d.index
+    rg = reg_ok.reindex(idx).fillna(False).astype(bool).values
+    spos = spy.index.searchsorted(idx, side="right") - 1
+    while i < len(d) - 1:
+        if new_rules and (not rg[i] or i < cool):
+            i += STEP
+            continue
+        win = d.iloc[i - WARM + 1: i + 1]
+        try:
+            e66 = sc.run_66_checks_before_entry_exit(win, info, bench_at(spy, vix, int(spos[i])), {}, {}, TARGET)
+            e = sc.compute_entry_exit_after_66_checks(e66, TARGET)
+        except Exception:
+            i += STEP
+            continue
+        if e["gateVerdict"] in (OK, BRK) and e["weightedScore"] >= sc.MIN_SCORE_TO_ALERT:
+            side = "above" if e["entry"] > e["price"] * 1.001 else "below"
+            t, end = run_bracket(d, tk, i + 1, e["entry"], e["stopLoss"], e["targetPrice"], side, True, new_rules)
+            if t:
+                trades.append(t)
+                if new_rules and t["pct"] < 0:
+                    cool = end + 5
+            i = max(end, i + 1)
+        else:
+            i += STEP
+    return trades
+
+
+def strat_rsi2(data, tk, reg_trend, with_regime):
+    d = data[tk]
+    c = d["Close"]
+    s200, s5, r2, a = c.rolling(200).mean(), c.rolling(5).mean(), rsi(c, 2), atr(d)
+    O, H, Lo, C = d["Open"].values, d["High"].values, d["Low"].values, c.values
+    rg = reg_trend.reindex(d.index).fillna(False).astype(bool).values
+    trades, i = [], WARM
+    while i < len(d) - 1:
+        if C[i] > s200.iloc[i] and r2.iloc[i] < 10 and (rg[i] or not with_regime):
+            fi = i + 1
+            px, stop = O[fi], O[fi] - 3 * a.iloc[i]
+            j, done = fi, None
+            while j < len(d):
+                if Lo[j] <= stop:
+                    done = trade(tk, d.index[fi], px, d.index[j], min(O[j], stop), "סטופ", j - fi); break
+                if C[j] > s5.iloc[j]:
+                    done = trade(tk, d.index[fi], px, d.index[j], C[j], "חזרה מעל ממוצע 5", j - fi); break
+                if j - fi >= 10:
+                    done = trade(tk, d.index[fi], px, d.index[j], C[j], "זמן", j - fi); break
+                j += 1
+            if done:
+                trades.append(done)
+            i = j + 1
+        else:
+            i += 1
+    return trades
+
+
+def strat_breakout(data, tk, reg_ok):
+    d = data[tk]
+    c, v = d["Close"], d["Volume"]
+    hh, va, a = d["High"].rolling(20).max().shift(), v.rolling(20).mean(), atr(d)
+    O, H, Lo, C = d["Open"].values, d["High"].values, d["Low"].values, c.values
+    rg = reg_ok.reindex(d.index).fillna(False).astype(bool).values
+    trades, i = [], WARM
+    while i < len(d) - 1:
+        if rg[i] and C[i] > hh.iloc[i] and v.iloc[i] > 1.5 * va.iloc[i]:
+            fi = i + 1
+            px = O[fi]
+            stop, target = px - 2 * a.iloc[i], px + 4 * a.iloc[i]
+            st, j, done = stop, fi, None
+            while j < len(d):
+                if Lo[j] <= st:
+                    done = trade(tk, d.index[fi], px, d.index[j], min(O[j], st), "סטופ", j - fi); break
+                if H[j] >= target:
+                    done = trade(tk, d.index[fi], px, d.index[j], max(O[j], target), "יעד", j - fi); break
+                if C[j] - 2 * a.iloc[j] > st:  # סטופ נגרר
+                    st = C[j] - 2 * a.iloc[j]
+                if j - fi >= 20:
+                    done = trade(tk, d.index[fi], px, d.index[j], C[j], "זמן", j - fi); break
+                j += 1
+            if done:
+                trades.append(done)
+            i = j + 1
+        else:
+            i += 1
+    return trades
+
+
+def stats(trades, start_date):
+    tr = [t for t in trades if t["in"] >= start_date]
+    tr.sort(key=lambda t: t["out"])
+    if not tr:
+        return {"trades": 0}
+    p = np.array([t["pct"] for t in tr])
+    w, l = p[p > 0], p[p < 0]
+    cum = np.cumsum(p / 100 * 0.1)  # כל עסקה = 10% מהתיק
+    eq = 1 + cum
+    dd = float(((eq - np.maximum.accumulate(eq)) / np.maximum.accumulate(eq)).min() * 100)
+    years = {}
+    for t in tr:
+        y = t["out"][:4]
+        years.setdefault(y, []).append(t["pct"])
+    by_tk = {}
+    for t in tr:
+        by_tk.setdefault(t["ticker"], []).append(t["pct"])
+    rank = sorted(((k, round(sum(v), 1), len(v)) for k, v in by_tk.items()), key=lambda x: -x[1])
+    return {
+        "trades": len(tr),
+        "win_rate": round(len(w) / max(1, len(w) + len(l)) * 100, 1),
+        "avg_win": round(float(w.mean()), 2) if len(w) else 0.0,
+        "avg_loss": round(float(l.mean()), 2) if len(l) else 0.0,
+        "expectancy": round(float(p.mean()), 2),
+        "profit_factor": round(float(w.sum() / -l.sum()), 2) if len(l) and l.sum() else None,
+        "avg_days": round(float(np.mean([t["days"] for t in tr])), 1),
+        "portfolio_return": round(float(cum[-1] * 100), 1),
+        "max_drawdown": round(dd, 1),
+        "by_year": {y: {"trades": len(v), "win_rate": round(sum(1 for x in v if x > 0) / len(v) * 100, 1),
+                        "avg": round(float(np.mean(v)), 2)} for y, v in sorted(years.items())},
+        "best_tickers": rank[:5], "worst_tickers": rank[-5:][::-1],
+        "last_trades": tr[-15:][::-1],
+    }
+
+
+def main():
+    t0 = time.time()
+    tks = tickers()
+    data = download(tks)
+    tks = [t for t in tks if t in data]
+    reg_ok, reg_trend, spy, vix = regime_series(data)
+    start_date = str(spy.index[-1].date().replace(year=spy.index[-1].year - YEARS))
+    infos = {}
+    for t in tks:
+        try:
+            infos[t] = yf.Ticker(t).info or {}
+        except Exception:
+            infos[t] = {}
+    S = {k: [] for k in ("current", "current_new", "rsi2", "rsi2_regime", "breakout")}
+    for n, t in enumerate(tks, 1):
+        print(f"[{n}/{len(tks)}] {t}", flush=True)
+        try:
+            S["current"] += strat_66(data, t, infos[t], spy, vix, reg_ok, False)
+            S["current_new"] += strat_66(data, t, infos[t], spy, vix, reg_ok, True)
+            S["rsi2"] += strat_rsi2(data, t, reg_trend, False)
+            S["rsi2_regime"] += strat_rsi2(data, t, reg_trend, True)
+            S["breakout"] += strat_breakout(data, t, reg_ok)
+        except Exception as ex:
+            print(f"  skip {t}: {ex}")
+    names = {
+        "current": ("המערכת הנוכחית (66 בדיקות)", "כמו הבוט לפני השינויים: פקודה ממתינה לשער, סטופ ויעד של המערכת"),
+        "current_new": ("66 בדיקות + הכללים החדשים", "סינון שוק, כניסה רק אחרי היפוך, ביטול בפער, הפסקה אחרי הפסד"),
+        "rsi2": ("תיקון במגמה (RSI 2)", "מניה מעל ממוצע 200, ירידה חדה קצרה (RSI2<10). יציאה כשחוזרת מעל ממוצע 5 או אחרי 10 ימים"),
+        "rsi2_regime": ("תיקון במגמה + סינון שוק", "כמו הקודם, רק כש-S&P 500 מעל ממוצע 200"),
+        "breakout": ("פריצה עם נפח", "סגירה מעל שיא 20 יום בנפח גבוה, סטופ 2 ATR נגרר, יעד 4 ATR"),
+    }
+    spy_ret = float(spy.iloc[-1] / spy[spy.index >= start_date].iloc[0] - 1) * 100
+    out = {"updatedAt": datetime.now(timezone.utc).strftime("%d/%m %H:%M UTC"), "years": YEARS, "from": start_date,
+           "to": str(spy.index[-1].date()), "tickers": len(tks), "spy_return": round(spy_ret, 1),
+           "runtime_sec": round(time.time() - t0),
+           "notes": ["איתות בסגירה, ביצוע מהיום הבא", "בלי עמלות והחלקה", "פונדמנטלים לפי המצב הנוכחי; חדשות ו-SEC לא נכללים",
+                     "רווח תיק = כל עסקה בגודל 10% מהתיק, בלי ריבית דריבית"],
+           "strategies": [{"key": k, "name": names[k][0], "desc": names[k][1], **stats(v, start_date)} for k, v in S.items()]}
+    with open("backtest_results.json", "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=2)
+    print(json.dumps({s["key"]: {k: s.get(k) for k in ("trades", "win_rate", "expectancy", "portfolio_return")} for s in out["strategies"]}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
