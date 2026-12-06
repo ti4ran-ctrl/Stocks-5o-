@@ -2,16 +2,19 @@
 בוט + תיק ידני: סימולציה על נרות 5 דקות, כך שלא מפספסים נגיעה בשער כניסה/סטופ/יעד בין הרצות."""
 import os, json, time
 from datetime import datetime, timezone
+import numpy as np
 import pandas as pd
 import yfinance as yf
 import scanner as sc
+import rsi2lib as R2
 
 CFG, BOT, MORD, MST = "config.json", "demo_portfolio.json", "manual_orders.json", "manual_state.json"
 SCAN, MSCAN = "latest_scan.json", "manual_scan.json"
 OK, BRK = "מאושר לכניסה", "המתן לפריצה בשער"
 DEF_BOT = {"enabled": True, "initial_capital": 10000, "reset_id": "", "max_positions": 6,
            "per_trade_pct": 16.7, "min_score": 0.65, "order_ttl_days": 3, "actions": [],
-           "max_per_sector": 2, "market_filter": True, "confirm_entry": True}
+           "max_per_sector": 2, "market_filter": True, "confirm_entry": True,
+           "strategy": "rsi2", "rs_filter": "spy", "rsi2_market_filter": False}
 EV, _B = [], {}
 
 
@@ -79,7 +82,14 @@ def advance(o):
     b = b[b.index >= pd.Timestamp(since, unit="s", tz="UTC")]
     for ts, r in b.iterrows():
         op, hi, lo, cl = float(r["Open"]), float(r["High"]), float(r["Low"]), float(r["Close"])
-        if o["status"] == "pending":
+        if o["status"] == "pending" and o.get("type") == "mkt":  # קנייה בשוק בנר הבא
+            px = op
+            o.update(status="open", fill=round(px, 2), shares=round(o["amount"] / px, 4), opened_at=stamp(),
+                     opened_ts=ts.timestamp())
+            if o.get("atr_stop"):
+                o["stop"] = round(px - o["atr_stop"], 2)
+            EV.append(f"🎯 [{o['owner']}] נקנתה <b>{o['ticker']}</b> ב-${px:.2f} (${o['amount']:.0f})")
+        elif o["status"] == "pending":
             below = o["side"] == "below"
             stop0 = float(o.get("stop") or 0)
             if below and o.get("confirm"):
@@ -107,14 +117,17 @@ def advance(o):
             EV.append(f"🎯 [{o['owner']}] נקנתה <b>{o['ticker']}</b> ב-${px:.2f} (${o['amount']:.0f})")
             if same_bar:
                 continue  # מילוי בסגירת הנר - בודקים יציאה רק מהנר הבא
+        if o.get("exit_after") and ts.timestamp() >= o["exit_after"]:  # מכירה בשוק בנר הבא
+            close(o, op, o.get("exit_reason") or "יציאה")
+            break
         stop = float(o.get("stop") or 0)
         if stop and lo <= stop:
             close(o, min(op, stop), "פגעה בסטופ לוס")
             break
-        if hi >= o["target"]:
+        if o.get("target") and hi >= o["target"]:
             close(o, max(op, o["target"]), "הגיעה ליעד רווח")
             break
-        if o.get("trail") and hi >= o["fill"] + 0.5 * (o["target"] - o["fill"]):
+        if o.get("trail") and o.get("target") and hi >= o["fill"] + 0.5 * (o["target"] - o["fill"]):
             o["stop"] = max(stop, round(o["fill"] * 1.002, 2))  # סטופ לאיזון אחרי חצי דרך ליעד
     if len(b):
         o["last_ts"] = b.index[-1].timestamp()
@@ -232,6 +245,89 @@ def market_regime():
         return {"ok": True, "text": "לא ניתן לבדוק מצב שוק"}
 
 
+def completed_daily(tks):
+    """נרות יומיים סגורים בלבד (היום נכלל רק אחרי סגירת המסחר בניו יורק)."""
+    try:
+        df = yf.download(tks + ["SPY"], period="2y", interval="1d", auto_adjust=True, group_by="ticker",
+                         progress=False, threads=True)
+    except Exception as ex:
+        print(f"[daily] {ex}"); return {}
+    now = pd.Timestamp.now(tz="America/New_York")
+    last_ok = now.date() if (now.weekday() < 5 and now.hour >= 16) else (now - pd.Timedelta(days=1)).date()
+    out = {}
+    for t in tks + ["SPY"]:
+        try:
+            d = df[t] if isinstance(df.columns, pd.MultiIndex) else df
+            d = d.dropna(subset=["Open", "High", "Low", "Close"])
+            d = d[[x.date() <= last_ok for x in d.index]]
+            if len(d) > 210:
+                out[t] = d
+        except Exception:
+            pass
+    return out
+
+
+def rsi2_step(cfg, b, st, orders, cap, regime):
+    tks = list(dict.fromkeys(sc.BASE_UNIVERSE + cfg["watchlist"] + sc.get_watchlist_tickers()))
+    data = completed_daily(tks)
+    if "SPY" not in data:
+        return
+    spy = data["SPY"]["Close"]
+    enr = {t: R2.enrich(data[t], spy) for t in tks if t in data}
+    if not enr:
+        return
+    rank = pd.DataFrame({t: e["ret"] for t, e in enr.items()}).rank(axis=1, pct=True)
+    now = time.time()
+    # יציאות: נבדקות על הנר היומי האחרון שנסגר; המכירה מתבצעת בנר הבא
+    for o in orders:
+        if o.get("strategy") != "rsi2" or o["status"] != "open" or o.get("exit_after") or o["ticker"] not in enr:
+            continue
+        e = enr[o["ticker"]]
+        fill_day = pd.Timestamp(o.get("opened_ts", now), unit="s", tz="UTC").tz_convert("America/New_York").date()
+        held = e[[x.date() >= fill_day for x in e.index]]
+        if not len(held):
+            continue
+        last = held.iloc[-1]
+        if R2.exit_signal(last["close"], last["s5"], len(held)):
+            o["exit_after"] = now
+            o["exit_reason"] = "התאוששה מעל ממוצע 5" if last["close"] > last["s5"] else f"עברו {R2.MAX_HOLD} ימי מסחר"
+    # כניסות
+    if not b["enabled"] or (b.get("rsi2_market_filter") and not regime["ok"]):
+        return
+    live = [o for o in orders if o["status"] in ("pending", "open")]
+    active = {o["ticker"] for o in live}
+    done = set(st.setdefault("rsi2_done", []))
+    recent_loss = {o["ticker"] for o in orders if o["status"] == "closed" and o.get("result") == "LOSS"
+                   and now - o.get("closed_ts", 0) < 5 * 86400}
+    mode = b.get("rs_filter", "spy")
+    cands = []
+    for t, e in enr.items():
+        last, day = e.iloc[-1], str(e.index[-1].date())
+        rk = rank[t].iloc[-1] if t in rank else None
+        if t in active or t in recent_loss or f"{t}|{day}" in done or np.isnan(last["atr"]):
+            continue
+        if R2.entry_signal(last["close"], last["s200"], last["r2"], last["rs"], rk, mode):
+            cands.append((last["rs"] if not np.isnan(last["rs"]) else -9, t, last, day))
+    cands.sort(key=lambda x: -x[0])  # החזקות ביותר קודם
+    per = round(cap * b["per_trade_pct"] / 100, 2)
+    for rs, t, last, day in cands:
+        if len(active) >= b["max_positions"]:
+            break
+        amt = min(per, cash_of(orders, cap))
+        if amt < 100:
+            break
+        orders.append({"id": st["next_id"], "owner": "בוט", "ticker": t, "status": "pending", "type": "mkt",
+                       "strategy": "rsi2", "side": "market", "entry": round(float(last["close"]), 2), "target": None,
+                       "stop": 0, "atr_stop": round(R2.ATR_STOP * float(last["atr"]), 2), "amount": round(amt, 2),
+                       "created_ts": now, "trail": False, "created_at": stamp(), "signal_day": day,
+                       "rsi2": round(float(last["r2"]), 1), "rs": round(float(rs) * 100, 1)})
+        st["next_id"] += 1
+        active.add(t)
+        done.add(f"{t}|{day}")
+        EV.append(f"📌 [בוט] <b>{t}</b> איתות תיקון במגמה (RSI2 {last['r2']:.1f}) — קנייה בפתיחת הנר הבא")
+    st["rsi2_done"] = sorted(done)[-500:]
+
+
 def bot_step(cfg, ev, evaluated):
     b = cfg["bot"]
     st = jload(BOT, {})
@@ -256,13 +352,20 @@ def bot_step(cfg, ev, evaluated):
         if o["status"] == "pending" and time.time() - o["created_ts"] > b["order_ttl_days"] * 86400:
             o["status"] = "cancelled"  # פקודה שלא הגיעה לשער - משחררת מזומן
         e = ev.get(o["ticker"])
-        if o["status"] == "pending" and e and e["gateVerdict"] not in (OK, BRK):
+        if o["status"] == "pending" and e and o.get("strategy") != "rsi2" and e["gateVerdict"] not in (OK, BRK):
             o["status"] = "cancelled"  # התנאים השתנו מאז שהפקודה הוצבה
             EV.append(f"⏭️ [בוט] בוטלה פקודה ב-<b>{o['ticker']}</b> — כבר לא עומדת בתנאים")
     orders[:] = [o for o in orders if o["status"] != "cancelled"]
 
-    regime = market_regime() if b.get("market_filter", True) else {"ok": True, "text": "סינון שוק כבוי"}
+    regime = market_regime()
     st["market"] = regime
+    if b.get("strategy", "rsi2") == "rsi2":
+        rsi2_step(cfg, b, st, orders, cap, regime)
+        if not b.get("rsi2_market_filter") and not regime.get("ok", True):
+            st["market"] = {**regime, "text": "שוק חלש — לפי בדיקת העבר זה לא עוצר את אסטרטגיית התיקון במגמה"}
+        regime = {"ok": False}  # לא להפעיל גם את מנוע 66 הבדיקות
+    elif not b.get("market_filter", True):
+        regime = {"ok": True}
     recent_stop = {o["ticker"] for o in orders if o["status"] == "closed" and o.get("result") == "LOSS"
                    and time.time() - o.get("closed_ts", 0) < 5 * 86400}
     if b["enabled"] and regime["ok"]:
