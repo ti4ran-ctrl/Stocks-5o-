@@ -252,8 +252,14 @@ def market_regime():
         return {"ok": True, "text": "לא ניתן לבדוק מצב שוק"}
 
 
+_DAILY, LIVE_PX = {}, {}
+
+
 def completed_daily(tks):
-    """נרות יומיים סגורים בלבד (היום נכלל רק אחרי סגירת המסחר בניו יורק)."""
+    """נרות יומיים סגורים בלבד (היום נכלל רק אחרי סגירת המסחר בניו יורק). נשמר בזיכרון להרצה."""
+    key = tuple(sorted(set(tks)))
+    if key in _DAILY:
+        return _DAILY[key]
     try:
         df = yf.download(tks + ["SPY"], period="2y", interval="1d", auto_adjust=True, group_by="ticker",
                          progress=False, threads=True)
@@ -266,16 +272,51 @@ def completed_daily(tks):
         try:
             d = df[t] if isinstance(df.columns, pd.MultiIndex) else df
             d = d.dropna(subset=["Open", "High", "Low", "Close"])
+            if len(d):
+                LIVE_PX[t] = float(d["Close"].iloc[-1])  # המחיר העדכני (כולל היום אם המסחר פתוח)
             d = d[[x.date() <= last_ok for x in d.index]]
             if len(d) > 210:
                 out[t] = d
         except Exception:
             pass
+    _DAILY[key] = out
+    return out
+
+
+def universe(cfg):
+    return list(dict.fromkeys(sc.BASE_UNIVERSE + cfg["watchlist"] + sc.get_watchlist_tickers()))
+
+
+def rsi2_scan(cfg, tickers=None):
+    """מצב כל מניה לפי כללי הבוט. הדירוג (30% החזקות) תמיד מול כל הרשימה."""
+    uni = universe(cfg)
+    tks = list(dict.fromkeys(uni + (tickers or [])))
+    data = completed_daily(tks)
+    if "SPY" not in data:
+        return []
+    spy = data["SPY"]["Close"]
+    enr = {t: R2.enrich(data[t], spy) for t in tks if t in data}
+    rank = pd.DataFrame({t: enr[t]["ret"] for t in uni if t in enr}).rank(axis=1, pct=True).iloc[-1]
+    mode = cfg["bot"].get("rs_filter", "spy")
+    out = []
+    for t in (tickers or uni):
+        if t not in enr:
+            continue
+        rk = rank.get(t)
+        if rk is None or np.isnan(rk):  # מניה מחוץ לרשימה: מדרגים אותה מול הרשימה
+            r = enr[t]["ret"].iloc[-1]
+            rk = float((rank.index.map(lambda x: enr[x]["ret"].iloc[-1]) < r).mean()) if not np.isnan(r) else None
+        try:
+            out.append(R2.snapshot(t, enr[t], data[t]["Close"], rk, mode, LIVE_PX.get(t)))
+        except Exception as ex:
+            print(f"[rsi2 scan] {t}: {ex}")
+    order = {"signal": 0, "near": 1, "wait": 2, "weak": 3, "trend": 4}
+    out.sort(key=lambda x: (order.get(x["code"], 9), -(x["distPct"] if x["distPct"] is not None else -99)))
     return out
 
 
 def rsi2_step(cfg, b, st, orders, cap, regime):
-    tks = list(dict.fromkeys(sc.BASE_UNIVERSE + cfg["watchlist"] + sc.get_watchlist_tickers()))
+    tks = universe(cfg)
     data = completed_daily(tks)
     if "SPY" not in data:
         return
@@ -456,8 +497,13 @@ def main():
     tp = pct_target(cfg)
     manual = [t.strip().upper() for t in os.getenv("INPUT_TICKERS", "").split(",") if t.strip()]
     if manual:  # סריקה ידנית לפי יעד הרווח שהוגדר - קובץ נפרד, לא דורס את הסורק האוטומטי
-        res = sorted(evaluate(list(dict.fromkeys(manual)), tp), key=lambda x: -x["weightedScore"])
-        jsave(MSCAN, {"updatedAt": stamp(), "targetPct": round(tp * 100, 1), "results": res})
+        manual = list(dict.fromkeys(manual))
+        try:
+            rs2 = rsi2_scan(cfg, manual)
+        except Exception as ex:
+            print(f"[rsi2 manual] {ex}"); rs2 = []
+        res = sorted(evaluate(manual, tp), key=lambda x: -x["weightedScore"])
+        jsave(MSCAN, {"updatedAt": stamp(), "targetPct": round(tp * 100, 1), "rsi2": rs2, "results": res})
         return
 
     botst, mord, mst = jload(BOT, {}), jload(MORD, {"orders": []}), jload(MST, {"orders": {}})
@@ -482,8 +528,15 @@ def main():
         merged[e["ticker"]] = e
     results = sorted(merged.values(), key=lambda x: -x["weightedScore"])
     refresh_prices(results)
+    old_scan = jload(SCAN, {})
+    try:
+        rs2 = rsi2_scan(cfg)
+    except Exception as ex:
+        print(f"[rsi2 scan] {ex}"); rs2 = old_scan.get("rsi2", [])
+    prev_sig = {f"{x['ticker']}|{x['day']}" for x in old_scan.get("rsi2", []) if x.get("signal")}
     jsave(SCAN, {"updatedAt": stamp(), "targetPct": round(tp * 100, 1), "mode": "auto",
-                 "scannedCount": len(results), "results": results})
+                 "scannedCount": len(results), "results": results, "rsi2": rs2,
+                 "rsFilter": cfg["bot"].get("rs_filter", "spy")})
 
     import traceback
     for name, fn in (("bot", lambda: bot_step(cfg, ev, evaluated)), ("manual", lambda: manual_step(ev))):
@@ -492,12 +545,11 @@ def main():
         except Exception:
             print(f"[error] {name} step failed:"); traceback.print_exc()
 
-    near_new = [e for e in evaluated if e["nearEntry"] and e["ticker"] not in prev_near
-                and e["weightedScore"] >= sc.MIN_SCORE_TO_ALERT]
-    if EV or near_new:
+    sig_new = [x for x in rs2 if x["signal"] and f"{x['ticker']}|{x['day']}" not in prev_sig]
+    if EV or sig_new:
         lines = ["<b>עדכון תיקים</b>"] + EV[:10]
-        lines += [f"🔔 קרובה לכניסה: <b>{e['ticker']}</b> ${e['price']:.2f} → כניסה ${e['entry']:.2f} | "
-                  f"יעד ${e['targetPrice']:.2f} (+{e['targetPct']}%) | ציון {e['scorePct']}%" for e in near_new[:5]]
+        lines += [f"🔔 איתות קנייה: <b>{x['ticker']}</b> ${x['close']:.2f} | RSI2 {x['rsi2']:.1f} | "
+                  f"יציאה מעל ${x['exitAbove']:.2f} | סטופ ${x['stop']:.2f}" for x in sig_new[:6]]
         try:
             sc.send_telegram_message("\n".join(lines))
         except Exception as ex:
