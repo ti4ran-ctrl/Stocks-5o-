@@ -14,7 +14,8 @@ OK, BRK = "מאושר לכניסה", "המתן לפריצה בשער"
 DEF_BOT = {"enabled": True, "initial_capital": 10000, "reset_id": "", "max_positions": 6,
            "per_trade_pct": 16.7, "min_score": 0.65, "order_ttl_days": 3, "actions": [],
            "max_per_sector": 2, "market_filter": True, "confirm_entry": True,
-           "strategy": "rsi2", "rs_filter": "spy", "rsi2_market_filter": False}
+           "strategy": "rsi2", "rs_filter": "spy", "rsi2_market_filter": False,
+           "gap_up_max": 0.03}
 EV, _B = [], {}
 
 
@@ -84,6 +85,12 @@ def advance(o):
         op, hi, lo, cl = float(r["Open"]), float(r["High"]), float(r["Low"]), float(r["Close"])
         if o["status"] == "pending" and o.get("type") == "mkt":  # קנייה בשוק בנר הבא
             px = op
+            gmax = o.get("gap_up_max")
+            if gmax and px > o["entry"] * (1 + gmax):  # נפתחה בפער גבוה - ההתאוששות כבר קרתה, מדלגים
+                o.update(status="cancelled", reason=f"נפתחה {(px / o['entry'] - 1) * 100:.1f}% מעל האיתות")
+                EV.append(f"⏭️ [{o['owner']}] דילוג על <b>{o['ticker']}</b> — נפתחה ב-${px:.2f}, "
+                          f"{(px / o['entry'] - 1) * 100:.1f}% מעל האיתות (${o['entry']:.2f})")
+                break
             o.update(status="open", fill=round(px, 2), shares=round(o["amount"] / px, 4), opened_at=stamp(),
                      opened_ts=ts.timestamp())
             if o.get("atr_stop"):
@@ -320,7 +327,8 @@ def rsi2_step(cfg, b, st, orders, cap, regime):
                        "strategy": "rsi2", "side": "market", "entry": round(float(last["close"]), 2), "target": None,
                        "stop": 0, "atr_stop": round(R2.ATR_STOP * float(last["atr"]), 2), "amount": round(amt, 2),
                        "created_ts": now, "trail": False, "created_at": stamp(), "signal_day": day,
-                       "rsi2": round(float(last["r2"]), 1), "rs": round(float(rs) * 100, 1)})
+                       "rsi2": round(float(last["r2"]), 1), "rs": round(float(rs) * 100, 1),
+                       "gap_up_max": b.get("gap_up_max", 0.03)})
         st["next_id"] += 1
         active.add(t)
         done.add(f"{t}|{day}")
@@ -348,6 +356,8 @@ def bot_step(cfg, ev, evaluated):
                     o["status"] = "cancelled"
 
     for o in orders:
+        if o.get("type") == "mkt" and o["status"] == "pending" and "gap_up_max" not in o:
+            o["gap_up_max"] = b.get("gap_up_max", 0.03)  # חל גם על פקודות שהוצבו לפני העדכון
         advance(o)
         if o["status"] == "pending" and time.time() - o["created_ts"] > b["order_ttl_days"] * 86400:
             o["status"] = "cancelled"  # פקודה שלא הגיעה לשער - משחררת מזומן
