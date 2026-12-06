@@ -293,11 +293,25 @@
       "created_ts": 1796336991.578,
       "created_at": "03/12 22:31 UTC",
       "reason": "אין מספיק מזומן"
+    },
+    "1796591743426": {
+      "id": 1796591743426,
+      "owner": "ידני",
+      "ticker": "AAPL",
+      "status": "pending",
+      "side": "above",
+      "entry": 345.87,
+      "amount": 1000.0,
+      "created_ts": 1796591743.426,
+      "created_at": "06/12 21:17 UTC",
+      "target": 352.79,
+      "stop": 323.85,
+      "last_price": 345.69
     }
   },
   "summary": {
     "initial_capital": 10000.0,
-    "cash": 2948.66,
+    "cash": 1948.66,
     "realized_pnl": -91.33,
     "unrealized_pnl": 54.26,
     "total_equity": 9962.93,
@@ -305,8 +319,8 @@
     "total_pnl_pct": -0.37,
     "win_rate": 20.0,
     "open_count": 5,
-    "pending_count": 2,
+    "pending_count": 3,
     "closed_count": 5,
-    "updated_at": "06/12 21:16 UTC"
+    "updated_at": "06/12 21:17 UTC"
   }
 }
