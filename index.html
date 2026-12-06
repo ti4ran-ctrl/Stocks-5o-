@@ -95,6 +95,9 @@ box-shadow:var(--sh),0 0 44px -12px rgba(34,211,238,.5)}
 .chip2{display:inline-block;margin-inline-start:8px;padding:2px 9px;border-radius:99px;font-size:.72rem;font-weight:700;background:rgba(34,211,238,.1);color:var(--acc);border:1px solid rgba(34,211,238,.25);vertical-align:middle}
 .pl{text-align:start;font-weight:800;font-size:1.02rem}.pl small{display:block;font-weight:700;font-size:.78rem}
 .od{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px;font-size:.82rem}.od>div>span{color:var(--mut)}.od b{font-weight:700;color:var(--ink)}
+.pb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pb>div{border:1px solid var(--line);border-radius:11px;padding:8px 10px;background:rgba(255,255,255,.035);box-shadow:0 1px 0 rgba(255,255,255,.05) inset}
+.pb small{display:block;font-size:.7rem;color:var(--mut);font-weight:600}.pb b{display:block;font-size:1rem;margin-top:2px}
 .oa{display:flex;gap:8px;flex-wrap:wrap}.oa .btn{flex:1 1 90px}
 .dg{margin-top:12px;font-size:.86rem;line-height:1.85}.dg .ok{color:var(--up);font-weight:800}.dg .bad{color:var(--dn);font-weight:800}
 .dg .opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
@@ -340,22 +343,25 @@ function prefill(t,e,x,s){tab("my");$("oT").value=t;$("oE").value=e;$("oX").valu
 function ordRow(o0){const o={...o0},live=lp(o.ticker,o.last_price);if(o.status=="open"&&LIVE[o.ticker]){o.unrealized_dollar=(live-o.fill)*o.shares;o.unrealized_pct=(live/o.fill-1)*100}
   const done=o.status=="closed",rej=o.status=="rejected";
   const pnl=done?o.pnl_dollar:(o.unrealized_dollar||0),pc=done?o.pnl_pct:(o.unrealized_pct||0),show=o.status=="open"||done;
-  const st={pending:"ממתין לשער",open:"פתוחה",closed:o.reason||"נסגרה",rejected:o.reason||"נדחתה"}[o.status]||o.status;
+  const st={pending:o.type=="mkt"?"ממתין לפתיחה":"ממתין לשער",open:"פתוחה",closed:o.reason||"נסגרה",rejected:o.reason||"נדחתה"}[o.status]||o.status;
   const cell=(l,v)=>`<div><span>${l}</span> <b>${v}</b></div>`;
   let d="";
   if(o.status=="pending"&&o.type=="mkt")d=cell("קנייה","בפתיחת המסחר הבאה (16:30)")+cell("איתות ב",USD(o.entry))+(o.rsi2!=null?cell("RSI 2",N(o.rsi2)):"");else if(o.status=="pending")d=cell("שער כניסה",USD(o.entry))+cell("כיוון",o.side=="above"?"עלייה אליו":"ירידה אליו")+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"")+(live?cell("מחיר עכשיו",USD(live)):"");
-  else if(done)d=cell("כניסה",USD(o.fill))+cell("יציאה",USD(o.exit))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+cell("נסגרה",esc(o.closed_at||""));
-  else if(!rej)d=cell("כניסה",USD(o.fill))+cell("מחיר עכשיו",USD(live||o.fill))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"");
-  const a=act(o);
+  else if(done)d=cell("כניסה",USD(o.fill))+cell("יציאה",USD(o.exit))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+cell("נסגרה",esc(o.closed_at?localStamp(o.closed_at):""));
+  else if(!rej)d=cell("כניסה",USD(o.fill))+cell("נקנתה",esc(o.opened_at?localStamp(o.opened_at):""))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"");
+  const a=act(o),cap=o.owner=="בוט"?(bot.initial_capital||cfg.bot.initial_capital||10000):(mo.capital||10000);
+  const box=(l,v,c="")=>`<div><small>${l}</small><b class="${c}">${v}</b></div>`;let pb="";
+  if(show)pb=box(done?"מחיר יציאה":"מחיר עכשיו",USD(done?o.exit:(live||o.fill)))+box("רווח במניה",PCT(pc),pc>=0?"up":"dn")+box("השפעה על התיק",PCT(pnl/cap*100),pnl>=0?"up":"dn");
+  else if(o.status=="pending"&&live){const ch=(live/o.entry-1)*100;pb=box("מחיר עכשיו",USD(live))+box(o.type=="mkt"?"שינוי מהאיתות":"מרחק מהשער",PCT(o.type=="mkt"?ch:(o.entry/live-1)*100),o.type=="mkt"?(ch>=0?"up":"dn"):"")+box("סכום",USD(o.amount))}
   return `<div class="ord ${done||rej?"cl":""}"><div class="oh"><div><span class="t num">${esc(o.ticker)}</span><span class="chip2">${esc(st)}</span></div>
-  ${show?`<div class="pl ${pnl>=0?"up":"dn"}">${USDs(pnl)}<small>${PCT(pc)}</small></div>`:""}</div>${d?`<div class="od">${d}</div>`:""}${a?`<div class="oa">${a}</div>`:""}</div>`}
+  ${show?`<div class="pl ${pnl>=0?"up":"dn"}">${USDs(pnl)}<small>${PCT(pc)}</small></div>`:""}</div>${pb?`<div class="pb">${pb}</div>`:""}${d?`<div class="od">${d}</div>`:""}${a?`<div class="oa">${a}</div>`:""}</div>`}
 function act(o){if(o.owner=="בוט")return o.status=="open"||o.status=="pending"?`<button class="btn danger sm" onclick="botRemove('${o.ticker}')">הסר מהתיק</button>`:"";
   if(o.status=="pending")return `<button class="btn ghost sm" onclick="mTarget(${o.id})">שנה יעד</button><button class="btn danger sm" onclick="mAct(${o.id},'cancel')">בטל פקודה</button>`;
   if(o.status=="open")return `<button class="btn ghost sm" onclick="mTarget(${o.id})">שנה יעד</button><button class="btn danger sm" onclick="mSell(${o.id})">מכור עכשיו</button>`;return ""}
 function kpis(s0,orders){const s={...s0};
   if(orders&&s.initial_capital!=null){let u=0;orders.forEach(o=>{if(o.status=="open"&&o.fill){u+=(lp(o.ticker,o.last_price||o.fill)-o.fill)*o.shares}});
     s.unrealized_pnl=u;s.total_equity=s.initial_capital+(s.realized_pnl||0)+u;s.total_pnl=s.total_equity-s.initial_capital;s.total_pnl_pct=s.total_pnl/s.initial_capital*100}
-  const t=s.total_pnl||0;return `<div class="k main"><span>שווי תיק</span><b>${USD(s.total_equity||0)}</b><em class="${t>=0?"up":"dn"}">${USDs(t)} · ${PCT(s.total_pnl_pct||0)}</em></div>
+  const t=s.total_pnl||0;return `<div class="k main"><span>שווי תיק · רווח מתחילת התיק</span><b>${USD(s.total_equity||0)}</b><em class="${t>=0?"up":"dn"}">${USDs(t)} · ${PCT(s.total_pnl_pct||0)}</em></div>
   <div class="k"><span>מזומן פנוי</span><b>${USD(s.cash||0)}</b></div><div class="k"><span>שיעור הצלחה</span><b>${N((s.win_rate||0)+"%")}</b></div>
   <div class="k"><span>רווח ממומש</span><b class="${(s.realized_pnl||0)>=0?"up":"dn"}">${USDs(s.realized_pnl||0)}</b></div><div class="k"><span>רווח לא ממומש</span><b class="${(s.unrealized_pnl||0)>=0?"up":"dn"}">${USDs(s.unrealized_pnl||0)}</b></div>`}
 function lists(a){const g=s=>a.filter(o=>s.includes(o.status)),blk=(t,x,e)=>`<div class="sec"><span>${t}</span><span>${x.length}</span></div><div class="list">${x.length?x.map(ordRow).join(""):`<div class="empty">${e}</div>`}</div>`;
