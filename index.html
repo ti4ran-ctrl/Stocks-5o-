@@ -117,17 +117,15 @@ nav button.on::before{content:"";position:absolute;top:-1px;width:30px;height:3p
 <div style="display:flex;gap:8px;flex:none"><button class="ib" id="scanNow" onclick="scanNow()" aria-label="סרוק עכשיו"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></button><button class="ib" onclick="loadAll()" aria-label="רענן"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></button></div></header>
 
 <main>
-<section id="p-scan"><div class="ph"><h2>סורק אוטומטי</h2><p>מניות שעוברות את 66 הבדיקות ונמצאות קרובות לשער כניסה.</p></div>
+<section id="p-scan"><div class="ph"><h2>סורק אוטומטי</h2><p>כל המניות לפי אותם כללים שהבוט קונה בהם: מניה חזקה במגמת עלייה אחרי ירידה חדה וקצרה.</p></div>
 <div class="card"><div class="f">
 <div class="fld"><label>חיפוש סימול</label><input id="fq" dir="ltr" autocapitalize="characters" oninput="rScan()"></div>
-<div class="fld"><label>רווח מינימלי %</label><input id="fp" type="number" inputmode="decimal" value="0" oninput="rScan()"></div>
-<div class="fld full"><label>מצב</label><select id="fv" onchange="rScan()"><option value="">הכל</option><option value="מאושר">כניסה מאושרת</option><option value="פריצה">ממתין לפריצה</option><option value="לא להיכנס">לא להיכנס</option></select></div>
-<label class="chk full"><input id="fn" type="checkbox" checked onchange="rScan()">להציג רק מניות קרובות לשער כניסה (עד 2%)</label></div></div>
+<div class="fld"><label>הצג</label><select id="fv" onchange="rScan()"><option value="hot">איתותים וקרובות</option><option value="signal">רק איתותי קנייה</option><option value="ok">כל המניות המתאימות</option><option value="">הכל</option></select></div></div>
+<div class="hint" id="scanH"></div></div>
 <div class="list" id="scanG"></div></section>
 
-<section id="p-man" class="hide"><div class="ph"><h2>בדיקה ידנית</h2><p>קבל שער כניסה ושער יציאה לכל מניה לפי יעד הרווח שתגדיר.</p></div>
-<div class="card"><div class="f"><div class="fld"><label>מניות (מופרד בפסיקים)</label><input id="mt" dir="ltr" placeholder="AAPL, NVDA" autocapitalize="characters"></div>
-<div class="fld"><label>יעד רווח %</label><input id="mp" type="number" inputmode="decimal" value="6" step="0.5"></div>
+<section id="p-man" class="hide"><div class="ph"><h2>בדיקה ידנית</h2><p>בדוק כל מניה לפי כללי הבוט: האם יש איתות, מתחת לאיזה מחיר יהיה, ומתי לצאת.</p></div>
+<div class="card"><div class="f"><div class="fld full"><label>מניות (מופרד בפסיקים)</label><input id="mt" dir="ltr" placeholder="AAPL, NVDA" autocapitalize="characters"></div>
 <button class="btn full" onclick="runManualScan()">הרץ בדיקה</button></div><div class="hint" id="mst"></div></div>
 <div class="list" id="manG"></div></section>
 
@@ -157,8 +155,7 @@ nav button.on::before{content:"";position:absolute;top:-1px;width:30px;height:3p
 
 <section id="p-wl" class="hide"><div class="ph"><h2>רשימת מעקב</h2><p>מניות שהבוט והסורק עוקבים אחריהן בכל הרצה.</p></div>
 <div class="card"><div class="f"><div class="fld"><label>הוסף מניה</label><input id="wi" dir="ltr" autocapitalize="characters" placeholder="AAPL"></div>
-<div class="fld"><label>יעד רווח לסריקה %</label><input id="wp" type="number" inputmode="decimal" step="0.5" onchange="saveTarget()"></div>
-<button class="btn full" onclick="addWatch()">הוסף למעקב</button></div></div><div class="list" id="wl"></div></section>
+<button class="btn" style="align-self:end" onclick="addWatch()">הוסף למעקב</button></div></div><div class="list" id="wl"></div></section>
 
 <section id="p-bt" class="hide"><div class="ph"><h2>בדיקת עבר</h2><p>איך כל אסטרטגיה הייתה מצליחה בשנים האחרונות, על נתוני אמת.</p></div>
 <div class="card"><div class="f"><div class="fld"><label>כמה שנים אחורה</label><select id="bty"><option>1</option><option>2</option><option selected>3</option><option>5</option></select></div>
@@ -264,7 +261,7 @@ const lp=(t,fb)=>LIVE[t]?LIVE[t].p:fb;
 function liveTickers(){const s=new Set();
   (cfg.watchlist||[]).forEach(t=>s.add(t));(bot.orders||[]).forEach(o=>(o.status=="open"||o.status=="pending")&&s.add(o.ticker));
   myOrders().forEach(o=>(o.status=="open"||o.status=="pending")&&s.add(o.ticker));
-  scan.results.filter(r=>r.nearEntry).forEach(r=>s.add(r.ticker));scan.results.forEach(r=>s.size<45&&s.add(r.ticker));(mscan.results||[]).forEach(r=>s.size<50&&s.add(r.ticker));
+  scan.results.filter(r=>r.nearEntry).forEach(r=>s.add(r.ticker));(scan.rsi2||[]).filter(x=>["signal","near"].includes(x.code)).forEach(x=>s.add(x.ticker));scan.results.forEach(r=>s.size<45&&s.add(r.ticker));(mscan.results||[]).forEach(r=>s.size<50&&s.add(r.ticker));
   return [...s].slice(0,50)}
 function subLive(){if(!ws||ws.readyState!==1)return;const want=new Set(liveTickers());
   wsSubs.forEach(t=>{if(!want.has(t)){ws.send(JSON.stringify({type:"unsubscribe",symbol:t}));wsSubs.delete(t)}});
@@ -329,16 +326,34 @@ function card(r0){
   <div class="meta"><span>סטופ <b>${USD(r.stopLoss)}</b> (${N("-"+(r.stopPct??"")+"%")})</span><span>סיכוי/סיכון <b>${N("1:"+(r.rrRatio??""))}</b></span></div>
   ${note?`<p class="note">${esc(note)}</p>`:""}
   <button class="btn ghost blk" onclick="prefill('${esc(r.ticker)}',${r.entry},${r.targetPrice},${r.stopLoss})">הוסף לתיק הדמו שלי</button></article>`}
-function rScan(){const q=$("fq").value.trim().toUpperCase(),v=$("fv").value,mp=+$("fp").value||0,n=$("fn").checked;
-  const a=scan.results.filter(r=>(!q||r.ticker.includes(q))&&(!v||(r.gateVerdict||"").includes(v))&&(r.targetPct||0)>=mp&&(!n||r.nearEntry));
-  $("scanG").innerHTML=a.length?a.map(card).join(""):`<div class="empty">אין כרגע מניות שעומדות בסינון.<br>בטל את "קרובות לשער כניסה" או הורד את הרווח המינימלי.</div>`}
-function rMan(){const a=mscan.results||[];$("manG").innerHTML=a.map(card).join("");if(mscan.updatedAt)$("mst").textContent=`תוצאות אחרונות: ${mscan.updatedAt} · יעד ${mscan.targetPct}%`}
-async function runManualScan(){const t=$("mt").value.trim(),p=$("mp").value;if(!t)return toast("הזן לפחות מניה אחת");const before=mscan.updatedAt;
-  try{await dispatch({tickers:t,profit_target_pct:String(p)})}catch(e){return toast(e.message)}
+const PILL={signal:"ok",near:"near",wait:"nt",weak:"wr",trend:"no"};
+function lpx(x){const p=lp(x.ticker,x.price);return {p,chg:(p/x.close-1)*100,dist:x.buyBelow?(x.buyBelow/p-1)*100:null,exit:(x.exitAbove/p-1)*100}}
+function r2card(x){const L=lpx(x),bar=Math.max(3,Math.min(100,100-(x.rsi2||0)));
+  const box=(l,v,sub="",c="")=>`<div><small>${l}</small><b class="${c}">${v}</b>${sub?`<em>${sub}</em>`:""}</div>`;
+  return `<article class="sc"><div class="sc-h"><div><div class="tk num">${esc(x.ticker)}</div><div class="pills"><span class="pill ${PILL[x.code]||"nt"}">${esc(x.status)}</span>
+  ${x.rankPct!=null?`<span class="pill nt">חוזק ${N(Math.round(x.rankPct)+"%")}</span>`:""}${x.above200?'<span class="pill nt">במגמה</span>':""}</div></div>
+  <div class="px"><div class="big">${LIVE[x.ticker]?'<i class="ld"></i>':""}${USD(L.p)}</div><div class="chg ${L.chg>=0?"up":"dn"}">${PCT(L.chg)} <span style="color:var(--mut);font-weight:600">מהסגירה</span></div></div></div>
+  ${x.code=="signal"?`<div class="alert" style="background:rgba(52,211,153,.1);border-color:rgba(52,211,153,.35);color:var(--up)">איתות קנייה בסגירה של ${esc(x.day)}. הבוט קונה בפתיחת המסחר הבאה, אלא אם המניה נפתחת יותר מ-3% מעל <bdi dir="ltr">$${f2(x.close)}</bdi>.</div>`:""}
+  <div class="score"><div class="l"><span>RSI 2 · ירידה חדה כשמתחת ל-10</span><b>${N(f2(x.rsi2))}</b></div><div class="bar"><i style="width:${bar}%"></i></div></div>
+  <div class="lv"><div class="in"><small>${x.code=="signal"?"מחיר האיתות":"איתות אם תיסגר מתחת"}</small><b>${x.code=="signal"?USD(x.close):(x.buyBelow?USD(x.buyBelow):"—")}</b><em class="wr">${x.code=="signal"?"קנייה בפתיחה הבאה":(L.dist!=null?PCT(L.dist)+" מהמחיר":"לא צפוי כרגע")}</em></div>
+  <div class="out"><small>יציאה: סגירה מעל</small><b>${USD(x.exitAbove)}</b><em class="up">${PCT(L.exit)} מהמחיר</em></div></div>
+  <div class="meta"><span>סטופ <b>${USD(x.stop)}</b> (${PCT(x.stopPct)})</span><span>ממוצע 200 <b>${USD(x.s200)}</b></span><span>מקסימום החזקה <b>10 ימים</b></span></div>
+  ${x.above200&&x.strong?`<button class="btn ghost blk" onclick="prefill2('${esc(x.ticker)}')">העתק לתיק הדמו שלי</button>`:""}</article>`}
+function rScan(){const q=$("fq").value.trim().toUpperCase(),v=$("fv").value,all=scan.rsi2||[];
+  const a=all.filter(x=>(!q||x.ticker.includes(q))&&(v==""||(v=="signal"?x.code=="signal":v=="hot"?["signal","near"].includes(x.code):["signal","near","wait"].includes(x.code))));
+  const cnt=c=>all.filter(x=>x.code==c).length;
+  $("scanH").innerHTML=all.length?`<b class="up">${cnt("signal")}</b> איתותי קנייה · <b>${cnt("near")}</b> קרובות · <b>${cnt("wait")}</b> מתאימות בהמתנה · ${all.length} מניות נבדקו`:"";
+  $("scanG").innerHTML=!all.length?'<div class="empty">אין עדיין נתונים בשיטה החדשה. לחץ על כפתור הברק למעלה כדי להריץ סריקה.</div>':a.length?a.map(r2card).join(""):'<div class="empty">אין כרגע מניות בסינון הזה. נסה "כל המניות המתאימות".</div>'}
+function rMan(){const a=mscan.rsi2||[];$("manG").innerHTML=a.length?a.map(r2card).join(""):(mscan.updatedAt?'<div class="empty">אין נתונים למניות האלה. ודא שהסימולים נכונים (למשל AAPL).</div>':"");if(mscan.updatedAt)$("mst").innerHTML=`תוצאות אחרונות: <bdi dir="ltr">${esc(localStamp(mscan.updatedAt))}</bdi>`}
+async function runManualScan(){const t=$("mt").value.trim();if(!t)return toast("הזן לפחות מניה אחת");const before=mscan.updatedAt;
+  try{await dispatch({tickers:t})}catch(e){return toast(e.message)}
   $("mst").textContent="הבדיקה רצה… עד כשתי דקות";
   for(let i=0;i<24;i++){await new Promise(r=>setTimeout(r,10000));mscan=await rd("manual_scan.json",{});if(mscan.updatedAt!=before){rMan();return}}
   $("mst").textContent="עדיין לא הסתיים. לחץ על רענון בעוד רגע."}
 function prefill(t,e,x,s){tab("my");$("oT").value=t;$("oE").value=e;$("oX").value=x;$("oS").value=s}
+function prefill2(t){const x=[...(scan.rsi2||[]),...(mscan.rsi2||[])].find(z=>z.ticker==t);if(!x)return;const L=lpx(x);
+  const e=x.code=="signal"?L.p:(x.buyBelow||L.p);prefill(t,f2(e),f2(Math.max(x.exitAbove,e*1.02)),f2(e-(L.p-x.stop)));
+  toast("השערים הועתקו. בתיק הידני היציאה קבועה, בזמן שאצל הבוט היא מתעדכנת לפי ממוצע 5 כל יום")}
 
 function ordRow(o0){const o={...o0},live=lp(o.ticker,o.last_price);if(o.status=="open"&&LIVE[o.ticker]){o.unrealized_dollar=(live-o.fill)*o.shares;o.unrealized_pct=(live/o.fill-1)*100}
   const done=o.status=="closed",rej=o.status=="rejected";
@@ -388,9 +403,8 @@ function mAct(id,k){const i=mo.orders.find(o=>o.id==id);if(i){i[k]=true;commit("
 async function mSell(id){if(await ask("מכירה מיידית",{text:"הפוזיציה תימכר במחיר השוק בהרצה הבאה.",ok:"מכור",danger:true}))mAct(id,"sell_now")}
 async function mTarget(id){const i=mo.orders.find(o=>o.id==id),v=await ask("שער מכירה חדש",{input:true,val:i.target,ok:"עדכן"});if(v&&+v>0){i.target=+v;commit("manual_orders.json",mo)}}
 
-function rWatch(){$("wp").value=cfg.profit_target_pct||6;const w=cfg.watchlist||[];$("wl").innerHTML=w.map(t=>{const r=scan.results.find(x=>x.ticker==t);
-  return `<div class="ord"><div class="oh"><div><span class="t num">${esc(t)}</span>${r||LIVE[t]?`<span class="chip2">${USD(lp(t,r&&r.price))}</span>`:""}</div><button class="btn danger sm" onclick="delWatch('${esc(t)}')">הסר</button></div>
-  ${r?`<div class="od"><div><span>שער כניסה</span> <b>${USD(r.entry)}</b></div><div><span>שער יציאה</span> <b>${USD(r.targetPrice)}</b></div></div>`:'<div class="hint" style="margin:0">אין נתונים עדיין. יופיעו אחרי הרצת הסורק.</div>'}</div>`}).join("")||'<div class="empty">רשימת המעקב ריקה</div>'}
+function rWatch(){const w=cfg.watchlist||[];$("wl").innerHTML=w.map(t=>{const x=(scan.rsi2||[]).find(z=>z.ticker==t);
+  return x?r2card(x).replace('</article>',`<button class="btn danger sm" onclick="delWatch('${esc(t)}')">הסר ממעקב</button></article>`):`<div class="ord"><div class="oh"><div><span class="t num">${esc(t)}</span></div><button class="btn danger sm" onclick="delWatch('${esc(t)}')">הסר</button></div><div class="hint" style="margin:0">אין נתונים עדיין. יופיעו אחרי הרצת הסורק.</div></div>`}).join("")||'<div class="empty">רשימת המעקב ריקה</div>'}
 function addWatch(){const t=$("wi").value.trim().toUpperCase();if(!t)return;cfg.watchlist=[...new Set([...(cfg.watchlist||[]),t])];$("wi").value="";rWatch();commit("config.json",cfg)}
 function delWatch(t){cfg.watchlist=cfg.watchlist.filter(x=>x!=t);rWatch();commit("config.json",cfg)}
 function saveTarget(){cfg.profit_target_pct=Math.max(.5,+$("wp").value||6);commit("config.json",cfg)}
