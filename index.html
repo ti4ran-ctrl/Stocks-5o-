@@ -133,7 +133,9 @@ nav button.on::before{content:"";position:absolute;top:-1px;width:30px;height:3p
 <div class="card"><div class="f"><div class="fld"><label>הון התחלתי ($)</label><input id="bc" type="number" inputmode="decimal"></div>
 <div class="fld"><label>מקסימום פוזיציות</label><input id="bm" type="number" inputmode="numeric"></div>
 <div class="fld"><label>% מההון לעסקה</label><input id="bpt" type="number" inputmode="decimal" step="0.1"></div>
-<div class="fld"><label>ציון מינימלי (0 עד 1)</label><input id="bs" type="number" inputmode="decimal" step="0.01"></div>
+<div class="fld"><label>ציון מינימלי (לאסטרטגיה הישנה)</label><input id="bs" type="number" inputmode="decimal" step="0.01"></div>
+<div class="fld full"><label>אסטרטגיה</label><select id="bstr"><option value="rsi2">תיקון במגמה (RSI 2) — מומלץ לפי בדיקת העבר</option><option value="66">66 הבדיקות (הישנה)</option></select></div>
+<div class="fld full"><label>סינון חוזק (לתיקון במגמה)</label><select id="brs"><option value="spy">רק מניות שחזקות מ-S&amp;P 500</option><option value="top30">רק 30% החזקות ברשימה</option><option value="none">בלי סינון</option></select></div>
 <label class="chk full"><input id="be" type="checkbox">הבוט פעיל</label>
 <div class="btns full"><button class="btn" onclick="saveBot(false)">שמור הגדרות</button><button class="btn danger" onclick="resetBot()">אפס תיק</button></div></div></div>
 <div id="botL"></div></section>
@@ -341,9 +343,9 @@ function ordRow(o0){const o={...o0},live=lp(o.ticker,o.last_price);if(o.status==
   const st={pending:"ממתין לשער",open:"פתוחה",closed:o.reason||"נסגרה",rejected:o.reason||"נדחתה"}[o.status]||o.status;
   const cell=(l,v)=>`<div><span>${l}</span> <b>${v}</b></div>`;
   let d="";
-  if(o.status=="pending")d=cell("שער כניסה",USD(o.entry))+cell("כיוון",o.side=="above"?"עלייה אליו":"ירידה אליו")+cell("יעד",USD(o.target))+(o.stop?cell("סטופ",USD(o.stop)):"")+(live?cell("מחיר עכשיו",USD(live)):"");
-  else if(done)d=cell("כניסה",USD(o.fill))+cell("יציאה",USD(o.exit))+cell("יעד",USD(o.target))+cell("נסגרה",esc(o.closed_at||""));
-  else if(!rej)d=cell("כניסה",USD(o.fill))+cell("מחיר עכשיו",USD(live||o.fill))+cell("יעד",USD(o.target))+(o.stop?cell("סטופ",USD(o.stop)):"");
+  if(o.status=="pending"&&o.type=="mkt")d=cell("קנייה","בפתיחת הנר הבא")+cell("איתות ב",USD(o.entry))+(o.rsi2!=null?cell("RSI 2",N(o.rsi2)):"");else if(o.status=="pending")d=cell("שער כניסה",USD(o.entry))+cell("כיוון",o.side=="above"?"עלייה אליו":"ירידה אליו")+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"")+(live?cell("מחיר עכשיו",USD(live)):"");
+  else if(done)d=cell("כניסה",USD(o.fill))+cell("יציאה",USD(o.exit))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+cell("נסגרה",esc(o.closed_at||""));
+  else if(!rej)d=cell("כניסה",USD(o.fill))+cell("מחיר עכשיו",USD(live||o.fill))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"");
   const a=act(o);
   return `<div class="ord ${done||rej?"cl":""}"><div class="oh"><div><span class="t num">${esc(o.ticker)}</span><span class="chip2">${esc(st)}</span></div>
   ${show?`<div class="pl ${pnl>=0?"up":"dn"}">${USDs(pnl)}<small>${PCT(pc)}</small></div>`:""}</div>${d?`<div class="od">${d}</div>`:""}${a?`<div class="oa">${a}</div>`:""}</div>`}
@@ -359,10 +361,10 @@ function kpis(s0,orders){const s={...s0};
 function lists(a){const g=s=>a.filter(o=>s.includes(o.status)),blk=(t,x,e)=>`<div class="sec"><span>${t}</span><span>${x.length}</span></div><div class="list">${x.length?x.map(ordRow).join(""):`<div class="empty">${e}</div>`}</div>`;
   return blk("פוזיציות פתוחות",g(["open"]),"אין פוזיציות פתוחות")+blk("ממתינות לשער כניסה",g(["pending"]),"אין פקודות ממתינות")+blk("נמכרו / סגורות",g(["closed","rejected"]).reverse(),"עדיין לא נסגרו עסקאות")}
 
-function rBot(inp=true){const b=cfg.bot,s=bot.summary||{};if(inp){$("bc").value=bot.initial_capital||b.initial_capital||10000;$("bm").value=b.max_positions||6;$("bpt").value=b.per_trade_pct||16.7;$("bs").value=b.min_score||.65;$("be").checked=b.enabled!==false}
+function rBot(inp=true){const b=cfg.bot,s=bot.summary||{};if(inp){$("bc").value=bot.initial_capital||b.initial_capital||10000;$("bm").value=b.max_positions||6;$("bpt").value=b.per_trade_pct||16.7;$("bs").value=b.min_score||.65;$("bstr").value=b.strategy||"rsi2";$("brs").value=b.rs_filter||"spy";$("be").checked=b.enabled!==false}
   if(!bot.orders){$("botK").innerHTML='<div class="empty" style="grid-column:1/-1">הסורק עדיין לא רץ בפורמט החדש. היכנס ל-Actions בגיטהאב ולחץ Run workflow.</div>';$("botL").innerHTML="";return}
   $("botK").innerHTML=kpis({initial_capital:bot.initial_capital,...s},bot.orders);const mk=bot.market;$("botL").innerHTML=(mk?`<div class="card" style="display:flex;gap:10px;align-items:center"><span class="pill ${mk.ok?"ok":"no"}">${mk.ok?"שוק בריא":"שוק חלש"}</span><span class="hint" style="margin:0">${esc(mk.text||"")}${mk.vix!=null?` · <bdi dir="ltr">VIX ${mk.vix}</bdi>`:""}</span></div>`:"")+lists(bot.orders)}
-function saveBot(reset){const b=cfg.bot;b.initial_capital=Math.max(100,+$("bc").value||10000);b.max_positions=+$("bm").value||6;b.per_trade_pct=+$("bpt").value||16.7;b.min_score=+$("bs").value||.65;b.enabled=$("be").checked;
+function saveBot(reset){const b=cfg.bot;b.initial_capital=Math.max(100,+$("bc").value||10000);b.max_positions=+$("bm").value||6;b.per_trade_pct=+$("bpt").value||16.7;b.min_score=+$("bs").value||.65;b.strategy=$("bstr").value;b.rs_filter=$("brs").value;b.enabled=$("be").checked;
   if(reset)b.reset_id=String(Date.now());commit("config.json",cfg)}
 async function resetBot(){if(await ask("איפוס תיק הבוט",{text:"כל העסקאות יימחקו והתיק יתחיל מחדש מההון שהוגדר.",ok:"אפס תיק",danger:true}))saveBot(true)}
 async function botRemove(t){if(!await ask("הסרת "+t,{text:"פוזיציה פתוחה תיסגר במחיר השוק בהרצה הבאה.",ok:"הסר",danger:true}))return;cfg.bot.actions=(cfg.bot.actions||[]).slice(-50);cfg.bot.actions.push({id:String(Date.now()),type:"close",ticker:t});commit("config.json",cfg,"הבקשה נשלחה. המניה תיסגר בהרצה הבאה")}
