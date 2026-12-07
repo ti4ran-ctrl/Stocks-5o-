@@ -188,6 +188,7 @@ def strat_rsi2(data, tk, en, rg, mode, rank=None, gap_up=None, gap_dn=None, buy_
                     break
                 j += 1
             if done:
+                done["prio"] = float(rk[i]) if rk is not None and not np.isnan(rk[i]) else float(rs[i]) if not np.isnan(rs[i]) else 0.0
                 trades.append(done)
             i = j + 1
         else:
@@ -224,6 +225,50 @@ def strat_breakout(data, tk, reg_ok):
         else:
             i += 1
     return trades
+
+
+def portfolio_sim(trades, data, start_date, slots, frac, capital=10000.0):
+    """תיק אמיתי: $10,000, עד `slots` עסקאות במקביל, כל עסקה = `frac` מהשווי הנוכחי (ריבית דריבית).
+    כשיש יותר איתותים ממקומות פנויים - נבחרות החזקות ביותר, בדיוק כמו בבוט."""
+    days = data["SPY"].index[data["SPY"].index >= pd.Timestamp(start_date)]
+    if not len(days):
+        return {}
+    closes = {t: data[t]["Close"].reindex(days, method="ffill").values for t in data}
+    pos_ix = {d: k for k, d in enumerate(days)}
+    by_in = {}
+    for t in trades:
+        if t["in"] >= start_date:
+            by_in.setdefault(t["in"], []).append(t)
+    cash, open_, eq_curve, taken = capital, [], [], []
+    for k, d in enumerate(days):
+        ds = str(d.date())
+        for p in [p for p in open_ if p["t"]["out"] <= ds]:  # יציאות של היום
+            cash += p["amt"] * (1 + p["t"]["pct"] / 100)
+            open_.remove(p)
+            taken.append(p["t"])
+        held = {p["t"]["ticker"] for p in open_}
+        mtm = lambda: cash + sum(p["sh"] * (closes[p["t"]["ticker"]][k] if not np.isnan(closes[p["t"]["ticker"]][k]) else p["t"]["entry"]) for p in open_)
+        for t in sorted(by_in.get(ds, []), key=lambda x: -x.get("prio", 0)):
+            if len(open_) >= slots:
+                break
+            if t["ticker"] in held:
+                continue
+            amt = min(cash, mtm() * frac)
+            if amt < mtm() * frac * 0.5 or t["entry"] <= 0:
+                break  # אין מספיק מזומן
+            cash -= amt
+            open_.append({"t": t, "amt": amt, "sh": amt / t["entry"]})
+            held.add(t["ticker"])
+        eq_curve.append(mtm())
+    eq = np.array(eq_curve)
+    peak = np.maximum.accumulate(eq)
+    yrs = max(len(days) / 252, 0.1)
+    p = np.array([t["pct"] for t in taken]) if taken else np.array([0.0])
+    w, l = (p > 0).sum(), (p < 0).sum()
+    return {"final": round(float(eq[-1]), 0), "ret": round(float(eq[-1] / capital - 1) * 100, 1),
+            "cagr": round(float((eq[-1] / capital) ** (1 / yrs) - 1) * 100, 1),
+            "dd": round(float(((eq - peak) / peak).min() * 100), 1), "taken": len(taken),
+            "win_rate": round(w / max(1, w + l) * 100, 1)}
 
 
 def stats(trades, start_date):
@@ -308,12 +353,21 @@ def main():
         "breakout": ("פריצה עם נפח", "סגירה מעל שיא 20 יום בנפח גבוה, סטופ 2 ATR נגרר, יעד 4 ATR"),
     }
     spy_ret = float(spy.iloc[-1] / spy[spy.index >= start_date].iloc[0] - 1) * 100
+    sp = spy[spy.index >= start_date]
+    spy_dd = float(((sp - sp.cummax()) / sp.cummax()).min() * 100)
+    spy_cagr = float((sp.iloc[-1] / sp.iloc[0]) ** (252 / max(len(sp), 1)) - 1) * 100
+    PORT = {}
+    for k in S:
+        try:
+            PORT[k] = {"p6": portfolio_sim(S[k], data, start_date, 6, 1 / 6), "p10": portfolio_sim(S[k], data, start_date, 10, 0.10)}
+        except Exception as ex:
+            print(f"[portfolio] {k}: {ex}"); PORT[k] = {}
     out = {"updatedAt": datetime.now(timezone.utc).strftime("%d/%m %H:%M UTC"), "years": YEARS, "from": start_date,
-           "to": str(spy.index[-1].date()), "tickers": len(tks), "spy_return": round(spy_ret, 1),
+           "to": str(spy.index[-1].date()), "tickers": len(tks), "spy_return": round(spy_ret, 1), "spy_cagr": round(spy_cagr, 1), "spy_dd": round(spy_dd, 1),
            "runtime_sec": round(time.time() - t0),
            "notes": ["איתות בסגירה, ביצוע מהיום הבא", "בלי עמלות והחלקה", "פונדמנטלים לפי המצב הנוכחי; חדשות ו-SEC לא נכללים",
-                     "רווח תיק = כל עסקה בגודל 10% מהתיק, בלי ריבית דריבית"],
-           "strategies": [{"key": k, "name": names[k][0], "desc": names[k][1], **stats(v, start_date)} for k, v in S.items()]}
+                     "תיק $10,000: עד 6 או 10 עסקאות במקביל, החזקות ביותר קודם, עם ריבית דריבית"],
+           "strategies": [{"key": k, "name": names[k][0], "desc": names[k][1], **stats(v, start_date), **PORT.get(k, {})} for k, v in S.items()]}
     with open("backtest_results.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
     print(json.dumps({s["key"]: {k: s.get(k) for k in ("trades", "win_rate", "expectancy", "portfolio_return")} for s in out["strategies"]}, ensure_ascii=False))
