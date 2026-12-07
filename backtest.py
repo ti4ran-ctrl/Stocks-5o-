@@ -6,7 +6,7 @@
 - איתות מחושב על סגירת יום t; ביצוע רק מיום t+1 ואילך (אין הצצה לעתיד במחירים).
 - נתונים פונדמנטליים (info) הם המצב של היום, כי אין היסטוריה חינמית שלהם. חדשות ו-SEC לא נכללים.
 - בנר יומי אחד שבו נגעו גם הסטופ וגם היעד - מניחים שהסטופ נפגע קודם (שמרני).
-- אין עמלות ואין החלקה (slippage). בפועל התוצאות יהיו מעט פחות טובות.
+- עמלה + החלקה: BT_COST אחוז מורד מכל עסקה (ברירת מחדל 0.2).
 """
 import os, json, math, time
 from datetime import datetime, timezone
@@ -21,6 +21,7 @@ YEARS = max(1, min(10, int(os.getenv("BT_YEARS", "3") or 3)))
 STEP = max(1, int(os.getenv("BT_STEP", "1") or 1))  # 1 = כל יום; 2 = כל יומיים (מהיר יותר)
 TARGET = sc.DEFAULT_PROFIT_TARGET_PCT
 WARM = 260
+COST = max(0.0, float(os.getenv("BT_COST", "0.2") or 0.2))  # עמלה + החלקה באחוזים לעסקה שלמה (קנייה+מכירה)
 UNIVERSE = (os.getenv("BT_UNIVERSE", "list") or "list").strip().lower()
 OUT_FILE = "backtest_results_sp500.json" if UNIVERSE == "sp500" else "backtest_results.json"
 
@@ -390,6 +391,9 @@ def main():
             S["breakout"] += strat_breakout(data, t, reg_ok)
         except Exception as ex:
             print(f"  skip {t}: {ex}")
+    for k in S:  # מורידים עמלה + החלקה מכל עסקה
+        for tr in S[k]:
+            tr["pct"] = round(tr["pct"] - COST, 3)
     names = {
         "current": ("המערכת הנוכחית (66 בדיקות)", "כמו הבוט לפני השינויים: פקודה ממתינה לשער, סטופ ויעד של המערכת"),
         "current_new": ("66 בדיקות + הכללים החדשים", "סינון שוק, כניסה רק אחרי היפוך, ביטול בפער, הפסקה אחרי הפסד"),
@@ -418,7 +422,8 @@ def main():
            "to": str(spy.index[-1].date()), "tickers": len(tks), "spy_return": round(spy_ret, 1), "spy_cagr": round(spy_cagr, 1), "spy_dd": round(spy_dd, 1),
            "universe": UNIVERSE, "buy_hold": BH,
            "runtime_sec": round(time.time() - t0),
-           "notes": ["איתות בסגירה, ביצוע מהיום הבא", "בלי עמלות והחלקה", "פונדמנטלים לפי המצב הנוכחי; חדשות ו-SEC לא נכללים",
+           "cost": COST,
+           "notes": ["איתות בסגירה, ביצוע מהיום הבא", f"עמלה + החלקה: {COST}% מכל עסקה" if COST else "בלי עמלות והחלקה", "פונדמנטלים לפי המצב הנוכחי; חדשות ו-SEC לא נכללים",
                      "תיק $10,000: עד 6 או 10 עסקאות במקביל, החזקות ביותר קודם, עם ריבית דריבית"],
            "strategies": [{"key": k, "name": names[k][0], "desc": names[k][1], **stats(v, start_date), **PORT.get(k, {})} for k, v in S.items() if v]}
     if UNIVERSE == "sp500":
