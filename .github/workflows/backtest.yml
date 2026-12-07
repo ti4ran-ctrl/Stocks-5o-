@@ -11,6 +11,10 @@ on:
         description: "מניות (ריק = כל הרשימה)"
         required: false
         default: ""
+      cost:
+        description: "עמלה + החלקה לעסקה באחוזים"
+        required: false
+        default: "0.2"
       universe:
         description: "list = הרשימה שלי, sp500 = כל S&P 500"
         required: false
@@ -37,6 +41,7 @@ jobs:
         env:
           BT_YEARS: ${{ github.event.inputs.years }}
           BT_TICKERS: ${{ github.event.inputs.tickers }}
+          BT_COST: ${{ github.event.inputs.cost }}
           BT_UNIVERSE: ${{ github.event.inputs.universe }}
         run: python backtest.py
       - name: Commit results
