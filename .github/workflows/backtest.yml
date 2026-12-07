@@ -11,6 +11,10 @@ on:
         description: "מניות (ריק = כל הרשימה)"
         required: false
         default: ""
+      universe:
+        description: "list = הרשימה שלי, sp500 = כל S&P 500"
+        required: false
+        default: "list"
 
 permissions:
   contents: write
@@ -28,17 +32,20 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install yfinance pandas numpy requests
+      - run: pip install yfinance pandas numpy requests lxml
       - name: Run backtest
         env:
           BT_YEARS: ${{ github.event.inputs.years }}
           BT_TICKERS: ${{ github.event.inputs.tickers }}
+          BT_UNIVERSE: ${{ github.event.inputs.universe }}
         run: python backtest.py
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add backtest_results.json
+          for f in backtest_results.json backtest_results_sp500.json; do
+            [ -f "$f" ] && git add "$f"
+          done
           if git diff --staged --quiet; then exit 0; fi
           git commit -m "chore: backtest results"
           for i in 1 2 3 4 5; do
