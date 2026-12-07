@@ -159,8 +159,8 @@ nav button.on::before{content:"";position:absolute;top:-1px;width:30px;height:3p
 <button class="btn" style="align-self:end" onclick="addWatch()">הוסף למעקב</button></div></div><div class="list" id="wl"></div></section>
 
 <section id="p-bt" class="hide"><div class="ph"><h2>בדיקת עבר</h2><p>איך כל אסטרטגיה הייתה מצליחה בשנים האחרונות, על נתוני אמת.</p></div>
-<div class="card"><div class="f"><div class="fld"><label>כמה שנים אחורה</label><select id="bty"><option>1</option><option>2</option><option selected>3</option><option>5</option></select></div>
-<div class="fld"><label>מניות (ריק = כל הרשימה)</label><input id="btt" dir="ltr" autocapitalize="characters" placeholder="AAPL, MSFT"></div>
+<div class="card"><div class="f"><div class="fld"><label>אילו מניות לבדוק</label><select id="btu" onchange="btSwitch()"><option value="list">הרשימה שלי (~70 מניות)</option><option value="sp500">כל S&amp;P 500 (~500 מניות, כ-20 דק')</option></select></div><div class="fld"><label>כמה שנים אחורה</label><select id="bty"><option>1</option><option>2</option><option>3</option><option selected>5</option></select></div>
+<div class="fld"><label>מניות ספציפיות (לא חובה)</label><input id="btt" dir="ltr" autocapitalize="characters" placeholder="AAPL, MSFT"></div>
 <button class="btn full" id="btRun" onclick="runBacktest()">הרץ בדיקת עבר</button></div><div class="hint" id="bts">הבדיקה רצה ב-GitHub ולוקחת כ-5 עד 15 דקות. אפשר לסגור את האפליקציה בינתיים.</div></div>
 <div id="btR"></div></section>
 <section id="p-set" class="hide"><div class="ph"><h2>הגדרות חיבור</h2><p>חיבור לריפו ב-GitHub כדי לשמור שינויים ולהפעיל סריקות.</p></div>
@@ -280,7 +280,8 @@ function rBt(){const r=btr||{},S=(r.strategies||[]).filter(x=>x.trades);
   if(!S.length){$("btR").innerHTML='<div class="empty">עוד לא הורצה בדיקת עבר. לחץ "הרץ בדיקת עבר".</div>';return}
   const best=[...S].filter(x=>x.trades>=30).sort((a,b)=>b.expectancy-a.expectancy)[0];
   const k=(l,v,c="")=>`<div class="k"><span>${l}</span><b class="${c}">${v}</b></div>`;
-  let h=`<div class="card"><div class="meta"><span>תקופה <b><bdi dir="ltr">${esc(r.from)} – ${esc(r.to)}</bdi></b></span><span><b>${r.tickers}</b> מניות</span><span>S&amp;P 500 באותה תקופה <b class="${r.spy_return>=0?"up":"dn"}">${PCT(r.spy_return)}</b>${r.spy_cagr!=null?` (${PCT(r.spy_cagr)} בשנה, ירידה מקס' ${PCT(r.spy_dd)})`:""}</span></div>
+  let h=`<div class="card"><div class="meta"><span>תקופה <b><bdi dir="ltr">${esc(r.from)} – ${esc(r.to)}</bdi></b></span><span><b>${r.tickers}</b> מניות</span><span>S&amp;P 500 באותה תקופה <b class="${r.spy_return>=0?"up":"dn"}">${PCT(r.spy_return)}</b>${r.spy_cagr!=null?` (${PCT(r.spy_cagr)} בשנה, ירידה מקס' ${PCT(r.spy_dd)})`:""}</span>${r.buy_hold&&r.buy_hold.ret!=null?`<span>קנה והחזק את אותן ${r.buy_hold.n} מניות <b class="${r.buy_hold.ret>=0?"up":"dn"}">${PCT(r.buy_hold.ret)}</b> (${PCT(r.buy_hold.cagr)} בשנה, ירידה מקס' ${PCT(r.buy_hold.dd)})</span>`:""}</div>
+  ${r.buy_hold&&r.buy_hold.ret!=null?'<div class="hint">המבחן ההוגן: שיטה טובה צריכה לנצח את "קנה והחזק את אותן מניות" בתשואה לשנה, או להגיע לתשואה דומה עם ירידות קטנות יותר.</div>':""}
   <div class="hint">${(r.notes||[]).map(esc).join(" · ")}</div></div>`;
   const bb=cfg.bot||{},slots=Math.min(+bb.max_positions||6,Math.floor(100/(+bb.per_trade_pct||16.7)+0.1)),pk=slots>=10?"p10":"p6";
   const pv=x=>x[pk]&&x[pk].final?x[pk]:null;
@@ -297,10 +298,12 @@ function rBt(){const r=btr||{},S=(r.strategies||[]).filter(x=>x.trades);
     <div class="od">${yrs}</div>
     <div class="meta"><span>הכי טובות: <b>${(x.best_tickers||[]).map(t=>N(t[0])).join(", ")}</b></span><span>הכי גרועות: <b>${(x.worst_tickers||[]).map(t=>N(t[0])).join(", ")}</b></span></div></article>`}
   $("btR").innerHTML=`<div class="hint" style="margin:0 2px 10px">עודכן <bdi dir="ltr">${esc(localStamp(r.updatedAt))}</bdi>. "רווח ממוצע לעסקה" מראה את איכות השיטה. "תיק $10,000" מראה כמה כסף באמת היה נצבר בתיק עם מספר מקומות מוגבל, כמו הבוט.</div><div class="list">${h}</div>`}
+function btFile(){return ($("btu")&&$("btu").value=="sp500")?"backtest_results_sp500.json":"backtest_results.json"}
+async function btSwitch(){$("btR").innerHTML='<div class="empty">טוען…</div>';btr=await rd(btFile(),{});rBt()}
 async function runBacktest(){const b=$("btRun");if(b.disabled)return;
-  try{await dispatch({years:$("bty").value,tickers:$("btt").value.trim()},"backtest.yml")}catch(e){return toast(e.message)}
+  try{await dispatch({years:$("bty").value,tickers:$("btt").value.trim(),universe:$("btu").value},"backtest.yml")}catch(e){return toast(e.message)}
   b.disabled=true;b.textContent="הבדיקה רצה…";const before=btr.updatedAt;
-  for(let i=0;i<90;i++){await new Promise(r=>setTimeout(r,20000));const x=await rd("backtest_results.json",null);if(x&&x.updatedAt&&x.updatedAt!=before){btr=x;rBt();toast("בדיקת העבר הסתיימה ✓");break}}
+  for(let i=0;i<200;i++){await new Promise(r=>setTimeout(r,20000));const x=await rd(btFile(),null);if(x&&x.updatedAt&&x.updatedAt!=before){btr=x;rBt();toast("בדיקת העבר הסתיימה ✓");break}}
   b.disabled=false;b.textContent="הרץ בדיקת עבר"}
 async function scanNow(){const b=$("scanNow");if(b.classList.contains("busy"))return;
   try{await dispatch()}catch(e){return toast(e.message)}
@@ -310,7 +313,7 @@ async function scanNow(){const b=$("scanNow");if(b.classList.contains("busy"))re
 async function loadAll(){
   $("st").textContent="טוען…";
   try{
-  [scan,bot,ms,mo,mscan,btr]=await Promise.all([rd("latest_scan.json",{results:[]}),rd("demo_portfolio.json",{}),rd("manual_state.json",{orders:{}}),rd("manual_orders.json",{capital:10000,orders:[]}),rd("manual_scan.json",{}),rd("backtest_results.json",{})]);
+  [scan,bot,ms,mo,mscan,btr]=await Promise.all([rd("latest_scan.json",{results:[]}),rd("demo_portfolio.json",{}),rd("manual_state.json",{orders:{}}),rd("manual_orders.json",{capital:10000,orders:[]}),rd("manual_scan.json",{}),rd(btFile(),{})]);
   const c=await rd("config.json",null);if(c)cfg={...cfg,...c};cfg.bot=cfg.bot||{};
   scan=scan||{};scan.results=Array.isArray(scan.results)?scan.results:[];bot=bot&&typeof bot=="object"?bot:{};ms=ms||{};ms.orders=ms.orders||{};mo=mo||{};mo.orders=Array.isArray(mo.orders)?mo.orders:[];mo.capital=mo.capital||10000;mscan=mscan||{};
   $("st").innerHTML=`סריקה אחרונה <bdi dir="ltr">${esc(localStamp(scan.updatedAt))}</bdi> · ${scan.results.length} מניות<br>נטען <bdi dir="ltr">${nowHM()}</bdi> · ${SRC}`;
