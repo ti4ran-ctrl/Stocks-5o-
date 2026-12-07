@@ -97,6 +97,7 @@ box-shadow:var(--sh),0 0 44px -12px rgba(34,211,238,.5)}
 .od{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px;font-size:.82rem}.od>div>span{color:var(--mut)}.od b{font-weight:700;color:var(--ink)}
 .pb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .pb>div{border:1px solid var(--line);border-radius:11px;padding:8px 10px;background:rgba(255,255,255,.035);box-shadow:0 1px 0 rgba(255,255,255,.05) inset}
+.pb em{display:block;font-style:normal;font-size:.66rem;color:var(--mut);margin-top:2px}
 .pb small{display:block;font-size:.7rem;color:var(--mut);font-weight:600}.pb b{display:block;font-size:1rem;margin-top:2px}
 .oa{display:flex;gap:8px;flex-wrap:wrap}.oa .btn{flex:1 1 90px}
 .dg{margin-top:12px;font-size:.86rem;line-height:1.85}.dg .ok{color:var(--up);font-weight:800}.dg .bad{color:var(--dn);font-weight:800}
@@ -279,19 +280,23 @@ function rBt(){const r=btr||{},S=(r.strategies||[]).filter(x=>x.trades);
   if(!S.length){$("btR").innerHTML='<div class="empty">עוד לא הורצה בדיקת עבר. לחץ "הרץ בדיקת עבר".</div>';return}
   const best=[...S].filter(x=>x.trades>=30).sort((a,b)=>b.expectancy-a.expectancy)[0];
   const k=(l,v,c="")=>`<div class="k"><span>${l}</span><b class="${c}">${v}</b></div>`;
-  let h=`<div class="card"><div class="meta"><span>תקופה <b><bdi dir="ltr">${esc(r.from)} – ${esc(r.to)}</bdi></b></span><span><b>${r.tickers}</b> מניות</span><span>S&amp;P 500 באותה תקופה <b class="${r.spy_return>=0?"up":"dn"}">${PCT(r.spy_return)}</b></span></div>
+  let h=`<div class="card"><div class="meta"><span>תקופה <b><bdi dir="ltr">${esc(r.from)} – ${esc(r.to)}</bdi></b></span><span><b>${r.tickers}</b> מניות</span><span>S&amp;P 500 באותה תקופה <b class="${r.spy_return>=0?"up":"dn"}">${PCT(r.spy_return)}</b>${r.spy_cagr!=null?` (${PCT(r.spy_cagr)} בשנה, ירידה מקס' ${PCT(r.spy_dd)})`:""}</span></div>
   <div class="hint">${(r.notes||[]).map(esc).join(" · ")}</div></div>`;
+  const bb=cfg.bot||{},slots=Math.min(+bb.max_positions||6,Math.floor(100/(+bb.per_trade_pct||16.7)+0.1)),pk=slots>=10?"p10":"p6";
+  const pv=x=>x[pk]&&x[pk].final?x[pk]:null;
   for(const x of [...S].sort((a,b)=>b.expectancy-a.expectancy)){
+    const P=pv(x),prow=(lab,p)=>p&&p.final?`<div><small>${lab}</small><b class="${p.ret>=0?"up":"dn"}">${PCT(p.ret)}</b><em>${USD(p.final)} · ${PCT(p.cagr)} בשנה · ירידה ${PCT(p.dd)}</em></div>`:"";
     const yrs=Object.entries(x.by_year||{}).map(([y,v])=>`<div><span>${y}</span> <b>${N(v.win_rate+"%")}</b> <span>· ממוצע</span> <b class="${v.avg>=0?"up":"dn"}">${PCT(v.avg)}</b></div>`).join("");
     h+=`<article class="sc"><div class="sc-h"><div><div class="tk" style="font-size:1.05rem">${esc(x.name)}</div><div class="pills">${best&&x.key==best.key?'<span class="pill ok">הכי טובה</span>':""}${x.trades<30?'<span class="pill wr">מעט עסקאות</span>':""}<span class="pill nt">${x.trades} עסקאות</span></div></div>
-    <div class="px"><div class="big ${x.portfolio_return>=0?"up":"dn"}">${PCT(x.portfolio_return)}</div><div class="chg" style="color:var(--mut)">רווח תיק</div></div></div>
+    <div class="px">${P?`<div class="big ${P.ret>=0?"up":"dn"}">${PCT(P.ret)}</div><div class="chg" style="color:var(--mut)">תיק $10,000 · ${slots} מקומות</div>`:`<div class="big">—</div><div class="chg" style="color:var(--mut)">הרץ שוב לחישוב תיק</div>`}</div></div>
     <p class="note">${esc(x.desc)}</p>
+    ${x.p6&&x.p6.final?`<div class="pb" style="grid-template-columns:1fr 1fr">${prow("תיק עם 6 מקומות (16.7% לעסקה)",x.p6)}${prow("תיק עם 10 מקומות (10% לעסקה)",x.p10)}</div>`:""}
     <div class="kpis" style="margin:0">${k("אחוז הצלחה",N(x.win_rate+"%"))}${k("רווח ממוצע לעסקה",PCT(x.expectancy),x.expectancy>=0?"up":"dn")}
     ${k("עסקה מרוויחה בממוצע",PCT(x.avg_win),"up")}${k("עסקה מפסידה בממוצע",PCT(x.avg_loss),"dn")}
-    ${k("יחס רווח/הפסד",x.profit_factor==null?"—":N(x.profit_factor))}${k("ירידה מקסימלית",PCT(x.max_drawdown),"dn")}</div>
+    ${k("יחס רווח/הפסד",x.profit_factor==null?"—":N(x.profit_factor))}${k("החזקה ממוצעת",N(x.avg_days)+" ימים")}</div>
     <div class="od">${yrs}</div>
-    <div class="meta"><span>הכי טובות: <b>${(x.best_tickers||[]).map(t=>N(t[0])).join(", ")}</b></span><span>הכי גרועות: <b>${(x.worst_tickers||[]).map(t=>N(t[0])).join(", ")}</b></span><span>החזקה ממוצעת <b>${N(x.avg_days)}</b> ימים</span></div></article>`}
-  $("btR").innerHTML=`<div class="hint" style="margin:0 2px 10px">עודכן <bdi dir="ltr">${esc(localStamp(r.updatedAt))}</bdi>. "רווח ממוצע לעסקה" הוא המדד החשוב ביותר: מעל 0 = האסטרטגיה הרוויחה לאורך זמן.</div><div class="list">${h}</div>`}
+    <div class="meta"><span>הכי טובות: <b>${(x.best_tickers||[]).map(t=>N(t[0])).join(", ")}</b></span><span>הכי גרועות: <b>${(x.worst_tickers||[]).map(t=>N(t[0])).join(", ")}</b></span></div></article>`}
+  $("btR").innerHTML=`<div class="hint" style="margin:0 2px 10px">עודכן <bdi dir="ltr">${esc(localStamp(r.updatedAt))}</bdi>. "רווח ממוצע לעסקה" מראה את איכות השיטה. "תיק $10,000" מראה כמה כסף באמת היה נצבר בתיק עם מספר מקומות מוגבל, כמו הבוט.</div><div class="list">${h}</div>`}
 async function runBacktest(){const b=$("btRun");if(b.disabled)return;
   try{await dispatch({years:$("bty").value,tickers:$("btt").value.trim()},"backtest.yml")}catch(e){return toast(e.message)}
   b.disabled=true;b.textContent="הבדיקה רצה…";const before=btr.updatedAt;
@@ -384,9 +389,21 @@ function kpis(s0,orders){const s={...s0};
 function lists(a){const g=s=>a.filter(o=>s.includes(o.status)),blk=(t,x,e)=>`<div class="sec"><span>${t}</span><span>${x.length}</span></div><div class="list">${x.length?x.map(ordRow).join(""):`<div class="empty">${e}</div>`}</div>`;
   return blk("פוזיציות פתוחות",g(["open"]),"אין פוזיציות פתוחות")+blk("ממתינות לשער כניסה",g(["pending"]),"אין פקודות ממתינות")+blk("נמכרו / סגורות",g(["closed","rejected"]).reverse(),"עדיין לא נסגרו עסקאות")}
 
+function cmpCard(){const b=cfg.bot||{},S=(btr.strategies||[]);if((b.strategy||"rsi2")!="rsi2")return "";
+  const f=b.rs_filter||"spy",key=f=="top30"?((b.gap_up_max??0.03)?"top30_gapup3":"rsi2_top30"):f=="spy"?"rsi2_rs":"rsi2";
+  const bt=S.find(x=>x.key==key)||S.find(x=>x.key=="rsi2_top30");
+  const tr=(bot.orders||[]).filter(o=>o.status=="closed"&&o.strategy=="rsi2"),n=tr.length;
+  const w=tr.filter(o=>o.pnl_pct>0).length,l=tr.filter(o=>o.pnl_pct<0).length,wr=w+l?w/(w+l)*100:0,avg=n?tr.reduce((a,o)=>a+o.pnl_pct,0)/n:0;
+  const row=(lab,live,exp,c="")=>`<div><small>${lab}</small><b class="${c}">${live}</b><em>בבדיקת העבר: ${exp}</em></div>`;
+  let v;if(!bt)v='<span class="pill nt">הרץ בדיקת עבר כדי להשוות</span>';
+  else if(n<20)v=`<span class="pill nt">מוקדם לשפוט · ${n} מתוך 20 עסקאות</span>`;
+  else{const ok=avg>0&&wr>=bt.win_rate-10;v=ok?'<span class="pill ok">בהתאם לציפיות</span>':'<span class="pill no">מתחת לציפיות</span>'}
+  return `<div class="card"><div class="oh" style="margin-bottom:10px"><b>בפועל מול בדיקת העבר</b>${v}</div>
+  <div class="pb">${row("עסקאות שנסגרו",N(n),bt?N(bt.trades)+" ב-"+(btr.years||"")+" שנים":"—")}${row("אחוז הצלחה",N(n?wr.toFixed(0)+"%":"—"),bt?N(bt.win_rate+"%"):"—",n?(bt&&wr>=bt.win_rate-10?"up":"dn"):"")}${row("רווח ממוצע לעסקה",n?PCT(avg):"—",bt?PCT(bt.expectancy):"—",n?(avg>=0?"up":"dn"):"")}</div>
+  <div class="hint">צריך לפחות 20 עסקאות סגורות כדי שההשוואה תהיה משמעותית. עם מעט עסקאות התוצאה תלויה בעיקר במזל.</div></div>`}
 function rBot(inp=true){const b=cfg.bot,s=bot.summary||{};if(inp){$("bc").value=bot.initial_capital||b.initial_capital||10000;$("bm").value=b.max_positions||6;$("bpt").value=b.per_trade_pct||16.7;$("bs").value=b.min_score||.65;$("bstr").value=b.strategy||"rsi2";$("brs").value=b.rs_filter||"spy";$("be").checked=b.enabled!==false}
   if(!bot.orders){$("botK").innerHTML='<div class="empty" style="grid-column:1/-1">הסורק עדיין לא רץ בפורמט החדש. היכנס ל-Actions בגיטהאב ולחץ Run workflow.</div>';$("botL").innerHTML="";return}
-  $("botK").innerHTML=kpis({initial_capital:bot.initial_capital,...s},bot.orders);const mk=bot.market;$("botL").innerHTML=(mk?`<div class="card" style="display:flex;gap:10px;align-items:center"><span class="pill ${mk.ok?"ok":"no"}">${mk.ok?"שוק בריא":"שוק חלש"}</span><span class="hint" style="margin:0">${esc(mk.text||"")}${mk.vix!=null?` · <bdi dir="ltr">VIX ${mk.vix}</bdi>`:""}</span></div>`:"")+lists(bot.orders)}
+  $("botK").innerHTML=kpis({initial_capital:bot.initial_capital,...s},bot.orders);const mk=bot.market;$("botL").innerHTML=cmpCard()+(mk?`<div class="card" style="display:flex;gap:10px;align-items:center"><span class="pill ${mk.ok?"ok":"no"}">${mk.ok?"שוק בריא":"שוק חלש"}</span><span class="hint" style="margin:0">${esc(mk.text||"")}${mk.vix!=null?` · <bdi dir="ltr">VIX ${mk.vix}</bdi>`:""}</span></div>`:"")+lists(bot.orders)}
 function saveBot(reset){const b=cfg.bot;b.initial_capital=Math.max(100,+$("bc").value||10000);b.max_positions=+$("bm").value||6;b.per_trade_pct=+$("bpt").value||16.7;b.min_score=+$("bs").value||.65;b.strategy=$("bstr").value;b.rs_filter=$("brs").value;b.enabled=$("be").checked;
   if(reset)b.reset_id=String(Date.now());commit("config.json",cfg)}
 async function resetBot(){if(await ask("איפוס תיק הבוט",{text:"כל העסקאות יימחקו והתיק יתחיל מחדש מההון שהוגדר.",ok:"אפס תיק",danger:true}))saveBot(true)}
