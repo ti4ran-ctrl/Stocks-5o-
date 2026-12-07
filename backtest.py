@@ -1,6 +1,6 @@
 """backtest.py - בודק היסטורי.
 מריץ כמה אסטרטגיות על נתוני עבר יומיים ושומר את התוצאות ב-backtest_results.json.
-שימוש: python backtest.py   (משתני סביבה: BT_YEARS=3, BT_TICKERS="AAPL,MSFT", BT_STEP=1)
+שימוש: python backtest.py   (משתני סביבה: BT_YEARS=3, BT_TICKERS="AAPL,MSFT", BT_STEP=1, BT_UNIVERSE=list|sp500)
 
 הנחות חשובות (כדי שהתוצאות יהיו הוגנות):
 - איתות מחושב על סגירת יום t; ביצוע רק מיום t+1 ואילך (אין הצצה לעתיד במחירים).
@@ -21,12 +21,35 @@ YEARS = max(1, min(10, int(os.getenv("BT_YEARS", "3") or 3)))
 STEP = max(1, int(os.getenv("BT_STEP", "1") or 1))  # 1 = כל יום; 2 = כל יומיים (מהיר יותר)
 TARGET = sc.DEFAULT_PROFIT_TARGET_PCT
 WARM = 260
+UNIVERSE = (os.getenv("BT_UNIVERSE", "list") or "list").strip().lower()
+OUT_FILE = "backtest_results_sp500.json" if UNIVERSE == "sp500" else "backtest_results.json"
+
+
+def sp500():
+    """רשימת מניות S&P 500 הנוכחית (שני מקורות, ליתר ביטחון)."""
+    import io, requests
+    srcs = ["https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+            "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"]
+    for u in srcs:
+        try:
+            r = requests.get(u, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+            r.raise_for_status()
+            df = pd.read_csv(io.StringIO(r.text)) if u.endswith(".csv") else pd.read_html(io.StringIO(r.text))[0]
+            tks = [str(t).strip().upper().replace(".", "-") for t in df["Symbol"].dropna()]
+            if len(tks) > 400:
+                print(f"S&P 500: {len(tks)} מניות", flush=True)
+                return list(dict.fromkeys(tks))
+        except Exception as ex:
+            print(f"[sp500] {u}: {ex}", flush=True)
+    raise SystemExit("לא הצלחתי להוריד את רשימת S&P 500")
 
 
 def tickers():
     raw = os.getenv("BT_TICKERS", "").strip()
     if raw:
         return [t.strip().upper() for t in raw.split(",") if t.strip()]
+    if UNIVERSE == "sp500":
+        return sp500()
     try:
         cfg = json.load(open("config.json", encoding="utf-8"))
         extra = [str(t).upper() for t in cfg.get("watchlist", [])]
@@ -36,17 +59,43 @@ def tickers():
 
 
 def download(tks):
-    df = yf.download(tks + ["SPY", "^VIX"], period=f"{YEARS + 1}y", interval="1d",
-                     auto_adjust=True, group_by="ticker", progress=False, threads=True)
+    allt = tks + ["SPY", "^VIX"]
     out = {}
-    for t in tks + ["SPY", "^VIX"]:
-        try:
-            d = df[t].dropna(subset=["Open", "High", "Low", "Close"]).copy()
-            if len(d) > WARM + 30:
-                out[t] = d
-        except Exception:
-            pass
+    for i in range(0, len(allt), 100):  # במנות של 100 - יציב יותר ברשימות גדולות
+        part = allt[i:i + 100]
+        for attempt in range(3):
+            try:
+                df = yf.download(part, period=f"{YEARS + 1}y", interval="1d",
+                                 auto_adjust=True, group_by="ticker", progress=False, threads=True)
+                break
+            except Exception as ex:
+                print(f"[download] {ex}", flush=True); time.sleep(10 * (attempt + 1)); df = None
+        if df is None:
+            continue
+        for t in part:
+            try:
+                d = (df[t] if len(part) > 1 else df).dropna(subset=["Open", "High", "Low", "Close"]).copy()
+                if len(d) > WARM + 30:
+                    out[t] = d
+            except Exception:
+                pass
     return out
+
+
+def buy_hold(data, tks, start_date):
+    """המבחן ההוגן: קונים את כל המניות של הבדיקה בסכום שווה ביום הראשון ומחזיקים עד הסוף."""
+    days = data["SPY"].index[data["SPY"].index >= pd.Timestamp(start_date)]
+    cols = {}
+    for t in tks:
+        c = data[t]["Close"].reindex(days).ffill()
+        if c.notna().iloc[0]:
+            cols[t] = c / c.iloc[0]
+    if not cols:
+        return {}
+    eq = pd.DataFrame(cols).mean(axis=1)
+    yrs = max(len(eq) / 252, 0.1)
+    return {"ret": round(float(eq.iloc[-1] - 1) * 100, 1), "cagr": round(float(eq.iloc[-1] ** (1 / yrs) - 1) * 100, 1),
+            "dd": round(float(((eq - eq.cummax()) / eq.cummax()).min() * 100), 1), "n": len(cols)}
 
 
 def rsi(c, n):
@@ -313,8 +362,9 @@ def main():
     tks = [t for t in tks if t in data]
     reg_ok, reg_trend, spy, vix = regime_series(data)
     start_date = str(spy.index[-1].date().replace(year=spy.index[-1].year - YEARS))
+    big = len(tks) > 150  # ברשימה גדולה מדלגים על 66 הבדיקות (איטי מאוד, וכבר יודעים שאין להן יתרון)
     infos = {}
-    for t in tks:
+    for t in ([] if big else tks):
         try:
             infos[t] = yf.Ticker(t).info or {}
         except Exception:
@@ -325,8 +375,9 @@ def main():
     for n, t in enumerate(tks, 1):
         print(f"[{n}/{len(tks)}] {t}", flush=True)
         try:
-            S["current"] += strat_66(data, t, infos[t], spy, vix, reg_ok, False)
-            S["current_new"] += strat_66(data, t, infos[t], spy, vix, reg_ok, True)
+            if not big:
+                S["current"] += strat_66(data, t, infos[t], spy, vix, reg_ok, False)
+                S["current_new"] += strat_66(data, t, infos[t], spy, vix, reg_ok, True)
             rg = reg_trend.reindex(data[t].index).fillna(False).astype(bool).values
             S["rsi2"] += strat_rsi2(data, t, ENR[t], None, "none")
             S["rsi2_regime"] += strat_rsi2(data, t, ENR[t], rg, "none")
@@ -356,6 +407,7 @@ def main():
     sp = spy[spy.index >= start_date]
     spy_dd = float(((sp - sp.cummax()) / sp.cummax()).min() * 100)
     spy_cagr = float((sp.iloc[-1] / sp.iloc[0]) ** (252 / max(len(sp), 1)) - 1) * 100
+    BH = buy_hold(data, tks, start_date)
     PORT = {}
     for k in S:
         try:
@@ -364,11 +416,14 @@ def main():
             print(f"[portfolio] {k}: {ex}"); PORT[k] = {}
     out = {"updatedAt": datetime.now(timezone.utc).strftime("%d/%m %H:%M UTC"), "years": YEARS, "from": start_date,
            "to": str(spy.index[-1].date()), "tickers": len(tks), "spy_return": round(spy_ret, 1), "spy_cagr": round(spy_cagr, 1), "spy_dd": round(spy_dd, 1),
+           "universe": UNIVERSE, "buy_hold": BH,
            "runtime_sec": round(time.time() - t0),
            "notes": ["איתות בסגירה, ביצוע מהיום הבא", "בלי עמלות והחלקה", "פונדמנטלים לפי המצב הנוכחי; חדשות ו-SEC לא נכללים",
                      "תיק $10,000: עד 6 או 10 עסקאות במקביל, החזקות ביותר קודם, עם ריבית דריבית"],
-           "strategies": [{"key": k, "name": names[k][0], "desc": names[k][1], **stats(v, start_date), **PORT.get(k, {})} for k, v in S.items()]}
-    with open("backtest_results.json", "w", encoding="utf-8") as f:
+           "strategies": [{"key": k, "name": names[k][0], "desc": names[k][1], **stats(v, start_date), **PORT.get(k, {})} for k, v in S.items() if v]}
+    if UNIVERSE == "sp500":
+        out["notes"].append("רשימת S&P 500 של היום: מניות שנפלו מהמדד בדרך לא נכללות, אז גם כאן יש הטיה קלה לטובה")
+    with open(OUT_FILE, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
     print(json.dumps({s["key"]: {k: s.get(k) for k in ("trades", "win_rate", "expectancy", "portfolio_return")} for s in out["strategies"]}, ensure_ascii=False))
 
