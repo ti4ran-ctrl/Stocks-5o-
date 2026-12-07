@@ -10,12 +10,13 @@ import rsi2lib as R2
 
 CFG, BOT, MORD, MST = "config.json", "demo_portfolio.json", "manual_orders.json", "manual_state.json"
 SCAN, MSCAN = "latest_scan.json", "manual_scan.json"
+SP500_FILE = "sp500.json"
 OK, BRK = "מאושר לכניסה", "המתן לפריצה בשער"
 DEF_BOT = {"enabled": True, "initial_capital": 10000, "reset_id": "", "max_positions": 6,
            "per_trade_pct": 16.7, "min_score": 0.65, "order_ttl_days": 3, "actions": [],
            "max_per_sector": 2, "market_filter": True, "confirm_entry": True,
            "strategy": "rsi2", "rs_filter": "spy", "rsi2_market_filter": False,
-           "gap_up_max": 0.03}
+           "gap_up_max": 0.03, "universe": "sp500"}
 EV, _B = [], {}
 
 
@@ -260,15 +261,24 @@ def completed_daily(tks):
     key = tuple(sorted(set(tks)))
     if key in _DAILY:
         return _DAILY[key]
-    try:
-        df = yf.download(tks + ["SPY"], period="2y", interval="1d", auto_adjust=True, group_by="ticker",
-                         progress=False, threads=True)
-    except Exception as ex:
-        print(f"[daily] {ex}"); return {}
+    allt = list(dict.fromkeys(tks + ["SPY"]))
+    frames = []
+    for i in range(0, len(allt), 100):  # במנות של 100 - יציב גם ל-500 מניות
+        part = allt[i:i + 100]
+        for attempt in range(3):
+            try:
+                frames.append((part, yf.download(part, period="2y", interval="1d", auto_adjust=True,
+                                                 group_by="ticker", progress=False, threads=True)))
+                break
+            except Exception as ex:
+                print(f"[daily] {ex}"); time.sleep(5 * (attempt + 1))
+    if not frames:
+        return {}
     now = pd.Timestamp.now(tz="America/New_York")
     last_ok = now.date() if (now.weekday() < 5 and now.hour >= 16) else (now - pd.Timedelta(days=1)).date()
     out = {}
-    for t in tks + ["SPY"]:
+    for part, df in frames:
+      for t in part:
         try:
             d = df[t] if isinstance(df.columns, pd.MultiIndex) else df
             d = d.dropna(subset=["Open", "High", "Low", "Close"])
@@ -283,8 +293,37 @@ def completed_daily(tks):
     return out
 
 
+def sp500_list():
+    """רשימת S&P 500 - נשמרת בקובץ ומתעדכנת פעם בשבוע. אם ההורדה נכשלת: הרשימה השמורה."""
+    saved = jload(SP500_FILE, {})
+    if saved.get("tickers") and time.time() - saved.get("ts", 0) < 7 * 86400:
+        return saved["tickers"]
+    import io, requests
+    srcs = ["https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+            "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"]
+    for u in srcs:
+        try:
+            r = requests.get(u, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+            r.raise_for_status()
+            df = pd.read_csv(io.StringIO(r.text)) if u.endswith(".csv") else pd.read_html(io.StringIO(r.text))[0]
+            tks = list(dict.fromkeys(str(t).strip().upper().replace(".", "-") for t in df["Symbol"].dropna()))
+            if len(tks) > 400:
+                jsave(SP500_FILE, {"ts": time.time(), "updatedAt": stamp(), "tickers": tks})
+                return tks
+        except Exception as ex:
+            print(f"[sp500] {u}: {ex}")
+    return saved.get("tickers") or []
+
+
 def universe(cfg):
-    return list(dict.fromkeys(sc.BASE_UNIVERSE + cfg["watchlist"] + sc.get_watchlist_tickers()))
+    base = sc.BASE_UNIVERSE
+    if cfg["bot"].get("universe", "sp500") == "sp500":
+        base = sp500_list() or sc.BASE_UNIVERSE
+    return list(dict.fromkeys(base + cfg["watchlist"] + sc.get_watchlist_tickers()))
+
+
+def _held():
+    return {o["ticker"] for o in jload(BOT, {}).get("orders", []) if o.get("status") in ("pending", "open")}
 
 
 def rsi2_scan(cfg, tickers=None):
@@ -310,6 +349,9 @@ def rsi2_scan(cfg, tickers=None):
             out.append(R2.snapshot(t, enr[t], data[t]["Close"], rk, mode, LIVE_PX.get(t)))
         except Exception as ex:
             print(f"[rsi2 scan] {t}: {ex}")
+    if not tickers and len(out) > 150:  # רשימה גדולה: שומרים רק מניות רלוונטיות (+ מעקב ומניות עם פוזיציה)
+        keep = set(cfg["watchlist"]) | set(sc.get_watchlist_tickers()) | _held()
+        out = [x for x in out if x["code"] in ("signal", "near", "wait") or x["ticker"] in keep]
     order = {"signal": 0, "near": 1, "wait": 2, "weak": 3, "trend": 4}
     out.sort(key=lambda x: (order.get(x["code"], 9), -(x["distPct"] if x["distPct"] is not None else -99)))
     return out
@@ -536,7 +578,8 @@ def main():
     prev_sig = {f"{x['ticker']}|{x['day']}" for x in old_scan.get("rsi2", []) if x.get("signal")}
     jsave(SCAN, {"updatedAt": stamp(), "targetPct": round(tp * 100, 1), "mode": "auto",
                  "scannedCount": len(results), "results": results, "rsi2": rs2,
-                 "rsFilter": cfg["bot"].get("rs_filter", "spy")})
+                 "rsFilter": cfg["bot"].get("rs_filter", "spy"), "universe": cfg["bot"].get("universe", "sp500"),
+                 "universeCount": len(universe(cfg))})
 
     import traceback
     for name, fn in (("bot", lambda: bot_step(cfg, ev, evaluated)), ("manual", lambda: manual_step(ev))):
