@@ -137,6 +137,7 @@ nav button.on::before{content:"";position:absolute;top:-1px;width:30px;height:3p
 <div class="fld"><label>% מההון לעסקה</label><input id="bpt" type="number" inputmode="decimal" step="0.1"></div>
 <div class="fld"><label>ציון מינימלי (לאסטרטגיה הישנה)</label><input id="bs" type="number" inputmode="decimal" step="0.01"></div>
 <div class="fld full"><label>אסטרטגיה</label><select id="bstr"><option value="rsi2">תיקון במגמה (RSI 2) — מומלץ לפי בדיקת העבר</option><option value="66">66 הבדיקות (הישנה)</option></select></div>
+<div class="fld full"><label>אילו מניות הבוט סורק</label><select id="buni"><option value="sp500">כל S&amp;P 500 (~500 מניות) — מומלץ</option><option value="list">הרשימה הקבועה (~70 מניות)</option></select></div>
 <div class="fld full"><label>סינון חוזק (לתיקון במגמה)</label><select id="brs"><option value="spy">רק מניות שחזקות מ-S&amp;P 500</option><option value="top30">רק 30% החזקות ברשימה</option><option value="none">בלי סינון</option></select></div>
 <label class="chk full"><input id="be" type="checkbox">הבוט פעיל</label>
 <div class="btns full"><button class="btn" onclick="saveBot(false)">שמור הגדרות</button><button class="btn danger" onclick="resetBot()">אפס תיק</button></div></div></div>
@@ -316,7 +317,7 @@ async function loadAll(){
   [scan,bot,ms,mo,mscan,btr]=await Promise.all([rd("latest_scan.json",{results:[]}),rd("demo_portfolio.json",{}),rd("manual_state.json",{orders:{}}),rd("manual_orders.json",{capital:10000,orders:[]}),rd("manual_scan.json",{}),rd(btFile(),{})]);
   const c=await rd("config.json",null);if(c)cfg={...cfg,...c};cfg.bot=cfg.bot||{};
   scan=scan||{};scan.results=Array.isArray(scan.results)?scan.results:[];bot=bot&&typeof bot=="object"?bot:{};ms=ms||{};ms.orders=ms.orders||{};mo=mo||{};mo.orders=Array.isArray(mo.orders)?mo.orders:[];mo.capital=mo.capital||10000;mscan=mscan||{};
-  $("st").innerHTML=`סריקה אחרונה <bdi dir="ltr">${esc(localStamp(scan.updatedAt))}</bdi> · ${scan.results.length} מניות<br>נטען <bdi dir="ltr">${nowHM()}</bdi> · ${SRC}`;
+  $("st").innerHTML=`סריקה אחרונה <bdi dir="ltr">${esc(localStamp(scan.updatedAt))}</bdi> · ${scan.universeCount||scan.results.length} מניות<br>נטען <bdi dir="ltr">${nowHM()}</bdi> · ${SRC}`;
   }catch(e){$("st").textContent="שגיאה בטעינת הנתונים: "+e.message;return}
   for(const f of [rScan,rBot,rMy,rWatch,rMan,rBt]){try{f()}catch(e){console.error(f.name,e);$("st").textContent+=" · תקלה ב-"+f.name}}subLive()}
 
@@ -404,10 +405,10 @@ function cmpCard(){const b=cfg.bot||{},S=(btr.strategies||[]);if((b.strategy||"r
   return `<div class="card"><div class="oh" style="margin-bottom:10px"><b>בפועל מול בדיקת העבר</b>${v}</div>
   <div class="pb">${row("עסקאות שנסגרו",N(n),bt?N(bt.trades)+" ב-"+(btr.years||"")+" שנים":"—")}${row("אחוז הצלחה",N(n?wr.toFixed(0)+"%":"—"),bt?N(bt.win_rate+"%"):"—",n?(bt&&wr>=bt.win_rate-10?"up":"dn"):"")}${row("רווח ממוצע לעסקה",n?PCT(avg):"—",bt?PCT(bt.expectancy):"—",n?(avg>=0?"up":"dn"):"")}</div>
   <div class="hint">צריך לפחות 20 עסקאות סגורות כדי שההשוואה תהיה משמעותית. עם מעט עסקאות התוצאה תלויה בעיקר במזל.</div></div>`}
-function rBot(inp=true){const b=cfg.bot,s=bot.summary||{};if(inp){$("bc").value=bot.initial_capital||b.initial_capital||10000;$("bm").value=b.max_positions||6;$("bpt").value=b.per_trade_pct||16.7;$("bs").value=b.min_score||.65;$("bstr").value=b.strategy||"rsi2";$("brs").value=b.rs_filter||"spy";$("be").checked=b.enabled!==false}
+function rBot(inp=true){const b=cfg.bot,s=bot.summary||{};if(inp){$("bc").value=bot.initial_capital||b.initial_capital||10000;$("bm").value=b.max_positions||6;$("bpt").value=b.per_trade_pct||16.7;$("bs").value=b.min_score||.65;$("bstr").value=b.strategy||"rsi2";$("brs").value=b.rs_filter||"spy";$("buni").value=b.universe||"sp500";$("be").checked=b.enabled!==false}
   if(!bot.orders){$("botK").innerHTML='<div class="empty" style="grid-column:1/-1">הסורק עדיין לא רץ בפורמט החדש. היכנס ל-Actions בגיטהאב ולחץ Run workflow.</div>';$("botL").innerHTML="";return}
   $("botK").innerHTML=kpis({initial_capital:bot.initial_capital,...s},bot.orders);const mk=bot.market;$("botL").innerHTML=cmpCard()+(mk?`<div class="card" style="display:flex;gap:10px;align-items:center"><span class="pill ${mk.ok?"ok":"no"}">${mk.ok?"שוק בריא":"שוק חלש"}</span><span class="hint" style="margin:0">${esc(mk.text||"")}${mk.vix!=null?` · <bdi dir="ltr">VIX ${mk.vix}</bdi>`:""}</span></div>`:"")+lists(bot.orders)}
-function saveBot(reset){const b=cfg.bot;b.initial_capital=Math.max(100,+$("bc").value||10000);b.max_positions=+$("bm").value||6;b.per_trade_pct=+$("bpt").value||16.7;b.min_score=+$("bs").value||.65;b.strategy=$("bstr").value;b.rs_filter=$("brs").value;b.enabled=$("be").checked;
+function saveBot(reset){const b=cfg.bot;b.initial_capital=Math.max(100,+$("bc").value||10000);b.max_positions=+$("bm").value||6;b.per_trade_pct=+$("bpt").value||16.7;b.min_score=+$("bs").value||.65;b.strategy=$("bstr").value;b.rs_filter=$("brs").value;b.universe=$("buni").value;b.enabled=$("be").checked;
   if(reset)b.reset_id=String(Date.now());commit("config.json",cfg)}
 async function resetBot(){if(await ask("איפוס תיק הבוט",{text:"כל העסקאות יימחקו והתיק יתחיל מחדש מההון שהוגדר.",ok:"אפס תיק",danger:true}))saveBot(true)}
 async function botRemove(t){if(!await ask("הסרת "+t,{text:"פוזיציה פתוחה תיסגר במחיר השוק בהרצה הבאה.",ok:"הסר",danger:true}))return;cfg.bot.actions=(cfg.bot.actions||[]).slice(-50);cfg.bot.actions.push({id:String(Date.now()),type:"close",ticker:t});commit("config.json",cfg,"הבקשה נשלחה. המניה תיסגר בהרצה הבאה")}
