@@ -279,14 +279,16 @@ function renderLive(){if(document.hidden)return;for(const f of [rScan,rMan,()=>r
 document.addEventListener("visibilitychange",()=>{if(!document.hidden){if(L.fh_key&&(!ws||ws.readyState>1))startLive();loadAll()}});
 function rBt(){const r=btr||{},S=(r.strategies||[]).filter(x=>x.trades);
   if(!S.length){$("btR").innerHTML='<div class="empty">עוד לא הורצה בדיקת עבר. לחץ "הרץ בדיקת עבר".</div>';return}
-  const best=[...S].filter(x=>x.trades>=30).sort((a,b)=>b.expectancy-a.expectancy)[0];
+  const bb0=cfg.bot||{},sl0=Math.min(+bb0.max_positions||6,Math.floor(100/(+bb0.per_trade_pct||16.7)+0.1)),pk0=sl0>=10?"p10":"p6";
+  const score=x=>x[pk0]&&x[pk0].cagr!=null?x[pk0].cagr:x.expectancy-999;
+  const best=[...S].filter(x=>x.trades>=30).sort((a,b)=>score(b)-score(a))[0];
   const k=(l,v,c="")=>`<div class="k"><span>${l}</span><b class="${c}">${v}</b></div>`;
   let h=`<div class="card"><div class="meta"><span>תקופה <b><bdi dir="ltr">${esc(r.from)} – ${esc(r.to)}</bdi></b></span><span><b>${r.tickers}</b> מניות</span><span>עמלה + החלקה <b>${r.cost!=null?r.cost+"%":"0%"}</b> לעסקה</span><span>S&amp;P 500 באותה תקופה <b class="${r.spy_return>=0?"up":"dn"}">${PCT(r.spy_return)}</b>${r.spy_cagr!=null?` (${PCT(r.spy_cagr)} בשנה, ירידה מקס' ${PCT(r.spy_dd)})`:""}</span>${r.buy_hold&&r.buy_hold.ret!=null?`<span>קנה והחזק את אותן ${r.buy_hold.n} מניות <b class="${r.buy_hold.ret>=0?"up":"dn"}">${PCT(r.buy_hold.ret)}</b> (${PCT(r.buy_hold.cagr)} בשנה, ירידה מקס' ${PCT(r.buy_hold.dd)})</span>`:""}</div>
   ${r.buy_hold&&r.buy_hold.ret!=null?'<div class="hint">המבחן ההוגן: שיטה טובה צריכה לנצח את "קנה והחזק את אותן מניות" בתשואה לשנה, או להגיע לתשואה דומה עם ירידות קטנות יותר.</div>':""}
   <div class="hint">${(r.notes||[]).map(esc).join(" · ")}</div></div>`;
   const bb=cfg.bot||{},slots=Math.min(+bb.max_positions||6,Math.floor(100/(+bb.per_trade_pct||16.7)+0.1)),pk=slots>=10?"p10":"p6";
   const pv=x=>x[pk]&&x[pk].final?x[pk]:null;
-  for(const x of [...S].sort((a,b)=>b.expectancy-a.expectancy)){
+  for(const x of [...S].sort((a,b)=>score(b)-score(a))){
     const P=pv(x),prow=(lab,p)=>p&&p.final?`<div><small>${lab}</small><b class="${p.ret>=0?"up":"dn"}">${PCT(p.ret)}</b><em>${USD(p.final)} · ${PCT(p.cagr)} בשנה · ירידה ${PCT(p.dd)}</em></div>`:"";
     const yrs=Object.entries(x.by_year||{}).map(([y,v])=>`<div><span>${y}</span> <b>${N(v.win_rate+"%")}</b> <span>· ממוצע</span> <b class="${v.avg>=0?"up":"dn"}">${PCT(v.avg)}</b></div>`).join("");
     h+=`<article class="sc"><div class="sc-h"><div><div class="tk" style="font-size:1.05rem">${esc(x.name)}</div><div class="pills">${best&&x.key==best.key?'<span class="pill ok">הכי טובה</span>':""}${x.trades<30?'<span class="pill wr">מעט עסקאות</span>':""}<span class="pill nt">${x.trades} עסקאות</span></div></div>
@@ -298,7 +300,7 @@ function rBt(){const r=btr||{},S=(r.strategies||[]).filter(x=>x.trades);
     ${k("יחס רווח/הפסד",x.profit_factor==null?"—":N(x.profit_factor))}${k("החזקה ממוצעת",N(x.avg_days)+" ימים")}</div>
     <div class="od">${yrs}</div>
     <div class="meta"><span>הכי טובות: <b>${(x.best_tickers||[]).map(t=>N(t[0])).join(", ")}</b></span><span>הכי גרועות: <b>${(x.worst_tickers||[]).map(t=>N(t[0])).join(", ")}</b></span></div></article>`}
-  $("btR").innerHTML=`<div class="hint" style="margin:0 2px 10px">עודכן <bdi dir="ltr">${esc(localStamp(r.updatedAt))}</bdi>. "רווח ממוצע לעסקה" מראה את איכות השיטה. "תיק $10,000" מראה כמה כסף באמת היה נצבר בתיק עם מספר מקומות מוגבל, כמו הבוט.</div><div class="list">${h}</div>`}
+  $("btR").innerHTML=`<div class="hint" style="margin:0 2px 10px">עודכן <bdi dir="ltr">${esc(localStamp(r.updatedAt))}</bdi>. השיטות מסודרות לפי התשואה השנתית של תיק $10,000 בהגדרות הבוט שלך. במומנטום כל "עסקה" היא חודש החזקה, לכן הרווח הממוצע לעסקה שם גבוה יותר ואין להשוות אותו לשיטות האחרות.</div><div class="list">${h}</div>`}
 function btFile(){return ($("btu")&&$("btu").value=="sp500")?"backtest_results_sp500.json":"backtest_results.json"}
 async function btSwitch(){$("btR").innerHTML='<div class="empty">טוען…</div>';btr=await rd(btFile(),{});rBt()}
 async function runBacktest(){const b=$("btRun");if(b.disabled)return;
