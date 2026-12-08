@@ -59,8 +59,11 @@ def tickers():
     return list(dict.fromkeys(sc.BASE_UNIVERSE + extra))
 
 
+EXTRA = ["EFA", "AGG", "BIL"]  # מניות העולם, אג"ח, מזומן (למומנטום כפול)
+
+
 def download(tks):
-    allt = tks + ["SPY", "^VIX"]
+    allt = tks + ["SPY", "^VIX"] + EXTRA
     out = {}
     for i in range(0, len(allt), 100):  # במנות של 100 - יציב יותר ברשימות גדולות
         part = allt[i:i + 100]
@@ -277,7 +280,84 @@ def strat_breakout(data, tk, reg_ok):
     return trades
 
 
-def portfolio_sim(trades, data, start_date, slots, frac, capital=10000.0):
+def _monthly(idx):
+    return [k for k in range(WARM, len(idx)) if idx[k].month != idx[k - 1].month]
+
+
+def strat_momentum(data, tks, top=10, trend=False):
+    """מומנטום חודשי (כמו קרנות מומנטום): בתחילת כל חודש קונים את `top` המניות שעלו הכי הרבה
+    ב-12 החודשים האחרונים (בלי החודש האחרון), ומחזיקים עד תחילת החודש הבא.
+    trend=True: כש-S&P 500 מתחת לממוצע 200 - יושבים במזומן באותו חודש."""
+    spy = data["SPY"]
+    idx = spy.index
+    C = pd.DataFrame({t: data[t]["Close"] for t in tks}).reindex(idx)
+    O = pd.DataFrame({t: data[t]["Open"] for t in tks}).reindex(idx)
+    mom = C.shift(21) / C.shift(252) - 1
+    sc_, sma = spy["Close"].values, spy["Close"].rolling(200).mean().values
+    reb = _monthly(idx)
+    sel = []
+    for a in reb:
+        s_ = a - 1
+        if trend and sc_[s_] < sma[s_]:
+            sel.append({}); continue
+        m = mom.iloc[s_].dropna()
+        m = m[O.iloc[a].reindex(m.index).notna()]
+        sel.append(m.nlargest(top).to_dict())
+    trades = []
+    for n, a in enumerate(reb):
+        b = reb[n + 1] if n + 1 < len(reb) else len(idx) - 1
+        if b <= a:
+            continue
+        prev = sel[n - 1] if n else {}
+        nxt = sel[n + 1] if n + 1 < len(sel) else {}
+        for t, mv in sel[n].items():
+            pi, po = O[t].iloc[a], O[t].iloc[b]
+            if np.isnan(pi) or np.isnan(po) or pi <= 0:
+                continue
+            tr = trade(t, idx[a], pi, idx[b], po, "החלפה חודשית", b - a)
+            tr["prio"] = float(mv)
+            tr["cf"] = 0.5 * (t not in prev) + 0.5 * (t not in nxt)  # עמלה רק כשבאמת קונים/מוכרים
+            trades.append(tr)
+    return trades
+
+
+def strat_dual(data):
+    """מומנטום כפול (Antonacci): כל חודש - מניות ארה"ב (SPY) או מניות העולם (EFA), מה שעלה יותר ב-12 חודשים.
+    אם שניהם עלו פחות ממזומן (BIL) - עוברים לאג"ח (AGG). כל התיק בנכס אחד."""
+    if any(x not in data for x in ("EFA", "AGG", "BIL")):
+        return []
+    idx = data["SPY"].index
+    C = {t: data[t]["Close"].reindex(idx).ffill().values for t in ("SPY", "EFA", "AGG", "BIL")}
+    O = {t: data[t]["Open"].reindex(idx).ffill().values for t in ("SPY", "EFA", "AGG", "BIL")}
+    reb = _monthly(idx)
+    pick = []
+    for a in reb:
+        s_ = a - 1
+        r = {t: C[t][s_] / C[t][s_ - 252] - 1 for t in ("SPY", "EFA", "BIL")}
+        best = "SPY" if r["SPY"] >= r["EFA"] else "EFA"
+        pick.append(best if r[best] > r["BIL"] else "AGG")
+    trades = []
+    for n, a in enumerate(reb):
+        b = reb[n + 1] if n + 1 < len(reb) else len(idx) - 1
+        if b <= a:
+            continue
+        t = pick[n]
+        tr = trade(t, idx[a], O[t][a], idx[b], O[t][b], "החלפה חודשית", b - a)
+        tr["prio"] = 1.0
+        tr["cf"] = 0.5 * (n == 0 or pick[n - 1] != t) + 0.5 * (n + 1 >= len(pick) or pick[n + 1] != t)
+        trades.append(tr)
+    return trades
+
+
+def curve_stats(eq, capital, days):
+    yrs = max(days / 252, 0.1)
+    peak = np.maximum.accumulate(eq)
+    return {"final": round(float(eq[-1]), 0), "ret": round(float(eq[-1] / capital - 1) * 100, 1),
+            "cagr": round(float((eq[-1] / capital) ** (1 / yrs) - 1) * 100, 1),
+            "dd": round(float(((eq - peak) / peak).min() * 100), 1)}
+
+
+def portfolio_sim(trades, data, start_date, slots, frac, capital=10000.0, curve=False):
     """תיק אמיתי: $10,000, עד `slots` עסקאות במקביל, כל עסקה = `frac` מהשווי הנוכחי (ריבית דריבית).
     כשיש יותר איתותים ממקומות פנויים - נבחרות החזקות ביותר, בדיוק כמו בבוט."""
     days = data["SPY"].index[data["SPY"].index >= pd.Timestamp(start_date)]
@@ -311,6 +391,8 @@ def portfolio_sim(trades, data, start_date, slots, frac, capital=10000.0):
             held.add(t["ticker"])
         eq_curve.append(mtm())
     eq = np.array(eq_curve)
+    if curve:
+        return eq, taken
     peak = np.maximum.accumulate(eq)
     yrs = max(len(days) / 252, 0.1)
     p = np.array([t["pct"] for t in taken]) if taken else np.array([0.0])
@@ -391,9 +473,15 @@ def main():
             S["breakout"] += strat_breakout(data, t, reg_ok)
         except Exception as ex:
             print(f"  skip {t}: {ex}")
-    for k in S:  # מורידים עמלה + החלקה מכל עסקה
+    try:
+        S["mom10"] = strat_momentum(data, tks, 10)
+        S["mom10_trend"] = strat_momentum(data, tks, 10, trend=True)
+        S["dual"] = strat_dual(data)
+    except Exception as ex:
+        print(f"[momentum] {ex}")
+    for k in S:  # מורידים עמלה + החלקה מכל עסקה (במומנטום: רק כשבאמת קונים/מוכרים)
         for tr in S[k]:
-            tr["pct"] = round(tr["pct"] - COST, 3)
+            tr["pct"] = round(tr["pct"] - COST * tr.get("cf", 1), 3)
     names = {
         "current": ("המערכת הנוכחית (66 בדיקות)", "כמו הבוט לפני השינויים: פקודה ממתינה לשער, סטופ ויעד של המערכת"),
         "current_new": ("66 בדיקות + הכללים החדשים", "סינון שוק, כניסה רק אחרי היפוך, ביטול בפער, הפסקה אחרי הפסד"),
@@ -405,6 +493,10 @@ def main():
         "top30_gap_band": ("30% החזקות + בלי פערים חריגים", "לא קונים אם הפתיחה גבוהה ביותר מ-3% או נמוכה ביותר מ-5% מהאיתות"),
         "top30_buyclose": ("30% החזקות + קנייה בסגירה", "קונים ברבע השעה האחרונה של יום האיתות במקום בפתיחה של מחר. מוכרים בפתיחה כרגיל"),
         "top30_close_close": ("30% החזקות + קנייה ומכירה בסגירה", "קונים בסגירה של יום האיתות, ומוכרים בסגירה של יום ההתאוששות (לא מחכים לבוקר)"),
+        "mom10": ("מומנטום חודשי (10 החזקות)", "כמו קרנות מומנטום: בתחילת כל חודש מחזיקים את 10 המניות שעלו הכי הרבה בשנה האחרונה"),
+        "mom10_trend": ("מומנטום חודשי + מסנן מגמה", "כמו הקודם, אבל כש-S&P 500 מתחת לממוצע 200 יושבים במזומן"),
+        "dual": ("מומנטום כפול (Antonacci)", "כל התיק בנכס אחד: מניות ארה\"ב או מניות העולם (החזק מביניהם), או אג\"ח כששניהם חלשים. החלפה פעם בחודש"),
+        "combo": ("שילוב: חצי מומנטום + חצי הבוט", "חצי מהתיק במומנטום חודשי וחצי בשיטת הבוט (30% החזקות + בלי פער למעלה)"),
         "breakout": ("פריצה עם נפח", "סגירה מעל שיא 20 יום בנפח גבוה, סטופ 2 ATR נגרר, יעד 4 ATR"),
     }
     spy_ret = float(spy.iloc[-1] / spy[spy.index >= start_date].iloc[0] - 1) * 100
@@ -415,9 +507,25 @@ def main():
     PORT = {}
     for k in S:
         try:
-            PORT[k] = {"p6": portfolio_sim(S[k], data, start_date, 6, 1 / 6), "p10": portfolio_sim(S[k], data, start_date, 10, 0.10)}
+            if k == "dual":  # כל התיק בנכס אחד
+                one = portfolio_sim(S[k], data, start_date, 1, 1.0)
+                PORT[k] = {"p6": one, "p10": one}
+            else:
+                PORT[k] = {"p6": portfolio_sim(S[k], data, start_date, 6, 1 / 6), "p10": portfolio_sim(S[k], data, start_date, 10, 0.10)}
         except Exception as ex:
             print(f"[portfolio] {k}: {ex}"); PORT[k] = {}
+    try:  # שילוב: $5,000 במומנטום + $5,000 בשיטת הבוט, מחושב כתיק אחד
+        if S.get("mom10") and S.get("top30_gapup3"):
+            nd = int((data["SPY"].index >= pd.Timestamp(start_date)).sum())
+            out_c = {}
+            for key, sl_b in (("p6", 6), ("p10", 5)):
+                e1, _ = portfolio_sim(S["mom10"], data, start_date, 5, 0.2, 5000.0, curve=True)
+                e2, _ = portfolio_sim(S["top30_gapup3"], data, start_date, sl_b, 1 / sl_b, 5000.0, curve=True)
+                out_c[key] = curve_stats(e1 + e2, 10000.0, nd)
+            S["combo"] = S["mom10"] + S["top30_gapup3"]
+            PORT["combo"] = out_c
+    except Exception as ex:
+        print(f"[combo] {ex}")
     out = {"updatedAt": datetime.now(timezone.utc).strftime("%d/%m %H:%M UTC"), "years": YEARS, "from": start_date,
            "to": str(spy.index[-1].date()), "tickers": len(tks), "spy_return": round(spy_ret, 1), "spy_cagr": round(spy_cagr, 1), "spy_dd": round(spy_dd, 1),
            "universe": UNIVERSE, "buy_hold": BH,
