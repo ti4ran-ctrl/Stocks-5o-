@@ -21,14 +21,14 @@
       "rsi2": 5.3,
       "rs": 28.0,
       "gap_up_max": 0.03,
-      "last_price": 35.01,
+      "last_price": 34.85,
       "fill": 35.09,
       "shares": 47.5919,
       "opened_at": "07/12 20:37 UTC",
       "opened_ts": 1796675700.0,
-      "last_ts": 1796931000.0,
-      "unrealized_dollar": -3.57,
-      "unrealized_pct": -0.21
+      "last_ts": 1796931900.0,
+      "unrealized_dollar": -11.18,
+      "unrealized_pct": -0.67
     },
     {
       "id": 5,
@@ -50,14 +50,14 @@
       "rsi2": 5.3,
       "rs": 25.5,
       "gap_up_max": 0.03,
-      "last_price": 232.54,
+      "last_price": 232.81,
       "fill": 238.71,
       "shares": 6.9959,
       "opened_at": "08/12 14:31 UTC",
       "opened_ts": 1796740200.0,
-      "last_ts": 1796931000.0,
-      "unrealized_dollar": -43.16,
-      "unrealized_pct": -2.58
+      "last_ts": 1796931900.0,
+      "unrealized_dollar": -41.29,
+      "unrealized_pct": -2.47
     },
     {
       "id": 6,
@@ -79,14 +79,14 @@
       "rsi2": 6.2,
       "rs": 20.7,
       "gap_up_max": 0.03,
-      "last_price": 92.45,
+      "last_price": 92.51,
       "fill": 99.03,
       "shares": 16.6616,
       "opened_at": "08/12 14:31 UTC",
       "opened_ts": 1796740200.0,
-      "last_ts": 1796931000.0,
-      "unrealized_dollar": -109.63,
-      "unrealized_pct": -6.64
+      "last_ts": 1796931900.0,
+      "unrealized_dollar": -108.63,
+      "unrealized_pct": -6.58
     },
     {
       "id": 8,
@@ -108,14 +108,14 @@
       "rsi2": 6.7,
       "rs": 45.9,
       "gap_up_max": 0.03,
-      "last_price": 183.52,
+      "last_price": 183.23,
       "fill": 188.46,
       "shares": 8.8613,
       "opened_at": "09/12 14:47 UTC",
       "opened_ts": 1796826900.0,
-      "last_ts": 1796930700.0,
-      "unrealized_dollar": -43.77,
-      "unrealized_pct": -2.62
+      "last_ts": 1796931600.0,
+      "unrealized_dollar": -46.39,
+      "unrealized_pct": -2.78
     },
     {
       "id": 9,
@@ -137,26 +137,26 @@
       "rsi2": 7.4,
       "rs": 49.4,
       "gap_up_max": 0.03,
-      "last_price": 147.85,
+      "last_price": 147.74,
       "fill": 149.98,
       "shares": 11.1352,
       "opened_at": "10/12 14:46 UTC",
       "opened_ts": 1796913300.0,
-      "last_ts": 1796931000.0,
-      "unrealized_dollar": -23.77,
-      "unrealized_pct": -1.42
+      "last_ts": 1796931900.0,
+      "unrealized_dollar": -24.94,
+      "unrealized_pct": -1.49
     },
     {
       "id": 10,
       "owner": "בוט",
       "ticker": "GPN",
-      "status": "pending",
+      "status": "open",
       "type": "mkt",
       "strategy": "rsi2",
       "side": "market",
       "entry": 92.43,
       "target": null,
-      "stop": 0,
+      "stop": 75.04,
       "atr_stop": 11.77,
       "amount": 1600.43,
       "created_ts": 1796931101.5714827,
@@ -166,7 +166,14 @@
       "rsi2": 5.5,
       "rs": 48.5,
       "gap_up_max": 0.03,
-      "last_price": 86.76
+      "last_price": 86.86,
+      "fill": 86.81,
+      "shares": 18.4371,
+      "opened_at": "10/12 19:46 UTC",
+      "opened_ts": 1796931300.0,
+      "last_ts": 1796931900.0,
+      "unrealized_dollar": 0.92,
+      "unrealized_pct": 0.06
     },
     {
       "id": 7,
@@ -324,10 +331,10 @@
   "reset_id": "1796585583504",
   "market": {
     "ok": false,
-    "spy": 707.55,
-    "sma50": 750.17,
+    "spy": 706.52,
+    "sma50": 750.15,
     "sma200": 733.15,
-    "vix": 26.0,
+    "vix": 25.3,
     "text": "שוק חלש — לפי בדיקת העבר זה לא עוצר את אסטרטגיית התיקון במגמה"
   },
   "rsi2_done": [
@@ -346,14 +353,14 @@
     "initial_capital": 10000.0,
     "cash": 0.0,
     "realized_pnl": -69.57,
-    "unrealized_pnl": -223.9,
-    "total_equity": 9706.53,
-    "total_pnl": -293.47,
-    "total_pnl_pct": -2.93,
+    "unrealized_pnl": -231.51,
+    "total_equity": 9698.92,
+    "total_pnl": -301.08,
+    "total_pnl_pct": -3.01,
     "win_rate": 75.0,
-    "open_count": 5,
-    "pending_count": 1,
+    "open_count": 6,
+    "pending_count": 0,
     "closed_count": 4,
-    "updated_at": "10/12 19:31 UTC"
+    "updated_at": "10/12 19:46 UTC"
   }
 }
