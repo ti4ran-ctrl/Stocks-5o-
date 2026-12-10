@@ -21,14 +21,14 @@
       "rsi2": 5.3,
       "rs": 28.0,
       "gap_up_max": 0.03,
-      "last_price": 34.49,
+      "last_price": 34.71,
       "fill": 35.09,
       "shares": 47.5919,
       "opened_at": "07/12 20:37 UTC",
       "opened_ts": 1796675700.0,
-      "last_ts": 1796913000.0,
-      "unrealized_dollar": -28.56,
-      "unrealized_pct": -1.71
+      "last_ts": 1796913900.0,
+      "unrealized_dollar": -18.08,
+      "unrealized_pct": -1.08
     },
     {
       "id": 5,
@@ -50,14 +50,14 @@
       "rsi2": 5.3,
       "rs": 25.5,
       "gap_up_max": 0.03,
-      "last_price": 233.85,
+      "last_price": 231.58,
       "fill": 238.71,
       "shares": 6.9959,
       "opened_at": "08/12 14:31 UTC",
       "opened_ts": 1796740200.0,
-      "last_ts": 1796913000.0,
-      "unrealized_dollar": -33.97,
-      "unrealized_pct": -2.03
+      "last_ts": 1796913900.0,
+      "unrealized_dollar": -49.88,
+      "unrealized_pct": -2.99
     },
     {
       "id": 6,
@@ -79,14 +79,14 @@
       "rsi2": 6.2,
       "rs": 20.7,
       "gap_up_max": 0.03,
-      "last_price": 97.74,
+      "last_price": 98.44,
       "fill": 99.03,
       "shares": 16.6616,
       "opened_at": "08/12 14:31 UTC",
       "opened_ts": 1796740200.0,
-      "last_ts": 1796913000.0,
-      "unrealized_dollar": -21.54,
-      "unrealized_pct": -1.31
+      "last_ts": 1796913900.0,
+      "unrealized_dollar": -9.83,
+      "unrealized_pct": -0.6
     },
     {
       "id": 7,
@@ -108,14 +108,14 @@
       "rsi2": 3.3,
       "rs": 18.3,
       "gap_up_max": 0.03,
-      "last_price": 115.73,
+      "last_price": 116.33,
       "fill": 117.89,
       "shares": 14.1657,
       "opened_at": "08/12 14:46 UTC",
       "opened_ts": 1796740500.0,
-      "last_ts": 1796913000.0,
-      "unrealized_dollar": -30.6,
-      "unrealized_pct": -1.83
+      "last_ts": 1796913900.0,
+      "unrealized_dollar": -22.1,
+      "unrealized_pct": -1.32
     },
     {
       "id": 8,
@@ -137,26 +137,26 @@
       "rsi2": 6.7,
       "rs": 45.9,
       "gap_up_max": 0.03,
-      "last_price": 186.99,
+      "last_price": 185.66,
       "fill": 188.46,
       "shares": 8.8613,
       "opened_at": "09/12 14:47 UTC",
       "opened_ts": 1796826900.0,
-      "last_ts": 1796913000.0,
-      "unrealized_dollar": -12.98,
-      "unrealized_pct": -0.78
+      "last_ts": 1796913900.0,
+      "unrealized_dollar": -24.81,
+      "unrealized_pct": -1.49
     },
     {
       "id": 9,
       "owner": "בוט",
       "ticker": "RVTY",
-      "status": "pending",
+      "status": "open",
       "type": "mkt",
       "strategy": "rsi2",
       "side": "market",
       "entry": 151.54,
       "target": null,
-      "stop": 0,
+      "stop": 134.41,
       "atr_stop": 15.57,
       "amount": 1670.0,
       "created_ts": 1796913094.3947754,
@@ -166,7 +166,14 @@
       "rsi2": 7.4,
       "rs": 49.4,
       "gap_up_max": 0.03,
-      "last_price": 150.68
+      "last_price": 149.01,
+      "fill": 149.98,
+      "shares": 11.1352,
+      "opened_at": "10/12 14:46 UTC",
+      "opened_ts": 1796913300.0,
+      "last_ts": 1796913900.0,
+      "unrealized_dollar": -10.8,
+      "unrealized_pct": -0.65
     },
     {
       "id": 4,
@@ -288,10 +295,10 @@
   "reset_id": "1796585583504",
   "market": {
     "ok": false,
-    "spy": 720.52,
-    "sma50": 750.43,
-    "sma200": 733.22,
-    "vix": 22.2,
+    "spy": 723.88,
+    "sma50": 750.5,
+    "sma200": 733.24,
+    "vix": 21.1,
     "text": "שוק חלש — לפי בדיקת העבר זה לא עוצר את אסטרטגיית התיקון במגמה"
   },
   "rsi2_done": [
@@ -309,14 +316,14 @@
     "initial_capital": 10000.0,
     "cash": 45.74,
     "realized_pnl": 45.74,
-    "unrealized_pnl": -127.65,
-    "total_equity": 9918.09,
-    "total_pnl": -81.91,
-    "total_pnl_pct": -0.82,
+    "unrealized_pnl": -135.5,
+    "total_equity": 9910.24,
+    "total_pnl": -89.76,
+    "total_pnl_pct": -0.9,
     "win_rate": 100.0,
-    "open_count": 5,
-    "pending_count": 1,
+    "open_count": 6,
+    "pending_count": 0,
     "closed_count": 3,
-    "updated_at": "10/12 14:31 UTC"
+    "updated_at": "10/12 14:46 UTC"
   }
 }
