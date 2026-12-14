@@ -1,5 +1,5 @@
 {
-  "updatedAt": "14/12 21:46 UTC",
+  "updatedAt": "14/12 22:01 UTC",
   "targetPct": 6.0,
   "mode": "auto",
   "scannedCount": 78,
@@ -82,10 +82,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "GE",
@@ -168,7 +168,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "V",
@@ -248,10 +248,93 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
+    },
+    {
+      "ticker": "AVGO",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 1,
+        "negHits": 1,
+        "items": [
+          {
+            "title": "Broadcom Is Up 11% in a Week, and Nomura Sees Custom AI Chip Shipments Roughly Doubling. What Will It Take to Get AVGO Stock Back to $400?",
+            "link": "https://247wallst.com/investing/2026/12/14/broadcom-is-up-11-in-a-week-and-nomura-sees-custom-ai-chip-shipments-roughly-doubling-what-will-it-take-to-get-avgo-stock-back-to-400/?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 19:56:17 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "AI chip loans hit $232 billion",
+            "link": "http://videos.coindesk.com/previews/aiNfgwXq?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 19:27:45 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now",
+            "link": "https://www.fool.com/investing/2026/12/14/if-you-d-invested-usd10-000-in-nvidia-broadcom-and-micron-at-the-start-of-2026-here-s-what-you-d-have-now/?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 18:05:02 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Broadcom Stocks Rise 4.11% After Lifting 2027 AI Revenue Target to $125 Billion",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-rise-4-11-165526944.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 16:55:26 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 348.12,
+      "changePct": -0.76,
+      "bullCount": 55,
+      "bearCount": 0,
+      "scorePct": 90.0,
+      "weightedScore": 0.9,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.28 | יעד אנליסטים: $503.13",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 55,
+        "warned": 10,
+        "failed": 0
+      },
+      "breakoutLevel": 354.99,
+      "supportLevel": 328.99,
+      "entry": 341.85,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $341.85)",
+      "deltaToEntryPct": -1.8,
+      "stopLoss": 328.18,
+      "stopPct": 4.0,
+      "targetPrice": 362.36,
+      "targetPct": 6.0,
+      "recommendedExit": 362.36,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $362.36 | סטופ $328.18",
+      "rrRatio": 1.5,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
+      "nearEntry": true,
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "META",
@@ -334,90 +417,7 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
-    },
-    {
-      "ticker": "AVGO",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 1,
-        "items": [
-          {
-            "title": "AI chip loans hit $232 billion",
-            "link": "http://videos.coindesk.com/previews/aiNfgwXq?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 19:27:45 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now",
-            "link": "https://www.fool.com/investing/2026/12/14/if-you-d-invested-usd10-000-in-nvidia-broadcom-and-micron-at-the-start-of-2026-here-s-what-you-d-have-now/?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 18:05:02 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Broadcom Stocks Rise 4.11% After Lifting 2027 AI Revenue Target to $125 Billion",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-rise-4-11-165526944.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 16:55:26 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "IREN Sinks 12% on Broadcom’s Neocloud Warning. A $6 Billion Funding Gap Makes It Worse",
-            "link": "https://www.tikr.com/blog/iren-sinks-12-on-broadcoms-neocloud-warning-a-6-billion-funding-gap-makes-it-worse?ref=yahoofinance&tlnk=yf-261214-mc7cx2qr&.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 15:50:49 +0000",
-            "tone": "NEGATIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 348.12,
-      "changePct": -0.76,
-      "bullCount": 54,
-      "bearCount": 0,
-      "scorePct": 89.0,
-      "weightedScore": 0.89,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.28 | יעד אנליסטים: $503.98",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 54,
-        "warned": 11,
-        "failed": 0
-      },
-      "breakoutLevel": 354.99,
-      "supportLevel": 350.23,
-      "entry": 350.23,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $350.23)",
-      "deltaToEntryPct": 0.61,
-      "stopLoss": 336.22,
-      "stopPct": 4.0,
-      "targetPrice": 371.24,
-      "targetPct": 6.0,
-      "recommendedExit": 371.24,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $371.24 | סטופ $336.22",
-      "rrRatio": 1.5,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      },
-      "scannedTs": 1797279369.5056133,
-      "scannedAt": "14/12 20:16 UTC",
-      "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "SHOP",
@@ -500,7 +500,7 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "SPOT",
@@ -583,7 +583,7 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "MCD",
@@ -666,7 +666,7 @@
       "scannedTs": 1797282967.397154,
       "scannedAt": "14/12 21:16 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "DIS",
@@ -749,90 +749,7 @@
       "scannedTs": 1797282967.397154,
       "scannedAt": "14/12 21:16 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
-    },
-    {
-      "ticker": "MU",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 0,
-        "negHits": 1,
-        "items": [
-          {
-            "title": "Micron Stock Rises Ahead of Earnings. 3 Reasons It Can Jump Further.",
-            "link": "https://finance.yahoo.com/m/a4acf059-ae63-399a-acd6-af901a20fa21/micron-stock-rises-ahead-of.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 18:50:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Retail Is “Staying in the AI Trade” With Micron and Sandisk, per Stephanie Guild. Dip Buyers Haven’t Quit",
-            "link": "https://www.tikr.com/blog/retail-is-staying-in-the-ai-trade-with-micron-and-sandisk-per-stephanie-guild-dip-buyers-havent-quit?ref=yahoofinance&tlnk=yf-261214-6mvm2q27&.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 18:24:25 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now",
-            "link": "https://www.fool.com/investing/2026/12/14/if-you-d-invested-usd10-000-in-nvidia-broadcom-and-micron-at-the-start-of-2026-here-s-what-you-d-have-now/?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 18:05:02 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today’s Market",
-            "link": "https://finance.yahoo.com/m/4f18590b-0020-3c3e-aabf-26722aee419a/oracle%2C-nvidia%2C-anthropic%2C.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 18:03:00 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 739.65,
-      "changePct": -2.26,
-      "bullCount": 51,
-      "bearCount": 0,
-      "scorePct": 86.0,
-      "weightedScore": 0.86,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.37 | יעד אנליסטים: $1394.58",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 51,
-        "warned": 14,
-        "failed": 0
-      },
-      "breakoutLevel": 780.61,
-      "supportLevel": 762.21,
-      "entry": 762.21,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $762.21)",
-      "deltaToEntryPct": 3.05,
-      "stopLoss": 731.72,
-      "stopPct": 4.0,
-      "targetPrice": 807.94,
-      "targetPct": 6.0,
-      "recommendedExit": 807.94,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $807.94 | סטופ $731.72",
-      "rrRatio": 1.5,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      },
-      "scannedTs": 1797279369.5056133,
-      "scannedAt": "14/12 20:16 UTC",
-      "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "AFRM",
@@ -915,7 +832,7 @@
       "scannedTs": 1797282967.397154,
       "scannedAt": "14/12 21:16 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "MA",
@@ -995,10 +912,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "DRI",
@@ -1078,10 +995,93 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
+    },
+    {
+      "ticker": "MU",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 0,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Why Did Micron Stock Pop Today?",
+            "link": "https://www.fool.com/investing/2026/12/14/why-did-micron-stock-pop-today/?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:27:12 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Should You Buy, Hold, or Sell Micron Stock Ahead of Q1 Earnings?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/buy-hold-sell-micron-stock-190000276.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 19:00:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Micron Stock Rises Ahead of Earnings. 3 Reasons It Can Jump Further.",
+            "link": "https://finance.yahoo.com/m/a4acf059-ae63-399a-acd6-af901a20fa21/micron-stock-rises-ahead-of.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 18:50:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Retail Is “Staying in the AI Trade” With Micron and Sandisk, per Stephanie Guild. Dip Buyers Haven’t Quit",
+            "link": "https://www.tikr.com/blog/retail-is-staying-in-the-ai-trade-with-micron-and-sandisk-per-stephanie-guild-dip-buyers-havent-quit?ref=yahoofinance&tlnk=yf-261214-6mvm2q27&.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 18:24:25 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 739.65,
+      "changePct": -2.26,
+      "bullCount": 50,
+      "bearCount": 1,
+      "scorePct": 84.5,
+      "weightedScore": 0.845,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $780.61 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.37 | יעד אנליסטים: $1394.58",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 50,
+        "warned": 14,
+        "failed": 1
+      },
+      "breakoutLevel": 780.61,
+      "supportLevel": 724.42,
+      "entry": 780.61,
+      "entryType": "קנייה רק בפריצת $780.61",
+      "deltaToEntryPct": 5.54,
+      "stopLoss": 721.16,
+      "stopPct": 7.6,
+      "targetPrice": 891.13,
+      "targetPct": 14.2,
+      "recommendedExit": 891.13,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$780.61: יעד $891.13 | סטופ $721.16",
+      "rrRatio": 1.86,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
+      "nearEntry": false,
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "NFLX",
@@ -1164,7 +1164,7 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "AMZN",
@@ -1247,7 +1247,7 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "PLTR",
@@ -1327,10 +1327,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "BKNG",
@@ -1413,7 +1413,7 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "TSCO",
@@ -1496,7 +1496,7 @@
       "scannedTs": 1797258692.1783319,
       "scannedAt": "14/12 14:31 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "COST",
@@ -1579,7 +1579,7 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "LLY",
@@ -1662,7 +1662,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "LI",
@@ -1745,7 +1745,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "TTD",
@@ -1825,10 +1825,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "HD",
@@ -1911,7 +1911,7 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "TGT",
@@ -1994,7 +1994,7 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "ALLE",
@@ -2074,10 +2074,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "SBUX",
@@ -2160,7 +2160,90 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
+    },
+    {
+      "ticker": "NOW",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 1,
+        "negHits": 1,
+        "items": [
+          {
+            "title": "ServiceNow Stock (NOW) Could Benefit from the AI Threat Wall Street Fears",
+            "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-stock-now-could-benefit-210800272.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:08:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "ServiceNow’s President Says the Era of Sidecar AI Is Over — Here’s What Replaces It",
+            "link": "https://www.fool.com/investing/2026/12/14/servicenows-president-says-the-era-of-sidecar-ai-is-over-heres-what-replaces-it/?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:05:01 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "39% Upside for ServiceNow? Canaccord Thinks So, and Here’s How",
+            "link": "https://www.tikr.com/blog/39-upside-for-servicenow-canaccord-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261214-398gcwcx&.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 16:41:24 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "NOW is Overvalued at 15.92X P/E: Buy, Sell or Hold the Stock?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/now-overvalued-15-92x-p-162000225.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 16:20:00 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 77.99,
+      "changePct": 3.23,
+      "bullCount": 45,
+      "bearCount": 1,
+      "scorePct": 80.9,
+      "weightedScore": 0.809,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.43 | יעד אנליסטים: $151.74",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 45,
+        "warned": 17,
+        "failed": 1
+      },
+      "breakoutLevel": 92.76,
+      "supportLevel": 75.52,
+      "entry": 76.59,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $76.59)",
+      "deltaToEntryPct": -1.8,
+      "stopLoss": 74.92,
+      "stopPct": 2.2,
+      "targetPrice": 92.76,
+      "targetPct": 21.1,
+      "recommendedExit": 92.76,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $92.76 | סטופ $74.92",
+      "rrRatio": 9.68,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
+      "nearEntry": true,
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "PANW",
@@ -2240,10 +2323,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797279369.5056133,
-      "scannedAt": "14/12 20:16 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "GM",
@@ -2326,7 +2409,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "NIO",
@@ -2409,7 +2492,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "XPEV",
@@ -2492,7 +2575,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "HOOD",
@@ -2575,7 +2658,7 @@
       "scannedTs": 1797282967.397154,
       "scannedAt": "14/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "DDOG",
@@ -2658,7 +2741,7 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "CAT",
@@ -2741,7 +2824,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "NKE",
@@ -2824,7 +2907,7 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "WMT",
@@ -2907,7 +2990,7 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "UBER",
@@ -2990,40 +3073,40 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
-      "ticker": "ORCL",
+      "ticker": "ADBE",
       "news": {
         "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 0,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (3 מול 0)",
+        "posHits": 3,
         "negHits": 0,
         "items": [
           {
-            "title": "Update: US Equity Indexes Decline as Communication Services, Technology Weigh on Investor Sentiment",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-decline-communication-185814069.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 18:58:14 +0000",
+            "title": "Adobe Stock (ADBE) Looks Like a Value Buy After Its Latest Earnings",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-stock-adbe-looks-value-204800867.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 20:48:00 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Why Oracle Stock Is Up Today",
-            "link": "https://www.fool.com/investing/2026/12/14/why-oracle-stock-is-up-today/?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 18:50:02 +0000",
+            "title": "These 3 Software Stocks Are at Their Cheapest in 13 Years",
+            "link": "https://247wallst.com/investing/2026/12/14/these-3-software-stocks-are-at-their-cheapest-in-13-years/?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 14:22:10 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Oracle to Report With Focus on Data Center Delivery",
-            "link": "https://finance.yahoo.com/video/oracle-report-focus-data-center-180349833.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 18:03:49 +0000",
-            "tone": "NEUTRAL"
+            "title": "Adobe Stock Just Became 1 of Legendary Investor Michael Burry’s Largest Holdings, But Growth Remains Subpar",
+            "link": "https://www.barchart.com/story/news/9270628/adobe-stock-just-became-1-of-legendary-investor-michael-burrys-largest-holdings-but-growth-remains-subpar?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 11:47:41 +0000",
+            "tone": "POSITIVE"
           },
           {
-            "title": "Oracle Faces a Brutal Year as Shares Tumble 49%, Dan Ives Sounds the Alarm",
-            "link": "https://247wallst.com/investing/2026/12/14/oracle-faces-a-brutal-year-as-shares-tumble-49-dan-ives-sounds-the-alarm/?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 18:03:02 +0000",
-            "tone": "NEUTRAL"
+            "title": "Adobe's New CEO Just Forecast the Company's Slowest Growth in Years. Here's What I Think of the Stock Now.",
+            "link": "https://www.fool.com/investing/2026/12/12/adobe-s-new-ceo-just-forecast-the-company-s-slowest-growth-in-years-here-s-what-i-think-of-the-stock-now/?.tsrc=rss",
+            "published": "Sat, 12 Dec 2026 21:43:02 +0000",
+            "tone": "POSITIVE"
           }
         ]
       },
@@ -3037,98 +3120,15 @@
         "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
       "sector": "Technology",
-      "price": 98.6,
-      "changePct": 1.46,
-      "bullCount": 44,
-      "bearCount": 1,
-      "scorePct": 79.1,
-      "weightedScore": 0.791,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.49 | יעד אנליסטים: $222.45",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 44,
-        "warned": 19,
-        "failed": 1
-      },
-      "breakoutLevel": 112.95,
-      "supportLevel": 92.27,
-      "entry": 97.75,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $97.75)",
-      "deltaToEntryPct": -0.86,
-      "stopLoss": 93.84,
-      "stopPct": 4.0,
-      "targetPrice": 112.95,
-      "targetPct": 15.5,
-      "recommendedExit": 112.95,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $112.95 | סטופ $93.84",
-      "rrRatio": 3.89,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      },
-      "scannedTs": 1797279369.5056133,
-      "scannedAt": "14/12 20:16 UTC",
-      "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
-    },
-    {
-      "ticker": "NOW",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 1,
-        "items": [
-          {
-            "title": "39% Upside for ServiceNow? Canaccord Thinks So, and Here’s How",
-            "link": "https://www.tikr.com/blog/39-upside-for-servicenow-canaccord-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261214-398gcwcx&.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 16:41:24 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "NOW is Overvalued at 15.92X P/E: Buy, Sell or Hold the Stock?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/now-overvalued-15-92x-p-162000225.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 16:20:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Agentic AI Managed Services Market Forecast to Grow from $4.12 Billion (2026) to $28.45 Billion by 2031, Profiling UiPath, ServiceNow, Pegasystems, Appian, Celonis & 20 Other Key Players",
-            "link": "https://finance.yahoo.com/technology/ai/articles/agentic-ai-managed-services-market-155800681.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 15:58:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "ServiceNow’s Big CRM Deals “Increased 40%” Last Quarter, Says Its CFO. That’s a Warning for Salesforce",
-            "link": "https://www.tikr.com/blog/servicenows-big-crm-deals-increased-40-last-quarter-says-its-cfo-thats-a-warning-for-salesforce?ref=yahoofinance&tlnk=yf-261214-87cj2348&.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 15:20:49 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 77.99,
-      "changePct": 3.23,
+      "price": 204.93,
+      "changePct": -1.42,
       "bullCount": 43,
       "bearCount": 1,
       "scorePct": 78.8,
       "weightedScore": 0.788,
       "gateVerdict": "מאושר לכניסה",
       "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.43 | יעד אנליסטים: $151.74",
+      "analystSummary": "ממוצע המלצות: 3.03 | יעד אנליסטים: $233.03",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
@@ -3136,27 +3136,27 @@
         "warned": 19,
         "failed": 1
       },
-      "breakoutLevel": 92.76,
-      "supportLevel": 75.52,
-      "entry": 75.9,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $75.90)",
-      "deltaToEntryPct": -2.68,
-      "stopLoss": 74.92,
-      "stopPct": 1.3,
-      "targetPrice": 92.76,
-      "targetPct": 22.2,
-      "recommendedExit": 92.76,
+      "breakoutLevel": 233.96,
+      "supportLevel": 204.1,
+      "entry": 204.1,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $204.10)",
+      "deltaToEntryPct": -0.41,
+      "stopLoss": 195.94,
+      "stopPct": 4.0,
+      "targetPrice": 233.96,
+      "targetPct": 14.6,
+      "recommendedExit": 233.96,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $92.76 | סטופ $74.92",
-      "rrRatio": 17.2,
+      "exitReason": "יעד $233.96 | סטופ $195.94",
+      "rrRatio": 3.66,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797279369.5056133,
-      "scannedAt": "14/12 20:16 UTC",
-      "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
+      "nearEntry": true,
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "MSFT",
@@ -3165,7 +3165,7 @@
         "tone": "MIXED",
         "summaryHe": "ידיעות מעורבות (6 כותרות)",
         "posHits": 2,
-        "negHits": 2,
+        "negHits": 3,
         "items": [
           {
             "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
@@ -3174,22 +3174,22 @@
             "tone": "NEUTRAL"
           },
           {
+            "title": "Update: US Equity Indexes Drop as Hacking, Outages Hit Big Tech",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-hacking-214705431.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:47:05 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "Hackers breach Etherscan servers using Microsoft flaws",
+            "link": "https://www.thestreet.com/crypto/markets/hackers-breach-etherscan-servers-using-microsoft-flaws?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:40:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
             "title": "Microsoft sees strong E7 adoption and improving Azure returns, Jefferies says",
             "link": "https://www.proactiveinvestors.com/companies/news/1103521/microsoft-sees-strong-e7-adoption-and-improving-azure-returns-jefferies-says-1103521.html?.tsrc=rss",
             "published": "Mon, 14 Dec 2026 20:13:00 +0000",
             "tone": "POSITIVE"
-          },
-          {
-            "title": "Apple Inks First Offshore Wind Deal, Trailing Microsoft, Alphabet and Amazon",
-            "link": "https://finance.yahoo.com/m/cc424f68-8f6f-3c9b-a77c-63f1a7322243/apple-inks-first-offshore.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 18:46:15 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Sector Update: Tech Stocks Fall Monday Afternoon",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-monday-184350073.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 18:43:50 +0000",
-            "tone": "NEGATIVE"
           }
         ]
       },
@@ -3236,10 +3236,93 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
+    },
+    {
+      "ticker": "ORCL",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (7 מול 0)",
+        "posHits": 7,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Oracle revenue tops $22B as cloud results beat Q2 estimates",
+            "link": "https://finance.yahoo.com/video/oracle-revenue-tops-22b-as-cloud-results-beat-q2-estimates-214257193.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:42:27 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Oracle beats on earnings and revenue",
+            "link": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:07:29 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Oracle: Fiscal Q2 Earnings Snapshot",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-fiscal-q2-earnings-snapshot-214927557.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:49:27 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Oracle Stock Rallies As Tech Giant's Revenue Jumps 38%",
+            "link": "https://finance.yahoo.com/m/99c37b5a-6a83-3b49-98c2-8760f3b52349/oracle-stock-rallies-as-tech.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:48:15 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 98.6,
+      "changePct": 1.46,
+      "bullCount": 43,
+      "bearCount": 1,
+      "scorePct": 78.1,
+      "weightedScore": 0.781,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.49 | יעד אנליסטים: $222.45",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 43,
+        "warned": 20,
+        "failed": 1
+      },
+      "breakoutLevel": 112.95,
+      "supportLevel": 97.44,
+      "entry": 97.44,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $97.44)",
+      "deltaToEntryPct": -1.18,
+      "stopLoss": 93.54,
+      "stopPct": 4.0,
+      "targetPrice": 112.95,
+      "targetPct": 15.9,
+      "recommendedExit": 112.95,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $112.95 | סטופ $93.54",
+      "rrRatio": 3.98,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
+      "nearEntry": true,
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "RIVN",
@@ -3322,7 +3405,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "MRNA",
@@ -3402,43 +3485,43 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
-      "ticker": "ADBE",
+      "ticker": "SNOW",
       "news": {
         "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (3 מול 0)",
-        "posHits": 3,
-        "negHits": 0,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 2,
+        "negHits": 1,
         "items": [
           {
-            "title": "These 3 Software Stocks Are at Their Cheapest in 13 Years",
-            "link": "https://247wallst.com/investing/2026/12/14/these-3-software-stocks-are-at-their-cheapest-in-13-years/?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 14:22:10 +0000",
+            "title": "Snowflake (SNOW) Is One of AI’s Clearest Software Winners",
+            "link": "https://finance.yahoo.com/technology/ai/articles/snowflake-snow-one-ai-clearest-211900319.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:19:00 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Adobe Stock Just Became 1 of Legendary Investor Michael Burry’s Largest Holdings, But Growth Remains Subpar",
-            "link": "https://www.barchart.com/story/news/9270628/adobe-stock-just-became-1-of-legendary-investor-michael-burrys-largest-holdings-but-growth-remains-subpar?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 11:47:41 +0000",
+            "title": "Datadog Soars 8%, Snowflake Up 5% as Software Stocks Rebound Without Company News",
+            "link": "https://www.tikr.com/blog/datadog-soars-8-snowflake-up-5-as-software-stocks-rebound-without-company-news?ref=yahoofinance&tlnk=yf-261214-gvvgpmvw&.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 18:24:23 +0000",
             "tone": "POSITIVE"
           },
           {
-            "title": "Adobe's New CEO Just Forecast the Company's Slowest Growth in Years. Here's What I Think of the Stock Now.",
-            "link": "https://www.fool.com/investing/2026/12/12/adobe-s-new-ceo-just-forecast-the-company-s-slowest-growth-in-years-here-s-what-i-think-of-the-stock-now/?.tsrc=rss",
-            "published": "Sat, 12 Dec 2026 21:43:02 +0000",
-            "tone": "POSITIVE"
+            "title": "Why Did Snowflake Stock Fall On Friday?",
+            "link": "https://www.trefis.com/stock/snow/articles/634661/why-did-snowflake-stock-fall-on-friday/2026-12-14?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 16:05:16 +0000",
+            "tone": "NEGATIVE"
           },
           {
-            "title": "Adobe Stock And 2 AI Software Leaders Helping Drive Productivity Growth",
-            "link": "https://finance.yahoo.com/technology/ai/articles/adobe-stock-2-ai-software-211344973.html?.tsrc=rss",
-            "published": "Sat, 12 Dec 2026 21:13:44 +0000",
-            "tone": "POSITIVE"
+            "title": "Is Snowflake Stock's Next Big Thing Already Here?",
+            "link": "https://www.trefis.com/stock/snow/articles/634629/is-snowflake-stock-s-next-big-thing-already-here/2026-12-14?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 12:18:14 +0000",
+            "tone": "NEUTRAL"
           }
         ]
       },
@@ -3452,43 +3535,43 @@
         "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
       "sector": "Technology",
-      "price": 204.93,
-      "changePct": -1.42,
-      "bullCount": 42,
+      "price": 278.1,
+      "changePct": 4.94,
+      "bullCount": 40,
       "bearCount": 1,
       "scorePct": 77.8,
       "weightedScore": 0.778,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 3.03 | יעד אנליסטים: $233.03",
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $304.98 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.39 | יעד אנליסטים: $433.41",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 42,
-        "warned": 20,
+        "passed": 40,
+        "warned": 19,
         "failed": 1
       },
-      "breakoutLevel": 233.96,
-      "supportLevel": 197.42,
-      "entry": 201.14,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $201.14)",
-      "deltaToEntryPct": -1.85,
-      "stopLoss": 195.84,
-      "stopPct": 2.6,
-      "targetPrice": 233.96,
-      "targetPct": 16.3,
-      "recommendedExit": 233.96,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $233.96 | סטופ $195.84",
-      "rrRatio": 6.19,
+      "breakoutLevel": 304.98,
+      "supportLevel": 267.11,
+      "entry": 304.98,
+      "entryType": "קנייה רק בפריצת $304.98",
+      "deltaToEntryPct": 9.67,
+      "stopLoss": 271.15,
+      "stopPct": 11.1,
+      "targetPrice": 338.41,
+      "targetPct": 11.0,
+      "recommendedExit": 338.41,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$304.98: יעד $338.41 | סטופ $271.15",
+      "rrRatio": 0.99,
       "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797279369.5056133,
-      "scannedAt": "14/12 20:16 UTC",
-      "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
+      "nearEntry": false,
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "AAPL",
@@ -3568,42 +3651,42 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
-      "ticker": "SNOW",
+      "ticker": "DLEKG.TA",
       "news": {
         "count": 6,
         "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (3 מול 1)",
+        "summaryHe": "ידיעות חיוביות (3 מול 0)",
         "posHits": 3,
-        "negHits": 1,
+        "negHits": 0,
         "items": [
           {
-            "title": "Datadog Soars 8%, Snowflake Up 5% as Software Stocks Rebound Without Company News",
-            "link": "https://www.tikr.com/blog/datadog-soars-8-snowflake-up-5-as-software-stocks-rebound-without-company-news?ref=yahoofinance&tlnk=yf-261214-gvvgpmvw&.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 18:24:23 +0000",
+            "title": "Delek Group (TASE:DLEKG) Stock Looks Stretched Against Its Current Earnings Power",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/delek-group-tase-dlekg-stock-231419642.html?.tsrc=rss",
+            "published": "Sat, 17 Oct 2026 23:14:19 +0000",
             "tone": "POSITIVE"
           },
           {
-            "title": "Why Did Snowflake Stock Fall On Friday?",
-            "link": "https://www.trefis.com/stock/snow/articles/634661/why-did-snowflake-stock-fall-on-friday/2026-12-14?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 16:05:16 +0000",
-            "tone": "NEGATIVE"
-          },
-          {
-            "title": "Is Snowflake Stock's Next Big Thing Already Here?",
-            "link": "https://www.trefis.com/stock/snow/articles/634629/is-snowflake-stock-s-next-big-thing-already-here/2026-12-14?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 12:18:14 +0000",
+            "title": "Polanski urges Miliband to block Rosebank oil field over Israel links",
+            "link": "https://uk.finance.yahoo.com/news/polanski-urges-miliband-block-rosebank-193624819.html?.tsrc=rss",
+            "published": "Wed, 30 Sep 2026 19:36:24 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "“Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t",
-            "link": "https://www.tikr.com/blog/coupled-to-the-megatrend-software-grows-40-decoupled-10-per-a-top-vc-snowflake-is-in-salesforce-isnt?ref=yahoofinance&tlnk=yf-261212-hq5pw5mm&.tsrc=rss",
-            "published": "Sat, 12 Dec 2026 11:00:15 +0000",
+            "title": "Delek Group Ltd (DLKGF) (Q2 2026) Earnings Call Highlights: Record Logistics Performance and ...",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/delek-group-ltd-dlkgf-q2-030210139.html?.tsrc=rss",
+            "published": "Fri, 21 Aug 2026 03:02:10 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Israel's NewMed Advances Talks to Enter Venezuela",
+            "link": "https://finance.yahoo.com/energy/articles/israels-newmed-advances-talks-enter-185445096.html?.tsrc=rss",
+            "published": "Mon, 16 Nov 2026 18:54:45 +0000",
             "tone": "NEUTRAL"
           }
         ]
@@ -3617,16 +3700,16 @@
         "topInstFilers": [],
         "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "sector": "Technology",
-      "price": 278.1,
-      "changePct": 4.94,
+      "sector": "Energy",
+      "price": 8020.0,
+      "changePct": -1.1,
       "bullCount": 39,
       "bearCount": 0,
       "scorePct": 77.3,
       "weightedScore": 0.773,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $305.06 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.39 | יעד אנליסטים: $433.41",
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "אין פיד אנליסטים חינמי מלא (מומלץ לאמת ידנית)",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
@@ -3634,27 +3717,27 @@
         "warned": 21,
         "failed": 0
       },
-      "breakoutLevel": 305.06,
-      "supportLevel": 267.11,
-      "entry": 305.06,
-      "entryType": "קנייה רק בפריצת $305.06",
-      "deltaToEntryPct": 9.69,
-      "stopLoss": 273.14,
-      "stopPct": 10.5,
-      "targetPrice": 338.49,
-      "targetPct": 11.0,
-      "recommendedExit": 338.49,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$305.06: יעד $338.49 | סטופ $273.14",
-      "rrRatio": 1.05,
+      "breakoutLevel": 8245.33,
+      "supportLevel": 7965.01,
+      "entry": 7965.01,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $7965.01)",
+      "deltaToEntryPct": -0.69,
+      "stopLoss": 7646.41,
+      "stopPct": 4.0,
+      "targetPrice": 8442.91,
+      "targetPct": 6.0,
+      "recommendedExit": 8442.91,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $8442.91 | סטופ $7646.41",
+      "rrRatio": 1.5,
       "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
+        "code": "BULLISH",
+        "label": "שורי"
       },
-      "scannedTs": 1797279369.5056133,
-      "scannedAt": "14/12 20:16 UTC",
-      "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
+      "nearEntry": true,
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "AMD",
@@ -3662,7 +3745,7 @@
         "count": 6,
         "tone": "MIXED",
         "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 0,
+        "posHits": 1,
         "negHits": 0,
         "items": [
           {
@@ -3672,21 +3755,21 @@
             "tone": "NEUTRAL"
           },
           {
+            "title": "Advanced Micro Devices (AMD) Pushes Brain Interface Hardware And Joins AI Rules Fight",
+            "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-pushes-211009762.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:10:09 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year",
+            "link": "https://247wallst.com/investing/2026/12/14/cathie-woods-ark-bought-11-million-of-amd-last-week-while-selling-nvidia-amd-stock-has-sunk-25-in-a-month-despite-a-94-gain-this-year/?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 19:57:06 +0000",
+            "tone": "POSITIVE"
+          },
+          {
             "title": "AMD Rises 103% in a Year: Should You Buy, Sell or Hold the Stock?",
             "link": "https://finance.yahoo.com/markets/stocks/articles/amd-rises-103-buy-sell-161000176.html?.tsrc=rss",
             "published": "Mon, 14 Dec 2026 16:10:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Cathie Wood Just Bought $18.5 Million of Nvidia's Biggest Rival",
-            "link": "https://finance.yahoo.com/technology/ai/articles/cathie-wood-just-bought-18-155306017.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 15:53:06 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "AI Inference GPU Market Forecast to Grow from $14.87 Billion (2026) to $57.29 Billion by 2031, Profiling NVIDIA, AMD, Intel & 12 Other Key Players",
-            "link": "https://finance.yahoo.com/technology/ai/articles/ai-inference-gpu-market-forecast-154200804.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 15:42:00 +0000",
             "tone": "NEUTRAL"
           }
         ]
@@ -3722,22 +3805,22 @@
       "entry": 495.23,
       "entryType": "קנייה רק בפריצת $495.23",
       "deltaToEntryPct": 21.23,
-      "stopLoss": 402.83,
-      "stopPct": 18.7,
-      "targetPrice": 552.99,
-      "targetPct": 11.7,
-      "recommendedExit": 552.99,
+      "stopLoss": 398.66,
+      "stopPct": 19.5,
+      "targetPrice": 553.62,
+      "targetPct": 11.8,
+      "recommendedExit": 553.62,
       "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$495.23: יעד $552.99 | סטופ $402.83",
-      "rrRatio": 0.63,
+      "exitReason": "לאחר פריצה ב-$495.23: יעד $553.62 | סטופ $398.66",
+      "rrRatio": 0.6,
       "sentiment": {
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797279369.5056133,
-      "scannedAt": "14/12 20:16 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "PYPL",
@@ -3820,7 +3903,7 @@
       "scannedTs": 1797282967.397154,
       "scannedAt": "14/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "CVX",
@@ -3903,7 +3986,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "GOOGL",
@@ -3986,7 +4069,7 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "XOM",
@@ -4069,7 +4152,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "GS",
@@ -4152,7 +4235,7 @@
       "scannedTs": 1797282967.397154,
       "scannedAt": "14/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "MDB",
@@ -4235,7 +4318,7 @@
       "scannedTs": 1797281185.5896003,
       "scannedAt": "14/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "UNH",
@@ -4315,10 +4398,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "DE",
@@ -4401,90 +4484,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
-    },
-    {
-      "ticker": "SMCI",
-      "news": {
-        "count": 6,
-        "tone": "NEGATIVE",
-        "summaryHe": "ידיעות שליליות (5 מול 0)",
-        "posHits": 0,
-        "negHits": 5,
-        "items": [
-          {
-            "title": "Can Super Micro Computer (SMCI) Turn 99.9% Uptime Into An AI Services Edge?",
-            "link": "https://finance.yahoo.com/technology/ai/articles/super-micro-computer-smci-turn-011457469.html?.tsrc=rss",
-            "published": "Sat, 12 Dec 2026 01:14:57 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "The Average Social Security Check Will Be $2,170 a Month in 2027. Here’s How Much It Takes in PFFD’s Preferred Stocks to Match It",
-            "link": "https://247wallst.com/investing/etf/2026/12/11/the-average-social-security-check-will-be-2170-a-month-in-2027-heres-how-much-it-takes-in-pffds-preferred-stocks-to-match-it/?.tsrc=rss",
-            "published": "Fri, 11 Dec 2026 23:33:24 +0000",
-            "tone": "NEGATIVE"
-          },
-          {
-            "title": "Super Micro Is Down 14% in a Week on the AI Selloff and China Chip Probes. Time to Load Up?",
-            "link": "https://www.tikr.com/blog/super-micro-is-down-14-in-a-week-on-the-ai-selloff-and-china-chip-probes-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-99wg63rx&.tsrc=rss",
-            "published": "Fri, 11 Dec 2026 17:08:21 +0000",
-            "tone": "NEGATIVE"
-          },
-          {
-            "title": "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA’s Testimony and a Taiwan Export Probe",
-            "link": "https://247wallst.com/investing/2026/12/11/super-micro-is-down-22-in-a-month-as-dell-sinks-8-today-and-ai-server-stocks-reel-from-nvidias-testimony-and-a-taiwan-export-probe/?.tsrc=rss",
-            "published": "Fri, 11 Dec 2026 16:08:19 +0000",
-            "tone": "NEGATIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 21.2,
-      "changePct": -1.76,
-      "bullCount": 40,
-      "bearCount": 1,
-      "scorePct": 75.7,
-      "weightedScore": 0.757,
-      "gateVerdict": "לא להיכנס",
-      "waitInstruction": "לא להיכנס — להמתין שירד לשער $21.27 ואז להיכנס",
-      "analystSummary": "אין פיד אנליסטים חינמי מלא (מומלץ לאמת ידנית)",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 40,
-        "warned": 22,
-        "failed": 1
-      },
-      "breakoutLevel": 26.39,
-      "supportLevel": 21.27,
-      "entry": 21.27,
-      "entryType": "להמתין שירד לשער $21.27 ואז להיכנס",
-      "deltaToEntryPct": 0.33,
-      "stopLoss": 20.42,
-      "stopPct": 4.0,
-      "targetPrice": 22.55,
-      "targetPct": 6.0,
-      "recommendedExit": 22.55,
-      "exitAction": "המתן לשער כניסה",
-      "exitReason": "בכניסה ב-$21.27: יעד $22.55 | סטופ $20.42",
-      "rrRatio": 1.51,
-      "sentiment": {
-        "code": "BEARISH",
-        "label": "דובי/המתנה"
-      },
-      "scannedTs": 1797279369.5056133,
-      "scannedAt": "14/12 20:16 UTC",
-      "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "JPM",
@@ -4567,7 +4567,7 @@
       "scannedTs": 1797282967.397154,
       "scannedAt": "14/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "SOFI",
@@ -4650,7 +4650,7 @@
       "scannedTs": 1797282967.397154,
       "scannedAt": "14/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "NVDA",
@@ -4668,21 +4668,21 @@
             "tone": "NEUTRAL"
           },
           {
-            "title": "Amdocs Accelerates the Path to Autonomous Network Engineering Powered by NVIDIA and Amdocs aOS",
-            "link": "https://finance.yahoo.com/technology/ai/articles/amdocs-accelerates-path-autonomous-network-210500645.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 21:05:00 +0000",
+            "title": "Zedge, Inc. Q1 2027 Earnings Call Summary",
+            "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-zedge-inc-q1-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:47:15 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Sector Update: Tech Stocks Fall Late Afternoon",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205456517.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 20:54:56 +0000",
-            "tone": "NEGATIVE"
+            "title": "Update: Dow Extends Pullback to Fourth Session Amid Boeing, Nvidia Sell-Off",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/dow-extends-pullback-fourth-session-213802586.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:38:02 +0000",
+            "tone": "NEUTRAL"
           },
           {
-            "title": "Elon Musk Calls Nvidia's Chips \"the Best.\" So Why Is He Building His Own?",
-            "link": "https://www.fool.com/investing/2026/12/14/elon-musk-calls-nvidia-s-chips-the-best-so-why-is-he-building-his-own/?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 20:51:02 +0000",
+            "title": "Amdocs Accelerates the Path to Autonomous Network Engineering Powered by NVIDIA and Amdocs aOS",
+            "link": "https://finance.yahoo.com/technology/ai/articles/amdocs-accelerates-path-autonomous-network-210500645.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:05:00 +0000",
             "tone": "NEUTRAL"
           }
         ]
@@ -4730,10 +4730,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "CRM",
@@ -4797,26 +4797,26 @@
         "failed": 1
       },
       "breakoutLevel": 198.89,
-      "supportLevel": 160.13,
-      "entry": 161.28,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $161.28)",
-      "deltaToEntryPct": -1.96,
-      "stopLoss": 158.85,
-      "stopPct": 1.5,
+      "supportLevel": 163.75,
+      "entry": 163.75,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $163.75)",
+      "deltaToEntryPct": -0.46,
+      "stopLoss": 157.2,
+      "stopPct": 4.0,
       "targetPrice": 198.89,
-      "targetPct": 23.3,
+      "targetPct": 21.5,
       "recommendedExit": 198.89,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $198.89 | סטופ $158.85",
-      "rrRatio": 15.48,
+      "exitReason": "יעד $198.89 | סטופ $157.20",
+      "rrRatio": 5.36,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797279369.5056133,
-      "scannedAt": "14/12 20:16 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": true,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "INTC",
@@ -4870,7 +4870,7 @@
       "scorePct": 74.9,
       "weightedScore": 0.749,
       "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $62.90 ואז להיכנס",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $62.98 ואז להיכנס",
       "analystSummary": "ממוצע המלצות: 2.50 | יעד אנליסטים: $88.24",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
@@ -4879,27 +4879,110 @@
         "warned": 22,
         "failed": 1
       },
-      "breakoutLevel": 62.9,
-      "supportLevel": 52.15,
-      "entry": 62.9,
-      "entryType": "קנייה רק בפריצת $62.90",
-      "deltaToEntryPct": 21.29,
-      "stopLoss": 51.63,
-      "stopPct": 17.9,
-      "targetPrice": 69.81,
-      "targetPct": 11.0,
-      "recommendedExit": 69.81,
+      "breakoutLevel": 62.98,
+      "supportLevel": 50.56,
+      "entry": 62.98,
+      "entryType": "קנייה רק בפריצת $62.98",
+      "deltaToEntryPct": 21.44,
+      "stopLoss": 50.56,
+      "stopPct": 19.7,
+      "targetPrice": 69.94,
+      "targetPct": 11.1,
+      "recommendedExit": 69.94,
       "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$62.90: יעד $69.81 | סטופ $51.63",
-      "rrRatio": 0.61,
+      "exitReason": "לאחר פריצה ב-$62.98: יעד $69.94 | סטופ $50.56",
+      "rrRatio": 0.56,
       "sentiment": {
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797279369.5056133,
-      "scannedAt": "14/12 20:16 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
+    },
+    {
+      "ticker": "SMCI",
+      "news": {
+        "count": 6,
+        "tone": "NEGATIVE",
+        "summaryHe": "ידיעות שליליות (5 מול 0)",
+        "posHits": 0,
+        "negHits": 5,
+        "items": [
+          {
+            "title": "Can Super Micro Computer (SMCI) Turn 99.9% Uptime Into An AI Services Edge?",
+            "link": "https://finance.yahoo.com/technology/ai/articles/super-micro-computer-smci-turn-011457469.html?.tsrc=rss",
+            "published": "Sat, 12 Dec 2026 01:14:57 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "The Average Social Security Check Will Be $2,170 a Month in 2027. Here’s How Much It Takes in PFFD’s Preferred Stocks to Match It",
+            "link": "https://247wallst.com/investing/etf/2026/12/11/the-average-social-security-check-will-be-2170-a-month-in-2027-heres-how-much-it-takes-in-pffds-preferred-stocks-to-match-it/?.tsrc=rss",
+            "published": "Fri, 11 Dec 2026 23:33:24 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "Super Micro Is Down 14% in a Week on the AI Selloff and China Chip Probes. Time to Load Up?",
+            "link": "https://www.tikr.com/blog/super-micro-is-down-14-in-a-week-on-the-ai-selloff-and-china-chip-probes-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-99wg63rx&.tsrc=rss",
+            "published": "Fri, 11 Dec 2026 17:08:21 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA’s Testimony and a Taiwan Export Probe",
+            "link": "https://247wallst.com/investing/2026/12/11/super-micro-is-down-22-in-a-month-as-dell-sinks-8-today-and-ai-server-stocks-reel-from-nvidias-testimony-and-a-taiwan-export-probe/?.tsrc=rss",
+            "published": "Fri, 11 Dec 2026 16:08:19 +0000",
+            "tone": "NEGATIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 21.2,
+      "changePct": -1.76,
+      "bullCount": 39,
+      "bearCount": 1,
+      "scorePct": 74.7,
+      "weightedScore": 0.747,
+      "gateVerdict": "לא להיכנס",
+      "waitInstruction": "לא להיכנס — להמתין שירד לשער $20.76 ואז להיכנס",
+      "analystSummary": "אין פיד אנליסטים חינמי מלא (מומלץ לאמת ידנית)",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 39,
+        "warned": 23,
+        "failed": 1
+      },
+      "breakoutLevel": 26.42,
+      "supportLevel": 20.76,
+      "entry": 20.76,
+      "entryType": "להמתין שירד לשער $20.76 ואז להיכנס",
+      "deltaToEntryPct": -2.08,
+      "stopLoss": 19.93,
+      "stopPct": 4.0,
+      "targetPrice": 22.01,
+      "targetPct": 6.0,
+      "recommendedExit": 22.01,
+      "exitAction": "המתן לשער כניסה",
+      "exitReason": "בכניסה ב-$20.76: יעד $22.01 | סטופ $19.93",
+      "rrRatio": 1.51,
+      "sentiment": {
+        "code": "BEARISH",
+        "label": "דובי/המתנה"
+      },
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
+      "nearEntry": false,
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "QCOM",
@@ -4953,7 +5036,7 @@
       "scorePct": 74.7,
       "weightedScore": 0.747,
       "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $177.18 ואז להיכנס",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $177.40 ואז להיכנס",
       "analystSummary": "ממוצע המלצות: 2.62 | יעד אנליסטים: $185.43",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
@@ -4962,27 +5045,27 @@
         "warned": 23,
         "failed": 1
       },
-      "breakoutLevel": 177.18,
-      "supportLevel": 148.48,
-      "entry": 177.18,
-      "entryType": "קנייה רק בפריצת $177.18",
-      "deltaToEntryPct": 19.43,
-      "stopLoss": 147.0,
-      "stopPct": 17.0,
-      "targetPrice": 190.74,
+      "breakoutLevel": 177.4,
+      "supportLevel": 144.64,
+      "entry": 177.4,
+      "entryType": "קנייה רק בפריצת $177.40",
+      "deltaToEntryPct": 19.58,
+      "stopLoss": 144.64,
+      "stopPct": 18.5,
+      "targetPrice": 190.98,
       "targetPct": 7.7,
-      "recommendedExit": 190.74,
+      "recommendedExit": 190.98,
       "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$177.18: יעד $190.74 | סטופ $147.00",
-      "rrRatio": 0.45,
+      "exitReason": "לאחר פריצה ב-$177.40: יעד $190.98 | סטופ $144.64",
+      "rrRatio": 0.41,
       "sentiment": {
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797279369.5056133,
-      "scannedAt": "14/12 20:16 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "UPST",
@@ -5065,7 +5148,7 @@
       "scannedTs": 1797282967.397154,
       "scannedAt": "14/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "SLB",
@@ -5148,7 +5231,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "BAC",
@@ -5231,7 +5314,7 @@
       "scannedTs": 1797282967.397154,
       "scannedAt": "14/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "JNJ",
@@ -5314,90 +5397,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
-    },
-    {
-      "ticker": "DLEKG.TA",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (3 מול 0)",
-        "posHits": 3,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Delek Group (TASE:DLEKG) Stock Looks Stretched Against Its Current Earnings Power",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/delek-group-tase-dlekg-stock-231419642.html?.tsrc=rss",
-            "published": "Sat, 17 Oct 2026 23:14:19 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Polanski urges Miliband to block Rosebank oil field over Israel links",
-            "link": "https://uk.finance.yahoo.com/news/polanski-urges-miliband-block-rosebank-193624819.html?.tsrc=rss",
-            "published": "Wed, 30 Sep 2026 19:36:24 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Delek Group Ltd (DLKGF) (Q2 2026) Earnings Call Highlights: Record Logistics Performance and ...",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/delek-group-ltd-dlkgf-q2-030210139.html?.tsrc=rss",
-            "published": "Fri, 21 Aug 2026 03:02:10 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Israel's NewMed Advances Talks to Enter Venezuela",
-            "link": "https://finance.yahoo.com/energy/articles/israels-newmed-advances-talks-enter-185445096.html?.tsrc=rss",
-            "published": "Mon, 16 Nov 2026 18:54:45 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Energy",
-      "price": 7850.0,
-      "changePct": -2.12,
-      "bullCount": 36,
-      "bearCount": 0,
-      "scorePct": 74.0,
-      "weightedScore": 0.74,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $8245.00 ואז להיכנס",
-      "analystSummary": "אין פיד אנליסטים חינמי מלא (מומלץ לאמת ידנית)",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 36,
-        "warned": 24,
-        "failed": 0
-      },
-      "breakoutLevel": 8245.0,
-      "supportLevel": 7806.0,
-      "entry": 8245.0,
-      "entryType": "קנייה רק בפריצת $8245.00",
-      "deltaToEntryPct": 5.03,
-      "stopLoss": 7727.94,
-      "stopPct": 6.3,
-      "targetPrice": 8739.7,
-      "targetPct": 6.0,
-      "recommendedExit": 8739.7,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$8245.00: יעד $8739.70 | סטופ $7727.94",
-      "rrRatio": 0.96,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
-      "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "COIN",
@@ -5480,7 +5480,7 @@
       "scannedTs": 1797282967.397154,
       "scannedAt": "14/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "TSLA",
@@ -5560,10 +5560,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "RVTY",
@@ -5643,10 +5643,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "OXY",
@@ -5729,7 +5729,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "BA",
@@ -5812,17 +5812,23 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "CRWD",
       "news": {
         "count": 6,
         "tone": "NEGATIVE",
-        "summaryHe": "ידיעות שליליות (3 מול 0)",
+        "summaryHe": "ידיעות שליליות (2 מול 0)",
         "posHits": 0,
-        "negHits": 3,
+        "negHits": 2,
         "items": [
+          {
+            "title": "Cloudflare Will Continue To Win For Investors",
+            "link": "https://247wallst.com/videos/cloudflare-will-continue-to-win-for-investors/?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 21:25:17 +0000",
+            "tone": "NEUTRAL"
+          },
           {
             "title": "Palo Alto Networks vs. CrowdStrike: Which Cybersecurity Stock Is the Better Buy for 2027?",
             "link": "https://www.fool.com/investing/2026/12/14/palo-alto-networks-vs-crowdstrike-which-cybersecurity-stock-is-the-better-buy-for-2027/?.tsrc=rss",
@@ -5840,12 +5846,6 @@
             "link": "https://finance.yahoo.com/technology/ai/articles/patch-prioritization-ai-market-forecast-145400397.html?.tsrc=rss",
             "published": "Mon, 14 Dec 2026 14:54:00 +0000",
             "tone": "NEUTRAL"
-          },
-          {
-            "title": "Is CrowdStrike Stock Overvalued Once Stock Pay Counts?",
-            "link": "https://www.trefis.com/stock/crwd/articles/634716/is-crowdstrike-stock-overvalued-once-stock-pay-counts/2026-12-14?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 14:49:06 +0000",
-            "tone": "NEUTRAL"
           }
         ]
       },
@@ -5861,21 +5861,21 @@
       "sector": "Technology",
       "price": 227.34,
       "changePct": -1.75,
-      "bullCount": 35,
+      "bullCount": 34,
       "bearCount": 0,
-      "scorePct": 72.3,
-      "weightedScore": 0.723,
+      "scorePct": 71.2,
+      "weightedScore": 0.712,
       "gateVerdict": "לא להיכנס",
       "waitInstruction": "לא להיכנס — להמתין שירד לשער $225.80 ואז להיכנס",
       "analystSummary": "ממוצע המלצות: 1.59 | יעד אנליסטים: $256.24",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 35,
-        "warned": 26,
+        "passed": 34,
+        "warned": 27,
         "failed": 0
       },
-      "breakoutLevel": 269.72,
+      "breakoutLevel": 269.71,
       "supportLevel": 225.8,
       "entry": 225.8,
       "entryType": "להמתין שירד לשער $225.80 ואז להיכנס",
@@ -5892,10 +5892,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797279369.5056133,
-      "scannedAt": "14/12 20:16 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "SWK",
@@ -5975,10 +5975,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "ARM",
@@ -6032,7 +6032,7 @@
       "scorePct": 71.0,
       "weightedScore": 0.71,
       "gateVerdict": "לא להיכנס",
-      "waitInstruction": "לא להיכנס — להמתין שירד לשער $153.24 ואז להיכנס",
+      "waitInstruction": "לא להיכנס — להמתין שירד לשער $148.69 ואז להיכנס",
       "analystSummary": "ממוצע המלצות: 1.89 | יעד אנליסטים: $267.73",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
@@ -6042,26 +6042,26 @@
         "failed": 1
       },
       "breakoutLevel": 186.8,
-      "supportLevel": 153.24,
-      "entry": 153.24,
-      "entryType": "להמתין שירד לשער $153.24 ואז להיכנס",
-      "deltaToEntryPct": 0.88,
-      "stopLoss": 147.11,
+      "supportLevel": 148.69,
+      "entry": 148.69,
+      "entryType": "להמתין שירד לשער $148.69 ואז להיכנס",
+      "deltaToEntryPct": -2.11,
+      "stopLoss": 142.74,
       "stopPct": 4.0,
-      "targetPrice": 162.43,
+      "targetPrice": 157.61,
       "targetPct": 6.0,
-      "recommendedExit": 162.43,
+      "recommendedExit": 157.61,
       "exitAction": "המתן לשער כניסה",
-      "exitReason": "בכניסה ב-$153.24: יעד $162.43 | סטופ $147.11",
+      "exitReason": "בכניסה ב-$148.69: יעד $157.61 | סטופ $142.74",
       "rrRatio": 1.5,
       "sentiment": {
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797279369.5056133,
-      "scannedAt": "14/12 20:16 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "GPN",
@@ -6141,10 +6141,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797284761.170795,
-      "scannedAt": "14/12 21:46 UTC",
+      "scannedTs": 1797285667.5166917,
+      "scannedAt": "14/12 22:01 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "LCID",
@@ -6227,7 +6227,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "F",
@@ -6310,7 +6310,7 @@
       "scannedTs": 1797284761.170795,
       "scannedAt": "14/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "MSTR",
@@ -6393,7 +6393,7 @@
       "scannedTs": 1797282967.397154,
       "scannedAt": "14/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     },
     {
       "ticker": "MARA",
@@ -6476,7 +6476,7 @@
       "scannedTs": 1797282967.397154,
       "scannedAt": "14/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "14/12 21:46 UTC"
+      "priceAt": "14/12 22:01 UTC"
     }
   ],
   "rsi2": [
@@ -6512,7 +6512,7 @@
       "above200": true,
       "s5": 178.85,
       "rsi2": 2.23,
-      "rankPct": 93.81,
+      "rankPct": 93.8,
       "rsPct": 41.37,
       "strong": true,
       "signal": true,
@@ -6535,7 +6535,7 @@
       "above200": true,
       "s5": 258.65,
       "rsi2": 1.39,
-      "rankPct": 76.25,
+      "rankPct": 76.2,
       "rsPct": 20.67,
       "strong": true,
       "signal": true,
@@ -6558,7 +6558,7 @@
       "above200": true,
       "s5": 343.81,
       "rsi2": 3.73,
-      "rankPct": 73.85,
+      "rankPct": 73.8,
       "rsPct": 19.55,
       "strong": true,
       "signal": true,
@@ -6581,7 +6581,7 @@
       "above200": true,
       "s5": 280.23,
       "rsi2": 1.59,
-      "rankPct": 89.62,
+      "rankPct": 89.6,
       "rsPct": 34.34,
       "strong": true,
       "signal": true,
@@ -6604,7 +6604,7 @@
       "above200": true,
       "s5": 314.78,
       "rsi2": 3.4,
-      "rankPct": 96.01,
+      "rankPct": 96.0,
       "rsPct": 47.02,
       "strong": true,
       "signal": true,
@@ -6627,7 +6627,7 @@
       "above200": true,
       "s5": 98.73,
       "rsi2": 0.57,
-      "rankPct": 87.62,
+      "rankPct": 87.6,
       "rsPct": 31.78,
       "strong": true,
       "signal": true,
@@ -6650,7 +6650,7 @@
       "above200": true,
       "s5": 74.02,
       "rsi2": 3.16,
-      "rankPct": 86.23,
+      "rankPct": 86.2,
       "rsPct": 29.93,
       "strong": true,
       "signal": true,
@@ -6673,7 +6673,7 @@
       "above200": true,
       "s5": 267.4,
       "rsi2": 7.2,
-      "rankPct": 79.64,
+      "rankPct": 79.6,
       "rsPct": 24.72,
       "strong": true,
       "signal": true,
@@ -6696,7 +6696,7 @@
       "above200": true,
       "s5": 174.77,
       "rsi2": 2.01,
-      "rankPct": 90.22,
+      "rankPct": 90.2,
       "rsPct": 35.16,
       "strong": true,
       "signal": true,
@@ -6742,7 +6742,7 @@
       "above200": true,
       "s5": 206.05,
       "rsi2": 0.49,
-      "rankPct": 71.26,
+      "rankPct": 71.2,
       "rsPct": 18.14,
       "strong": true,
       "signal": true,
@@ -6765,7 +6765,7 @@
       "above200": true,
       "s5": 111.64,
       "rsi2": 1.36,
-      "rankPct": 74.25,
+      "rankPct": 74.2,
       "rsPct": 19.74,
       "strong": true,
       "signal": true,
@@ -6788,7 +6788,7 @@
       "above200": true,
       "s5": 95.18,
       "rsi2": 4.88,
-      "rankPct": 79.24,
+      "rankPct": 79.2,
       "rsPct": 23.94,
       "strong": true,
       "signal": true,
@@ -6811,7 +6811,7 @@
       "above200": true,
       "s5": 62.52,
       "rsi2": 3.11,
-      "rankPct": 82.63,
+      "rankPct": 82.6,
       "rsPct": 27.7,
       "strong": true,
       "signal": true,
@@ -6834,7 +6834,7 @@
       "above200": true,
       "s5": 132.34,
       "rsi2": 0.79,
-      "rankPct": 75.05,
+      "rankPct": 75.0,
       "rsPct": 20.21,
       "strong": true,
       "signal": true,
@@ -6857,7 +6857,7 @@
       "above200": true,
       "s5": 448.31,
       "rsi2": 0.89,
-      "rankPct": 86.43,
+      "rankPct": 86.4,
       "rsPct": 30.14,
       "strong": true,
       "signal": true,
@@ -6880,7 +6880,7 @@
       "above200": true,
       "s5": 239.38,
       "rsi2": 8.81,
-      "rankPct": 92.61,
+      "rankPct": 92.6,
       "rsPct": 38.37,
       "strong": true,
       "signal": true,
@@ -6903,7 +6903,7 @@
       "above200": true,
       "s5": 269.77,
       "rsi2": 0.9,
-      "rankPct": 81.44,
+      "rankPct": 81.4,
       "rsPct": 25.85,
       "strong": true,
       "signal": true,
@@ -6926,7 +6926,7 @@
       "above200": true,
       "s5": 401.18,
       "rsi2": 0.9,
-      "rankPct": 78.04,
+      "rankPct": 78.0,
       "rsPct": 23.01,
       "strong": true,
       "signal": true,
@@ -6949,7 +6949,7 @@
       "above200": true,
       "s5": 318.43,
       "rsi2": 4.61,
-      "rankPct": 90.62,
+      "rankPct": 90.6,
       "rsPct": 35.26,
       "strong": true,
       "signal": true,
@@ -6972,7 +6972,7 @@
       "above200": true,
       "s5": 279.92,
       "rsi2": 8.21,
-      "rankPct": 79.04,
+      "rankPct": 79.0,
       "rsPct": 23.77,
       "strong": true,
       "signal": true,
@@ -6995,7 +6995,7 @@
       "above200": true,
       "s5": 182.71,
       "rsi2": 5.65,
-      "rankPct": 86.83,
+      "rankPct": 86.8,
       "rsPct": 30.43,
       "strong": true,
       "signal": true,
@@ -7018,15 +7018,15 @@
       "above200": true,
       "s5": 79.21,
       "rsi2": 9.69,
-      "rankPct": 80.64,
+      "rankPct": 80.6,
       "rsPct": 25.46,
       "strong": true,
       "signal": true,
       "buyBelow": 76.54,
       "distPct": 0.0,
       "exitAbove": 79.21,
-      "stop": 70.45,
-      "stopPct": -7.96,
+      "stop": 70.47,
+      "stopPct": -7.93,
       "exitPct": 3.49,
       "status": "איתות קנייה",
       "code": "signal",
@@ -7041,7 +7041,7 @@
       "above200": true,
       "s5": 122.87,
       "rsi2": 6.38,
-      "rankPct": 77.05,
+      "rankPct": 77.0,
       "rsPct": 21.95,
       "strong": true,
       "signal": true,
@@ -7064,7 +7064,7 @@
       "above200": true,
       "s5": 167.71,
       "rsi2": 0.56,
-      "rankPct": 91.42,
+      "rankPct": 91.4,
       "rsPct": 36.27,
       "strong": true,
       "signal": true,
@@ -7087,7 +7087,7 @@
       "above200": true,
       "s5": 88.95,
       "rsi2": 7.08,
-      "rankPct": 90.82,
+      "rankPct": 90.8,
       "rsPct": 35.71,
       "strong": true,
       "signal": true,
@@ -7110,7 +7110,7 @@
       "above200": true,
       "s5": 29.45,
       "rsi2": 1.89,
-      "rankPct": 76.85,
+      "rankPct": 76.8,
       "rsPct": 21.23,
       "strong": true,
       "signal": true,
@@ -7133,7 +7133,7 @@
       "above200": true,
       "s5": 710.5,
       "rsi2": 8.24,
-      "rankPct": 84.63,
+      "rankPct": 84.6,
       "rsPct": 28.63,
       "strong": true,
       "signal": true,
@@ -7156,7 +7156,7 @@
       "above200": true,
       "s5": 380.34,
       "rsi2": 9.44,
-      "rankPct": 97.01,
+      "rankPct": 97.0,
       "rsPct": 49.33,
       "strong": true,
       "signal": true,
@@ -7179,7 +7179,7 @@
       "above200": true,
       "s5": 616.76,
       "rsi2": 9.62,
-      "rankPct": 78.64,
+      "rankPct": 78.6,
       "rsPct": 23.61,
       "strong": true,
       "signal": true,
@@ -7202,7 +7202,7 @@
       "above200": true,
       "s5": 355.62,
       "rsi2": 4.34,
-      "rankPct": 95.61,
+      "rankPct": 95.6,
       "rsPct": 45.1,
       "strong": true,
       "signal": true,
@@ -7225,7 +7225,7 @@
       "above200": true,
       "s5": 667.09,
       "rsi2": 4.71,
-      "rankPct": 94.01,
+      "rankPct": 94.0,
       "rsPct": 41.4,
       "strong": true,
       "signal": true,
@@ -7248,15 +7248,15 @@
       "above200": true,
       "s5": 140.68,
       "rsi2": 6.59,
-      "rankPct": 84.83,
+      "rankPct": 84.8,
       "rsPct": 28.82,
       "strong": true,
       "signal": true,
       "buyBelow": 138.99,
       "distPct": 0.0,
       "exitAbove": 140.68,
-      "stop": 128.3,
-      "stopPct": -7.69,
+      "stop": 128.32,
+      "stopPct": -7.68,
       "exitPct": 1.22,
       "status": "איתות קנייה",
       "code": "signal",
@@ -7294,7 +7294,7 @@
       "above200": true,
       "s5": 112.97,
       "rsi2": 7.6,
-      "rankPct": 83.03,
+      "rankPct": 83.0,
       "rsPct": 28.01,
       "strong": true,
       "signal": true,
@@ -7317,7 +7317,7 @@
       "above200": true,
       "s5": 92.23,
       "rsi2": 4.45,
-      "rankPct": 81.24,
+      "rankPct": 81.2,
       "rsPct": 25.63,
       "strong": true,
       "signal": true,
@@ -7340,7 +7340,7 @@
       "above200": true,
       "s5": 112.76,
       "rsi2": 0.74,
-      "rankPct": 70.66,
+      "rankPct": 70.6,
       "rsPct": 17.68,
       "strong": true,
       "signal": true,
@@ -7363,7 +7363,7 @@
       "above200": true,
       "s5": 242.71,
       "rsi2": 4.2,
-      "rankPct": 94.81,
+      "rankPct": 94.8,
       "rsPct": 43.8,
       "strong": true,
       "signal": true,
@@ -7386,7 +7386,7 @@
       "above200": true,
       "s5": 174.62,
       "rsi2": 4.92,
-      "rankPct": 78.44,
+      "rankPct": 78.4,
       "rsPct": 23.55,
       "strong": true,
       "signal": true,
@@ -7409,7 +7409,7 @@
       "above200": true,
       "s5": 266.88,
       "rsi2": 4.47,
-      "rankPct": 92.02,
+      "rankPct": 92.0,
       "rsPct": 37.98,
       "strong": true,
       "signal": true,
@@ -7432,7 +7432,7 @@
       "above200": true,
       "s5": 247.25,
       "rsi2": 2.64,
-      "rankPct": 80.44,
+      "rankPct": 80.4,
       "rsPct": 25.33,
       "strong": true,
       "signal": true,
@@ -7478,7 +7478,7 @@
       "above200": true,
       "s5": 473.43,
       "rsi2": 0.83,
-      "rankPct": 95.81,
+      "rankPct": 95.8,
       "rsPct": 45.26,
       "strong": true,
       "signal": true,
@@ -7501,7 +7501,7 @@
       "above200": true,
       "s5": 464.15,
       "rsi2": 3.05,
-      "rankPct": 72.85,
+      "rankPct": 72.8,
       "rsPct": 18.96,
       "strong": true,
       "signal": true,
@@ -7547,7 +7547,7 @@
       "above200": true,
       "s5": 131.53,
       "rsi2": 2.07,
-      "rankPct": 73.25,
+      "rankPct": 73.2,
       "rsPct": 19.07,
       "strong": true,
       "signal": true,
@@ -7570,7 +7570,7 @@
       "above200": true,
       "s5": 167.52,
       "rsi2": 2.26,
-      "rankPct": 87.43,
+      "rankPct": 87.4,
       "rsPct": 31.25,
       "strong": true,
       "signal": true,
@@ -7593,7 +7593,7 @@
       "above200": true,
       "s5": 391.51,
       "rsi2": 1.06,
-      "rankPct": 86.63,
+      "rankPct": 86.6,
       "rsPct": 30.28,
       "strong": true,
       "signal": true,
@@ -7616,7 +7616,7 @@
       "above200": true,
       "s5": 417.82,
       "rsi2": 2.66,
-      "rankPct": 96.61,
+      "rankPct": 96.6,
       "rsPct": 48.99,
       "strong": true,
       "signal": true,
@@ -7639,7 +7639,7 @@
       "above200": true,
       "s5": 645.1,
       "rsi2": 9.93,
-      "rankPct": 93.61,
+      "rankPct": 93.6,
       "rsPct": 41.03,
       "strong": true,
       "signal": true,
@@ -7662,7 +7662,7 @@
       "above200": true,
       "s5": 340.47,
       "rsi2": 2.55,
-      "rankPct": 94.21,
+      "rankPct": 94.2,
       "rsPct": 42.1,
       "strong": true,
       "signal": true,
@@ -7685,7 +7685,7 @@
       "above200": true,
       "s5": 241.95,
       "rsi2": 4.54,
-      "rankPct": 71.66,
+      "rankPct": 71.6,
       "rsPct": 18.27,
       "strong": true,
       "signal": true,
@@ -7708,7 +7708,7 @@
       "above200": true,
       "s5": 168.42,
       "rsi2": 8.49,
-      "rankPct": 88.22,
+      "rankPct": 88.2,
       "rsPct": 33.02,
       "strong": true,
       "signal": true,
@@ -7731,7 +7731,7 @@
       "above200": true,
       "s5": 313.41,
       "rsi2": 10.17,
-      "rankPct": 89.02,
+      "rankPct": 89.0,
       "rsPct": 33.83,
       "strong": true,
       "signal": false,
@@ -7754,7 +7754,7 @@
       "above200": true,
       "s5": 290.57,
       "rsi2": 10.36,
-      "rankPct": 92.42,
+      "rankPct": 92.4,
       "rsPct": 38.19,
       "strong": true,
       "signal": false,
@@ -7777,7 +7777,7 @@
       "above200": true,
       "s5": 202.16,
       "rsi2": 10.69,
-      "rankPct": 86.03,
+      "rankPct": 86.0,
       "rsPct": 29.77,
       "strong": true,
       "signal": false,
@@ -7800,7 +7800,7 @@
       "above200": true,
       "s5": 377.59,
       "rsi2": 10.63,
-      "rankPct": 88.42,
+      "rankPct": 88.4,
       "rsPct": 33.21,
       "strong": true,
       "signal": false,
@@ -7823,7 +7823,7 @@
       "above200": true,
       "s5": 31.92,
       "rsi2": 10.68,
-      "rankPct": 90.42,
+      "rankPct": 90.4,
       "rsPct": 35.22,
       "strong": true,
       "signal": false,
@@ -7846,7 +7846,7 @@
       "above200": true,
       "s5": 102.26,
       "rsi2": 11.51,
-      "rankPct": 70.06,
+      "rankPct": 70.0,
       "rsPct": 16.82,
       "strong": true,
       "signal": false,
@@ -7869,7 +7869,7 @@
       "above200": true,
       "s5": 70.58,
       "rsi2": 11.59,
-      "rankPct": 90.02,
+      "rankPct": 90.0,
       "rsPct": 34.78,
       "strong": true,
       "signal": false,
@@ -7892,7 +7892,7 @@
       "above200": true,
       "s5": 1073.06,
       "rsi2": 11.11,
-      "rankPct": 94.61,
+      "rankPct": 94.6,
       "rsPct": 42.67,
       "strong": true,
       "signal": false,
@@ -7938,7 +7938,7 @@
       "above200": true,
       "s5": 63.29,
       "rsi2": 11.64,
-      "rankPct": 88.02,
+      "rankPct": 88.0,
       "rsPct": 32.54,
       "strong": true,
       "signal": false,
@@ -7961,7 +7961,7 @@
       "above200": true,
       "s5": 1388.0,
       "rsi2": 12.13,
-      "rankPct": 83.43,
+      "rankPct": 83.4,
       "rsPct": 28.18,
       "strong": true,
       "signal": false,
@@ -7984,7 +7984,7 @@
       "above200": true,
       "s5": 306.85,
       "rsi2": 12.38,
-      "rankPct": 78.84,
+      "rankPct": 78.8,
       "rsPct": 23.75,
       "strong": true,
       "signal": false,
@@ -8007,7 +8007,7 @@
       "above200": true,
       "s5": 150.28,
       "rsi2": 12.25,
-      "rankPct": 81.84,
+      "rankPct": 81.8,
       "rsPct": 26.28,
       "strong": true,
       "signal": false,
@@ -8030,7 +8030,7 @@
       "above200": true,
       "s5": 433.16,
       "rsi2": 15.38,
-      "rankPct": 93.21,
+      "rankPct": 93.2,
       "rsPct": 40.01,
       "strong": true,
       "signal": false,
@@ -8053,7 +8053,7 @@
       "above200": true,
       "s5": 566.9,
       "rsi2": 16.5,
-      "rankPct": 75.65,
+      "rankPct": 75.6,
       "rsPct": 20.43,
       "strong": true,
       "signal": false,
@@ -8099,7 +8099,7 @@
       "above200": true,
       "s5": 180.75,
       "rsi2": 13.7,
-      "rankPct": 89.42,
+      "rankPct": 89.4,
       "rsPct": 34.2,
       "strong": true,
       "signal": false,
@@ -8122,7 +8122,7 @@
       "above200": true,
       "s5": 685.63,
       "rsi2": 15.91,
-      "rankPct": 96.81,
+      "rankPct": 96.8,
       "rsPct": 49.18,
       "strong": true,
       "signal": false,
@@ -8145,7 +8145,7 @@
       "above200": true,
       "s5": 318.42,
       "rsi2": 19.03,
-      "rankPct": 82.04,
+      "rankPct": 82.0,
       "rsPct": 26.57,
       "strong": true,
       "signal": false,
@@ -8191,7 +8191,7 @@
       "above200": true,
       "s5": 181.88,
       "rsi2": 13.1,
-      "rankPct": 91.82,
+      "rankPct": 91.8,
       "rsPct": 37.71,
       "strong": true,
       "signal": false,
@@ -8237,7 +8237,7 @@
       "above200": true,
       "s5": 102.83,
       "rsi2": 12.67,
-      "rankPct": 79.84,
+      "rankPct": 79.8,
       "rsPct": 24.77,
       "strong": true,
       "signal": false,
@@ -8260,7 +8260,7 @@
       "above200": true,
       "s5": 350.4,
       "rsi2": 13.78,
-      "rankPct": 93.01,
+      "rankPct": 93.0,
       "rsPct": 39.75,
       "strong": true,
       "signal": false,
@@ -8283,7 +8283,7 @@
       "above200": true,
       "s5": 63.05,
       "rsi2": 25.86,
-      "rankPct": 72.06,
+      "rankPct": 72.0,
       "rsPct": 18.34,
       "strong": true,
       "signal": false,
@@ -8306,7 +8306,7 @@
       "above200": true,
       "s5": 141.93,
       "rsi2": 19.44,
-      "rankPct": 85.83,
+      "rankPct": 85.8,
       "rsPct": 29.76,
       "strong": true,
       "signal": false,
@@ -8329,7 +8329,7 @@
       "above200": true,
       "s5": 234.22,
       "rsi2": 30.53,
-      "rankPct": 75.45,
+      "rankPct": 75.4,
       "rsPct": 20.36,
       "strong": true,
       "signal": false,
@@ -8352,7 +8352,7 @@
       "above200": true,
       "s5": 187.35,
       "rsi2": 14.89,
-      "rankPct": 77.84,
+      "rankPct": 77.8,
       "rsPct": 22.84,
       "strong": true,
       "signal": false,
@@ -8375,7 +8375,7 @@
       "above200": true,
       "s5": 181.56,
       "rsi2": 15.99,
-      "rankPct": 73.65,
+      "rankPct": 73.6,
       "rsPct": 19.4,
       "strong": true,
       "signal": false,
@@ -8398,7 +8398,7 @@
       "above200": true,
       "s5": 252.91,
       "rsi2": 19.36,
-      "rankPct": 84.23,
+      "rankPct": 84.2,
       "rsPct": 28.59,
       "strong": true,
       "signal": false,
@@ -8421,7 +8421,7 @@
       "above200": true,
       "s5": 211.27,
       "rsi2": 20.15,
-      "rankPct": 88.82,
+      "rankPct": 88.8,
       "rsPct": 33.79,
       "strong": true,
       "signal": false,
@@ -8467,7 +8467,7 @@
       "above200": true,
       "s5": 105.95,
       "rsi2": 35.66,
-      "rankPct": 85.43,
+      "rankPct": 85.4,
       "rsPct": 29.41,
       "strong": true,
       "signal": false,
@@ -8490,7 +8490,7 @@
       "above200": true,
       "s5": 466.5,
       "rsi2": 27.25,
-      "rankPct": 91.02,
+      "rankPct": 91.0,
       "rsPct": 35.72,
       "strong": true,
       "signal": false,
@@ -8536,7 +8536,7 @@
       "above200": true,
       "s5": 304.87,
       "rsi2": 30.21,
-      "rankPct": 74.85,
+      "rankPct": 74.8,
       "rsPct": 20.15,
       "strong": true,
       "signal": false,
@@ -8559,7 +8559,7 @@
       "above200": true,
       "s5": 113.05,
       "rsi2": 21.04,
-      "rankPct": 81.64,
+      "rankPct": 81.6,
       "rsPct": 26.03,
       "strong": true,
       "signal": false,
@@ -8582,15 +8582,15 @@
       "above200": true,
       "s5": 157.78,
       "rsi2": 72.71,
-      "rankPct": 88.62,
+      "rankPct": 88.6,
       "rsPct": 33.42,
       "strong": true,
       "signal": false,
       "buyBelow": 155.32,
       "distPct": -1.83,
       "exitAbove": 157.78,
-      "stop": 149.84,
-      "stopPct": -5.29,
+      "stop": 149.83,
+      "stopPct": -5.3,
       "exitPct": -0.27,
       "status": "קרובה לאיתות",
       "code": "near",
@@ -8605,7 +8605,7 @@
       "above200": true,
       "s5": 360.23,
       "rsi2": 29.73,
-      "rankPct": 89.82,
+      "rankPct": 89.8,
       "rsPct": 34.74,
       "strong": true,
       "signal": false,
@@ -8628,7 +8628,7 @@
       "above200": true,
       "s5": 205.02,
       "rsi2": 44.42,
-      "rankPct": 74.05,
+      "rankPct": 74.0,
       "rsPct": 19.63,
       "strong": true,
       "signal": false,
@@ -8651,7 +8651,7 @@
       "above200": true,
       "s5": 132.51,
       "rsi2": 53.21,
-      "rankPct": 92.22,
+      "rankPct": 92.2,
       "rsPct": 38.15,
       "strong": true,
       "signal": false,
@@ -8674,7 +8674,7 @@
       "above200": true,
       "s5": 28.19,
       "rsi2": 37.35,
-      "rankPct": 71.46,
+      "rankPct": 71.4,
       "rsPct": 18.15,
       "strong": true,
       "signal": false,
@@ -8697,7 +8697,7 @@
       "above200": true,
       "s5": 176.99,
       "rsi2": 63.06,
-      "rankPct": 85.23,
+      "rankPct": 85.2,
       "rsPct": 29.37,
       "strong": true,
       "signal": false,
@@ -8720,7 +8720,7 @@
       "above200": true,
       "s5": 191.1,
       "rsi2": 33.14,
-      "rankPct": 73.05,
+      "rankPct": 73.0,
       "rsPct": 19.05,
       "strong": true,
       "signal": false,
@@ -8743,7 +8743,7 @@
       "above200": true,
       "s5": 258.81,
       "rsi2": 40.76,
-      "rankPct": 97.41,
+      "rankPct": 97.4,
       "rsPct": 50.97,
       "strong": true,
       "signal": false,
@@ -8766,7 +8766,7 @@
       "above200": true,
       "s5": 104.74,
       "rsi2": 33.97,
-      "rankPct": 81.04,
+      "rankPct": 81.0,
       "rsPct": 25.61,
       "strong": true,
       "signal": false,
@@ -8789,7 +8789,7 @@
       "above200": true,
       "s5": 64.95,
       "rsi2": 34.51,
-      "rankPct": 75.25,
+      "rankPct": 75.2,
       "rsPct": 20.29,
       "strong": true,
       "signal": false,
@@ -8812,7 +8812,7 @@
       "above200": true,
       "s5": 77.23,
       "rsi2": 28.44,
-      "rankPct": 70.86,
+      "rankPct": 70.8,
       "rsPct": 17.95,
       "strong": true,
       "signal": false,
@@ -8835,7 +8835,7 @@
       "above200": true,
       "s5": 55.67,
       "rsi2": 21.33,
-      "rankPct": 91.22,
+      "rankPct": 91.2,
       "rsPct": 35.77,
       "strong": true,
       "signal": false,
@@ -8858,7 +8858,7 @@
       "above200": true,
       "s5": 366.81,
       "rsi2": 40.11,
-      "rankPct": 78.24,
+      "rankPct": 78.2,
       "rsPct": 23.52,
       "strong": true,
       "signal": false,
@@ -8881,7 +8881,7 @@
       "above200": true,
       "s5": 363.44,
       "rsi2": 52.92,
-      "rankPct": 70.46,
+      "rankPct": 70.4,
       "rsPct": 17.54,
       "strong": true,
       "signal": false,
@@ -8904,7 +8904,7 @@
       "above200": true,
       "s5": 226.88,
       "rsi2": 36.42,
-      "rankPct": 87.23,
+      "rankPct": 87.2,
       "rsPct": 31.07,
       "strong": true,
       "signal": false,
@@ -8927,7 +8927,7 @@
       "above200": true,
       "s5": 26.65,
       "rsi2": 28.41,
-      "rankPct": 73.45,
+      "rankPct": 73.4,
       "rsPct": 19.26,
       "strong": true,
       "signal": false,
@@ -8950,7 +8950,7 @@
       "above200": true,
       "s5": 261.93,
       "rsi2": 40.93,
-      "rankPct": 72.26,
+      "rankPct": 72.2,
       "rsPct": 18.36,
       "strong": true,
       "signal": false,
@@ -8973,7 +8973,7 @@
       "above200": true,
       "s5": 476.37,
       "rsi2": 53.23,
-      "rankPct": 95.21,
+      "rankPct": 95.2,
       "rsPct": 44.18,
       "strong": true,
       "signal": false,
@@ -8996,7 +8996,7 @@
       "above200": true,
       "s5": 185.66,
       "rsi2": 24.29,
-      "rankPct": 95.01,
+      "rankPct": 95.0,
       "rsPct": 44.13,
       "strong": true,
       "signal": false,
@@ -9019,7 +9019,7 @@
       "above200": true,
       "s5": 52.45,
       "rsi2": 29.37,
-      "rankPct": 76.45,
+      "rankPct": 76.4,
       "rsPct": 20.76,
       "strong": true,
       "signal": false,
@@ -9065,7 +9065,7 @@
       "above200": true,
       "s5": 221.94,
       "rsi2": 33.99,
-      "rankPct": 89.22,
+      "rankPct": 89.2,
       "rsPct": 33.98,
       "strong": true,
       "signal": false,
@@ -9088,7 +9088,7 @@
       "above200": true,
       "s5": 193.77,
       "rsi2": 39.38,
-      "rankPct": 70.26,
+      "rankPct": 70.2,
       "rsPct": 17.24,
       "strong": true,
       "signal": false,
@@ -9111,7 +9111,7 @@
       "above200": true,
       "s5": 476.17,
       "rsi2": 61.75,
-      "rankPct": 87.03,
+      "rankPct": 87.0,
       "rsPct": 30.58,
       "strong": true,
       "signal": false,
@@ -9134,7 +9134,7 @@
       "above200": true,
       "s5": 110.51,
       "rsi2": 31.68,
-      "rankPct": 84.03,
+      "rankPct": 84.0,
       "rsPct": 28.51,
       "strong": true,
       "signal": false,
@@ -9157,7 +9157,7 @@
       "above200": true,
       "s5": 116.88,
       "rsi2": 54.82,
-      "rankPct": 96.41,
+      "rankPct": 96.4,
       "rsPct": 48.46,
       "strong": true,
       "signal": false,
@@ -9180,7 +9180,7 @@
       "above200": true,
       "s5": 25.66,
       "rsi2": 37.48,
-      "rankPct": 85.63,
+      "rankPct": 85.6,
       "rsPct": 29.48,
       "strong": true,
       "signal": false,
@@ -9203,7 +9203,7 @@
       "above200": true,
       "s5": 174.65,
       "rsi2": 23.57,
-      "rankPct": 74.45,
+      "rankPct": 74.4,
       "rsPct": 19.77,
       "strong": true,
       "signal": false,
@@ -9226,7 +9226,7 @@
       "above200": true,
       "s5": 195.17,
       "rsi2": 37.9,
-      "rankPct": 95.41,
+      "rankPct": 95.4,
       "rsPct": 44.49,
       "strong": true,
       "signal": false,
@@ -9249,7 +9249,7 @@
       "above200": true,
       "s5": 39.21,
       "rsi2": 19.28,
-      "rankPct": 77.25,
+      "rankPct": 77.2,
       "rsPct": 22.29,
       "strong": true,
       "signal": false,
@@ -9272,7 +9272,7 @@
       "above200": true,
       "s5": 106.4,
       "rsi2": 49.3,
-      "rankPct": 83.83,
+      "rankPct": 83.8,
       "rsPct": 28.25,
       "strong": true,
       "signal": false,
@@ -9318,7 +9318,7 @@
       "above200": true,
       "s5": 210.73,
       "rsi2": 81.28,
-      "rankPct": 80.04,
+      "rankPct": 80.0,
       "rsPct": 24.84,
       "strong": true,
       "signal": false,
@@ -9341,7 +9341,7 @@
       "above200": true,
       "s5": 146.83,
       "rsi2": 37.66,
-      "rankPct": 91.62,
+      "rankPct": 91.6,
       "rsPct": 36.42,
       "strong": true,
       "signal": false,
@@ -9364,7 +9364,7 @@
       "above200": true,
       "s5": 205.68,
       "rsi2": 35.06,
-      "rankPct": 82.44,
+      "rankPct": 82.4,
       "rsPct": 27.48,
       "strong": true,
       "signal": false,
@@ -9387,7 +9387,7 @@
       "above200": true,
       "s5": 118.24,
       "rsi2": 43.21,
-      "rankPct": 96.21,
+      "rankPct": 96.2,
       "rsPct": 47.53,
       "strong": true,
       "signal": false,
@@ -9410,7 +9410,7 @@
       "above200": true,
       "s5": 252.54,
       "rsi2": 81.12,
-      "rankPct": 82.24,
+      "rankPct": 82.2,
       "rsPct": 27.27,
       "strong": true,
       "signal": false,
@@ -9433,7 +9433,7 @@
       "above200": true,
       "s5": 304.12,
       "rsi2": 31.88,
-      "rankPct": 75.85,
+      "rankPct": 75.8,
       "rsPct": 20.56,
       "strong": true,
       "signal": false,
@@ -9456,7 +9456,7 @@
       "above200": true,
       "s5": 169.05,
       "rsi2": 86.33,
-      "rankPct": 72.46,
+      "rankPct": 72.4,
       "rsPct": 18.43,
       "strong": true,
       "signal": false,
@@ -9479,7 +9479,7 @@
       "above200": true,
       "s5": 326.26,
       "rsi2": 46.41,
-      "rankPct": 72.65,
+      "rankPct": 72.6,
       "rsPct": 18.83,
       "strong": true,
       "signal": false,
@@ -9502,7 +9502,7 @@
       "above200": true,
       "s5": 177.07,
       "rsi2": 44.89,
-      "rankPct": 84.43,
+      "rankPct": 84.4,
       "rsPct": 28.6,
       "strong": true,
       "signal": false,
@@ -9525,7 +9525,7 @@
       "above200": true,
       "s5": 550.42,
       "rsi2": 77.5,
-      "rankPct": 94.41,
+      "rankPct": 94.4,
       "rsPct": 42.59,
       "strong": true,
       "signal": false,
@@ -9548,7 +9548,7 @@
       "above200": true,
       "s5": 531.31,
       "rsi2": 57.91,
-      "rankPct": 79.44,
+      "rankPct": 79.4,
       "rsPct": 24.68,
       "strong": true,
       "signal": false,
@@ -9571,7 +9571,7 @@
       "above200": true,
       "s5": 326.67,
       "rsi2": 70.67,
-      "rankPct": 83.23,
+      "rankPct": 83.2,
       "rsPct": 28.04,
       "strong": true,
       "signal": false,
@@ -9594,7 +9594,7 @@
       "above200": true,
       "s5": 186.96,
       "rsi2": 39.84,
-      "rankPct": 93.41,
+      "rankPct": 93.4,
       "rsPct": 40.83,
       "strong": true,
       "signal": false,
@@ -9617,7 +9617,7 @@
       "above200": true,
       "s5": 101.4,
       "rsi2": 58.12,
-      "rankPct": 92.81,
+      "rankPct": 92.8,
       "rsPct": 38.97,
       "strong": true,
       "signal": false,
@@ -9640,7 +9640,7 @@
       "above200": true,
       "s5": 109.45,
       "rsi2": 43.15,
-      "rankPct": 97.21,
+      "rankPct": 97.2,
       "rsPct": 50.67,
       "strong": true,
       "signal": false,
@@ -9663,7 +9663,7 @@
       "above200": true,
       "s5": 136.73,
       "rsi2": 86.19,
-      "rankPct": 82.83,
+      "rankPct": 82.8,
       "rsPct": 27.92,
       "strong": true,
       "signal": false,
@@ -9686,7 +9686,7 @@
       "above200": true,
       "s5": 19.7,
       "rsi2": 58.72,
-      "rankPct": 85.03,
+      "rankPct": 85.0,
       "rsPct": 28.94,
       "strong": true,
       "signal": false,
@@ -9709,7 +9709,7 @@
       "above200": true,
       "s5": 76.78,
       "rsi2": 79.01,
-      "rankPct": 76.05,
+      "rankPct": 76.0,
       "rsPct": 20.65,
       "strong": true,
       "signal": false,
@@ -9732,7 +9732,7 @@
       "above200": true,
       "s5": 118.43,
       "rsi2": 89.91,
-      "rankPct": 83.63,
+      "rankPct": 83.6,
       "rsPct": 28.2,
       "strong": true,
       "signal": false,
@@ -9755,7 +9755,7 @@
       "above200": true,
       "s5": 92.24,
       "rsi2": 75.38,
-      "rankPct": 80.24,
+      "rankPct": 80.2,
       "rsPct": 25.29,
       "strong": true,
       "signal": false,
@@ -9778,7 +9778,7 @@
       "above200": true,
       "s5": 661.52,
       "rsi2": 40.52,
-      "rankPct": 71.86,
+      "rankPct": 71.8,
       "rsPct": 18.29,
       "strong": true,
       "signal": false,
@@ -9801,7 +9801,7 @@
       "above200": true,
       "s5": 237.11,
       "rsi2": 74.14,
-      "rankPct": 87.82,
+      "rankPct": 87.8,
       "rsPct": 32.14,
       "strong": true,
       "signal": false,
@@ -9824,7 +9824,7 @@
       "above200": true,
       "s5": 15.36,
       "rsi2": 78.49,
-      "rankPct": 74.65,
+      "rankPct": 74.6,
       "rsPct": 20.08,
       "strong": true,
       "signal": false,
@@ -9832,7 +9832,7 @@
       "distPct": null,
       "exitAbove": 15.36,
       "stop": 13.54,
-      "stopPct": -13.81,
+      "stopPct": -13.8,
       "exitPct": -2.22,
       "status": "במעקב - עוד לא",
       "code": "wait",
@@ -9847,7 +9847,7 @@
       "above200": true,
       "s5": 85.54,
       "rsi2": 61.35,
-      "rankPct": 71.06,
+      "rankPct": 71.0,
       "rsPct": 18.02,
       "strong": true,
       "signal": false,
@@ -9870,7 +9870,7 @@
       "above200": true,
       "s5": 35.06,
       "rsi2": 52.76,
-      "rankPct": 77.64,
+      "rankPct": 77.6,
       "rsPct": 22.77,
       "strong": true,
       "signal": false,
@@ -9893,7 +9893,7 @@
       "above200": false,
       "s5": 127.88,
       "rsi2": 17.91,
-      "rankPct": 4.99,
+      "rankPct": 5.0,
       "rsPct": -34.52,
       "strong": false,
       "signal": false,
@@ -9916,7 +9916,7 @@
       "above200": false,
       "s5": 354.67,
       "rsi2": 77.84,
-      "rankPct": 27.94,
+      "rankPct": 28.0,
       "rsPct": -4.68,
       "strong": false,
       "signal": false,
@@ -9932,26 +9932,26 @@
     },
     {
       "ticker": "DLEKG.TA",
-      "price": 7850.0,
-      "close": 7850.0,
+      "price": 8020.0,
+      "close": 8020.0,
       "chgPct": 0.0,
-      "s200": 8841.37,
+      "s200": 8849.69,
       "above200": false,
-      "s5": 8007.8,
-      "rsi2": 9.88,
-      "rankPct": 35.73,
-      "rsPct": -3.75,
+      "s5": 8029.0,
+      "rsi2": 32.59,
+      "rankPct": 38.72,
+      "rsPct": -1.03,
       "strong": false,
       "signal": false,
       "buyBelow": null,
       "distPct": null,
-      "exitAbove": 8007.8,
-      "stop": 7203.16,
-      "stopPct": -8.24,
-      "exitPct": 2.01,
+      "exitAbove": 8029.0,
+      "stop": 7337.82,
+      "stopPct": -8.51,
+      "exitPct": 0.11,
       "status": "מתחת לממוצע 200",
       "code": "trend",
-      "day": "2026-12-14"
+      "day": "2026-12-11"
     }
   ],
   "rsFilter": "top30",
