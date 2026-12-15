@@ -1,5 +1,5 @@
 {
-  "updatedAt": "15/12 04:16 UTC",
+  "updatedAt": "15/12 04:31 UTC",
   "targetPct": 6.0,
   "mode": "auto",
   "scannedCount": 77,
@@ -85,7 +85,7 @@
       "scannedTs": 1797308165.0183015,
       "scannedAt": "15/12 04:16 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "ABNB",
@@ -165,10 +165,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "V",
@@ -248,10 +248,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "GE",
@@ -334,7 +334,90 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
+    },
+    {
+      "ticker": "META",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 2,
+        "negHits": 2,
+        "items": [
+          {
+            "title": "Google and Meta Still Need Oracle’s GPUs: Oracle Co-CEO Says ‘Sharing That Kind of Buffer’ Beats Building for Peak Demand",
+            "link": "https://finance.yahoo.com/technology/ai/articles/google-meta-still-oracle-gpus-030505017.html?.tsrc=rss",
+            "published": "Tue, 15 Dec 2026 03:05:05 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Opinion: “Ads Based Companies Might Do Very Well” as AI Floods the Market, per Andon Labs. Time to Buy Meta?",
+            "link": "https://www.tikr.com/blog/opinion-ads-based-companies-might-do-very-well-as-ai-floods-the-market-per-andon-labs-time-to-buy-meta?ref=yahoofinance&tlnk=yf-261214-v33m99mf&.tsrc=rss",
+            "published": "Tue, 15 Dec 2026 00:36:15 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Meta's $1M Investment the First of $120M Commitment to the Power To Care, Supporting Entergy Louisiana Customers in Need",
+            "link": "https://finance.yahoo.com/energy/articles/metas-1m-investment-first-120m-224500278.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 22:45:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Update: Meta Platforms Must Keep WhatsApp Open to Rival AI Agents Pending UK Investigation, CMA Says",
+            "link": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-must-keep-whatsapp-223951911.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 22:39:51 +0000",
+            "tone": "NEGATIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Communication Services",
+      "price": 659.14,
+      "changePct": -4.03,
+      "bullCount": 55,
+      "bearCount": 0,
+      "scorePct": 90.0,
+      "weightedScore": 0.9,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.40 | יעד אנליסטים: $842.92",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 55,
+        "warned": 10,
+        "failed": 0
+      },
+      "breakoutLevel": 687.25,
+      "supportLevel": 642.66,
+      "entry": 647.28,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $647.28)",
+      "deltaToEntryPct": -1.8,
+      "stopLoss": 637.52,
+      "stopPct": 1.5,
+      "targetPrice": 687.25,
+      "targetPct": 6.2,
+      "recommendedExit": 687.25,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $687.25 | סטופ $637.52",
+      "rrRatio": 4.1,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
+      "nearEntry": true,
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "SHOP",
@@ -414,10 +497,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "SPOT",
@@ -472,7 +555,7 @@
       "weightedScore": 0.878,
       "gateVerdict": "המתן לפריצה בשער",
       "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $659.73 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.67 | יעד אנליסטים: $638.92",
+      "analystSummary": "ממוצע המלצות: 1.67 | יעד אנליסטים: $638.85",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
@@ -497,10 +580,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "MCD",
@@ -583,90 +666,7 @@
       "scannedTs": 1797304566.3402514,
       "scannedAt": "15/12 03:16 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
-    },
-    {
-      "ticker": "META",
-      "news": {
-        "count": 6,
-        "tone": "NEGATIVE",
-        "summaryHe": "ידיעות שליליות (2 מול 0)",
-        "posHits": 0,
-        "negHits": 2,
-        "items": [
-          {
-            "title": "Opinion: “Ads Based Companies Might Do Very Well” as AI Floods the Market, per Andon Labs. Time to Buy Meta?",
-            "link": "https://www.tikr.com/blog/opinion-ads-based-companies-might-do-very-well-as-ai-floods-the-market-per-andon-labs-time-to-buy-meta?ref=yahoofinance&tlnk=yf-261214-v33m99mf&.tsrc=rss",
-            "published": "Tue, 15 Dec 2026 00:36:15 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Meta's $1M Investment the First of $120M Commitment to the Power To Care, Supporting Entergy Louisiana Customers in Need",
-            "link": "https://finance.yahoo.com/energy/articles/metas-1m-investment-first-120m-224500278.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 22:45:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Update: Meta Platforms Must Keep WhatsApp Open to Rival AI Agents Pending UK Investigation, CMA Says",
-            "link": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-must-keep-whatsapp-223951911.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 22:39:51 +0000",
-            "tone": "NEGATIVE"
-          },
-          {
-            "title": "Update: US Equity Indexes Drop as Hacking, Outages Hit Big Tech",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-hacking-214705431.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 21:47:05 +0000",
-            "tone": "NEGATIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Communication Services",
-      "price": 659.14,
-      "changePct": -4.03,
-      "bullCount": 52,
-      "bearCount": 0,
-      "scorePct": 87.0,
-      "weightedScore": 0.87,
-      "gateVerdict": "לא להיכנס",
-      "waitInstruction": "לא להיכנס — להמתין שירד לשער $642.66 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.40 | יעד אנליסטים: $842.92",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 52,
-        "warned": 13,
-        "failed": 0
-      },
-      "breakoutLevel": 687.25,
-      "supportLevel": 642.66,
-      "entry": 642.66,
-      "entryType": "להמתין שירד לשער $642.66 ואז להיכנס",
-      "deltaToEntryPct": -2.5,
-      "stopLoss": 616.95,
-      "stopPct": 4.0,
-      "targetPrice": 681.22,
-      "targetPct": 6.0,
-      "recommendedExit": 681.22,
-      "exitAction": "המתן לשער כניסה",
-      "exitReason": "בכניסה ב-$642.66: יעד $681.22 | סטופ $616.95",
-      "rrRatio": 1.5,
-      "sentiment": {
-        "code": "BEARISH",
-        "label": "דובי/המתנה"
-      },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
-      "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "DIS",
@@ -749,7 +749,7 @@
       "scannedTs": 1797304566.3402514,
       "scannedAt": "15/12 03:16 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "AFRM",
@@ -832,7 +832,7 @@
       "scannedTs": 1797304566.3402514,
       "scannedAt": "15/12 03:16 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "NFLX",
@@ -843,6 +843,12 @@
         "posHits": 1,
         "negHits": 2,
         "items": [
+          {
+            "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data — ORCL, NFLX, NVAX, USAR Stocks In Focus",
+            "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-as-oracle-results-lift-sentiment-ahead-of-ppi-data-orcl-nflx-nvax-usar-stocks-in-focus/cN5UVsdRaG3?.tsrc=rss",
+            "published": "Tue, 15 Dec 2026 02:52:24 +0000",
+            "tone": "NEUTRAL"
+          },
           {
             "title": "Netflix Stock Jumped in a Week When the S&P 500 Sank. History Says What Came Next the Other 6 Times It Happened.",
             "link": "https://www.fool.com/investing/2026/12/14/netflix-stock-jumped-in-a-week-when-the-s-and-p-500-sank-history-says-what-came-next-the-other-6-times-it-happened/?.tsrc=rss",
@@ -860,12 +866,6 @@
             "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-netflix-falls-on-analyst-price-target-cut-and-heavy-sports-rights-spending/?.tsrc=rss",
             "published": "Mon, 14 Dec 2026 22:15:55 +0000",
             "tone": "NEGATIVE"
-          },
-          {
-            "title": "Netflix Stock’s Correction Deepens as Piper Sandler Turns Neutral",
-            "link": "https://www.barchart.com/story/news/9277742/netflix-stocks-correction-deepens-as-piper-sandler-turns-neutral?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 19:09:18 +0000",
-            "tone": "NEUTRAL"
           }
         ]
       },
@@ -912,10 +912,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "MA",
@@ -995,10 +995,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "DRI",
@@ -1078,10 +1078,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "MU",
@@ -1164,7 +1164,7 @@
       "scannedTs": 1797308165.0183015,
       "scannedAt": "15/12 04:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "PLTR",
@@ -1244,10 +1244,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "AMZN",
@@ -1271,16 +1271,16 @@
             "tone": "POSITIVE"
           },
           {
+            "title": "How to Play IBM Stock as IBM Partners With Amazon on Red-Hot AI Agents",
+            "link": "https://www.barchart.com/story/news/9280320/how-to-play-ibm-stock-as-ibm-partners-with-amazon-on-red-hot-ai-agents?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 22:15:35 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
             "title": "SOCAL AMAZON WORKERS WALK OUT, ANNOUNCE TEAMSTERS UNION DRIVE AT REDLANDS WAREHOUSE",
             "link": "https://finance.yahoo.com/small-business/articles/socal-amazon-workers-walk-announce-204900067.html?.tsrc=rss",
             "published": "Mon, 14 Dec 2026 20:49:00 +0000",
             "tone": "NEUTRAL"
-          },
-          {
-            "title": "How Much Of Amazon's Profit Is Really Anthropic?",
-            "link": "https://www.trefis.com/stock/amzn/articles/634509/how-much-of-amazon-s-profit-is-really-anthropic/2026-12-14?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 19:25:10 +0000",
-            "tone": "POSITIVE"
           }
         ]
       },
@@ -1327,10 +1327,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "BKNG",
@@ -1410,10 +1410,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "COST",
@@ -1493,10 +1493,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "TGT",
@@ -1576,10 +1576,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "LLY",
@@ -1662,7 +1662,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "LI",
@@ -1745,7 +1745,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "TTD",
@@ -1825,10 +1825,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "HD",
@@ -1908,10 +1908,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "ALLE",
@@ -1991,10 +1991,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "SBUX",
@@ -2074,10 +2074,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "DDOG",
@@ -2157,10 +2157,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "NOW",
@@ -2243,7 +2243,7 @@
       "scannedTs": 1797308165.0183015,
       "scannedAt": "15/12 04:16 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "GM",
@@ -2326,7 +2326,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "PANW",
@@ -2409,7 +2409,7 @@
       "scannedTs": 1797308165.0183015,
       "scannedAt": "15/12 04:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "XPEV",
@@ -2492,7 +2492,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "NIO",
@@ -2575,7 +2575,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "UBER",
@@ -2655,10 +2655,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "HOOD",
@@ -2741,7 +2741,7 @@
       "scannedTs": 1797304566.3402514,
       "scannedAt": "15/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "CAT",
@@ -2824,7 +2824,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "WMT",
@@ -2904,10 +2904,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "ADBE",
@@ -2990,7 +2990,7 @@
       "scannedTs": 1797308165.0183015,
       "scannedAt": "15/12 04:16 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "NVDA",
@@ -3001,6 +3001,12 @@
         "posHits": 1,
         "negHits": 1,
         "items": [
+          {
+            "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead)",
+            "link": "https://www.fool.com/investing/2026/12/14/prediction-nvidia-stock-could-go-parabolic-in-2027-but-it-has-nothing-to-do-with-artificial-intelligence-ai-hint-watch-this-other-metric-instead/?.tsrc=rss",
+            "published": "Tue, 15 Dec 2026 04:20:02 +0000",
+            "tone": "NEUTRAL"
+          },
           {
             "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
             "link": "https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html?.tsrc=rss",
@@ -3017,12 +3023,6 @@
             "title": "‘Bank of Nvidia’ is closed and top analysts are finally noticing",
             "link": "https://www.thestreet.com/investing/stocks/bank-of-nvidia-is-closed-and-top-analysts-are-finally-noticing?.tsrc=rss",
             "published": "Tue, 15 Dec 2026 03:17:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "3 Stocks Retail Investors Are Watching for AI Data Center Power Demand",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-retail-investors-watching-031410817.html?.tsrc=rss",
-            "published": "Tue, 15 Dec 2026 03:14:10 +0000",
             "tone": "NEUTRAL"
           }
         ]
@@ -3070,10 +3070,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "NKE",
@@ -3153,10 +3153,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "ORCL",
@@ -3239,7 +3239,7 @@
       "scannedTs": 1797308165.0183015,
       "scannedAt": "15/12 04:16 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "MRNA",
@@ -3319,10 +3319,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "RIVN",
@@ -3405,7 +3405,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "SNOW",
@@ -3488,7 +3488,7 @@
       "scannedTs": 1797308165.0183015,
       "scannedAt": "15/12 04:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "AAPL",
@@ -3568,10 +3568,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "DLEKG.TA",
@@ -3651,10 +3651,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "AMD",
@@ -3737,7 +3737,7 @@
       "scannedTs": 1797308165.0183015,
       "scannedAt": "15/12 04:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "JNJ",
@@ -3820,7 +3820,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "MDB",
@@ -3900,10 +3900,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "PYPL",
@@ -3986,7 +3986,7 @@
       "scannedTs": 1797304566.3402514,
       "scannedAt": "15/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "CVX",
@@ -4069,7 +4069,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "MSFT",
@@ -4149,10 +4149,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "XOM",
@@ -4235,7 +4235,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "GS",
@@ -4318,7 +4318,7 @@
       "scannedTs": 1797304566.3402514,
       "scannedAt": "15/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "UNH",
@@ -4398,10 +4398,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "DE",
@@ -4484,7 +4484,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "JPM",
@@ -4567,7 +4567,7 @@
       "scannedTs": 1797304566.3402514,
       "scannedAt": "15/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "SOFI",
@@ -4650,7 +4650,7 @@
       "scannedTs": 1797304566.3402514,
       "scannedAt": "15/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "CRM",
@@ -4733,17 +4733,23 @@
       "scannedTs": 1797308165.0183015,
       "scannedAt": "15/12 04:16 UTC",
       "nearEntry": true,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "GOOGL",
       "news": {
         "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 2,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (4 מול 1)",
+        "posHits": 4,
         "negHits": 1,
         "items": [
+          {
+            "title": "Google and Meta Still Need Oracle’s GPUs: Oracle Co-CEO Says ‘Sharing That Kind of Buffer’ Beats Building for Peak Demand",
+            "link": "https://finance.yahoo.com/technology/ai/articles/google-meta-still-oracle-gpus-030505017.html?.tsrc=rss",
+            "published": "Tue, 15 Dec 2026 03:05:05 +0000",
+            "tone": "POSITIVE"
+          },
           {
             "title": "Wall Street makes bold call on Anthropic stock after 46% rally",
             "link": "https://www.thestreet.com/investing/wall-street-bullish-on-anthropic-stock-after-46-percent-rally?.tsrc=rss",
@@ -4761,12 +4767,6 @@
             "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-blue-chip-stocks-011711414.html?.tsrc=rss",
             "published": "Tue, 15 Dec 2026 01:17:11 +0000",
             "tone": "NEUTRAL"
-          },
-          {
-            "title": "Market Chatter: Nscale Explored Reverse Merger With Ionic Digital for Stock Listing, Cash; Talks Ended Without Deal",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nscale-explored-reverse-010610094.html?.tsrc=rss",
-            "published": "Tue, 15 Dec 2026 01:06:10 +0000",
-            "tone": "POSITIVE"
           }
         ]
       },
@@ -4813,10 +4813,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797302767.5061243,
-      "scannedAt": "15/12 02:46 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "INTC",
@@ -4899,7 +4899,7 @@
       "scannedTs": 1797308165.0183015,
       "scannedAt": "15/12 04:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "QCOM",
@@ -4982,7 +4982,7 @@
       "scannedTs": 1797308165.0183015,
       "scannedAt": "15/12 04:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "SLB",
@@ -5065,7 +5065,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "UPST",
@@ -5148,7 +5148,7 @@
       "scannedTs": 1797304566.3402514,
       "scannedAt": "15/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "SMCI",
@@ -5231,7 +5231,7 @@
       "scannedTs": 1797308165.0183015,
       "scannedAt": "15/12 04:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "CRWD",
@@ -5314,7 +5314,7 @@
       "scannedTs": 1797308165.0183015,
       "scannedAt": "15/12 04:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "BAC",
@@ -5397,7 +5397,7 @@
       "scannedTs": 1797304566.3402514,
       "scannedAt": "15/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "OXY",
@@ -5480,7 +5480,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "COIN",
@@ -5563,7 +5563,7 @@
       "scannedTs": 1797304566.3402514,
       "scannedAt": "15/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "TSLA",
@@ -5643,10 +5643,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "RVTY",
@@ -5726,10 +5726,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "BA",
@@ -5812,7 +5812,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "SWK",
@@ -5892,10 +5892,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "ARM",
@@ -5978,7 +5978,7 @@
       "scannedTs": 1797308165.0183015,
       "scannedAt": "15/12 04:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "GPN",
@@ -6058,10 +6058,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797308165.0183015,
-      "scannedAt": "15/12 04:16 UTC",
+      "scannedTs": 1797309063.519746,
+      "scannedAt": "15/12 04:31 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "LCID",
@@ -6144,7 +6144,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "F",
@@ -6227,7 +6227,7 @@
       "scannedTs": 1797306363.983906,
       "scannedAt": "15/12 03:46 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "MSTR",
@@ -6310,7 +6310,7 @@
       "scannedTs": 1797304566.3402514,
       "scannedAt": "15/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     },
     {
       "ticker": "MARA",
@@ -6393,7 +6393,7 @@
       "scannedTs": 1797304566.3402514,
       "scannedAt": "15/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "15/12 04:16 UTC"
+      "priceAt": "15/12 04:31 UTC"
     }
   ],
   "rsi2": [
