@@ -50,13 +50,13 @@
       "created_at": "29/11 21:05 UTC",
       "target": 16.18,
       "stop": 13.69,
-      "last_price": 14.53,
-      "last_ts": 1797345000.0,
+      "last_price": 14.48,
+      "last_ts": 1797345900.0,
       "fill": 14.26,
       "shares": 70.1262,
       "opened_at": "07/12 20:31 UTC",
-      "unrealized_dollar": 18.93,
-      "unrealized_pct": 1.89
+      "unrealized_dollar": 15.43,
+      "unrealized_pct": 1.54
     },
     "1795986825301": {
       "id": 1795986825301,
@@ -70,19 +70,19 @@
       "created_at": "29/11 21:14 UTC",
       "target": 451.03,
       "stop": 419.64,
-      "last_price": 427.2,
-      "last_ts": 1797345000.0,
+      "last_price": 425.1,
+      "last_ts": 1797345900.0,
       "fill": 425.5,
       "shares": 2.3502,
       "opened_at": "01/12 17:27 UTC",
-      "unrealized_dollar": 3.98,
-      "unrealized_pct": 0.4
+      "unrealized_dollar": -0.94,
+      "unrealized_pct": -0.09
     },
     "1795987836796": {
       "id": 1795987836796,
       "owner": "ידני",
       "ticker": "MA",
-      "status": "open",
+      "status": "closed",
       "side": "below",
       "entry": 660.74,
       "amount": 1000.0,
@@ -94,9 +94,16 @@
       "fill": 660.74,
       "shares": 1.5135,
       "opened_at": "01/12 03:26 UTC",
-      "last_ts": 1797345000.0,
+      "last_ts": 1797345900.0,
       "unrealized_dollar": -8.61,
-      "unrealized_pct": -0.86
+      "unrealized_pct": -0.86,
+      "exit": 652.81,
+      "reason": "פגעה בסטופ לוס",
+      "closed_at": "15/12 14:46 UTC",
+      "closed_ts": 1797346006.0278373,
+      "pnl_dollar": -12.0,
+      "pnl_pct": -1.2,
+      "result": "LOSS"
     },
     "1795990490213": {
       "id": 1795990490213,
@@ -163,13 +170,13 @@
       "created_at": "01/12 17:51 UTC",
       "target": 417.27,
       "stop": 334.38,
-      "last_price": 340.24,
-      "last_ts": 1797345000.0,
+      "last_price": 339.37,
+      "last_ts": 1797345900.0,
       "fill": 348.31,
       "shares": 2.871,
       "opened_at": "01/12 19:31 UTC",
-      "unrealized_dollar": -23.17,
-      "unrealized_pct": -2.32
+      "unrealized_dollar": -25.67,
+      "unrealized_pct": -2.57
     },
     "1796148158520": {
       "id": 1796148158520,
@@ -209,8 +216,8 @@
       "created_at": "01/12 20:01 UTC",
       "target": 198.05,
       "stop": 154.01,
-      "last_ts": 1797345000.0,
-      "last_price": 122.88
+      "last_ts": 1797345900.0,
+      "last_price": 123.06
     },
     "1796155231392": {
       "id": 1796155231392,
@@ -260,13 +267,13 @@
       "created_at": "02/12 18:12 UTC",
       "target": 194.0,
       "stop": 175.7,
-      "last_price": 185.42,
-      "last_ts": 1797345000.0,
+      "last_price": 184.56,
+      "last_ts": 1797345900.0,
       "fill": 181.33,
       "shares": 5.2943,
       "opened_at": "03/12 14:31 UTC",
-      "unrealized_dollar": 21.65,
-      "unrealized_pct": 2.26
+      "unrealized_dollar": 17.1,
+      "unrealized_pct": 1.78
     },
     "1796333567565": {
       "id": 1796333567565,
@@ -345,27 +352,27 @@
       "created_at": "06/12 21:18 UTC",
       "target": 471.26,
       "stop": 400.95,
-      "last_price": 433.46,
-      "last_ts": 1797345000.0,
+      "last_price": 433.58,
+      "last_ts": 1797345900.0,
       "fill": 450.0,
       "shares": 2.2222,
       "opened_at": "10/12 16:47 UTC",
-      "unrealized_dollar": -36.74,
-      "unrealized_pct": -3.67
+      "unrealized_dollar": -36.49,
+      "unrealized_pct": -3.65
     }
   },
   "summary": {
     "initial_capital": 10000.0,
-    "cash": 2920.04,
-    "realized_pnl": -119.95,
-    "unrealized_pnl": -23.96,
-    "total_equity": 9856.09,
-    "total_pnl": -143.91,
-    "total_pnl_pct": -1.44,
-    "win_rate": 28.6,
-    "open_count": 6,
+    "cash": 3908.04,
+    "realized_pnl": -131.95,
+    "unrealized_pnl": -30.57,
+    "total_equity": 9837.48,
+    "total_pnl": -162.52,
+    "total_pnl_pct": -1.63,
+    "win_rate": 25.0,
+    "open_count": 5,
     "pending_count": 1,
-    "closed_count": 7,
-    "updated_at": "15/12 14:32 UTC"
+    "closed_count": 8,
+    "updated_at": "15/12 14:46 UTC"
   }
 }
