@@ -1,5 +1,5 @@
 {
-  "updatedAt": "17/12 03:46 UTC",
+  "updatedAt": "17/12 04:01 UTC",
   "targetPct": 6.0,
   "mode": "auto",
   "scannedCount": 77,
@@ -85,7 +85,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "SHOP",
@@ -168,7 +168,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "AVGO",
@@ -186,22 +186,22 @@
             "tone": "NEUTRAL"
           },
           {
+            "title": "Broadcom (AVGO) Stock Fair Value Edges Lower As Analysts Weigh AI Strength And Valuation",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-fair-value-021137749.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 02:11:37 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
+            "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 01:49:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
             "title": "UBS has strong words for Broadcom stock market investors",
             "link": "https://www.thestreet.com/investing/stocks/ubs-has-strong-words-for-broadcom-stock-market-investors?.tsrc=rss",
             "published": "Thu, 17 Dec 2026 01:37:00 +0000",
             "tone": "POSITIVE"
-          },
-          {
-            "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
-            "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 00:34:19 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
-            "link": "https://stocktwits.com/news-articles/markets/equity/space-x-and-broadcom-are-reportedly-building-ai-chip-that-could-arrive-as-early-as-2028-in-fresh-blow-to-nvidia/cNdGouhRacc?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 23:24:43 +0000",
-            "tone": "NEUTRAL"
           }
         ]
       },
@@ -218,9 +218,9 @@
       "price": 360.68,
       "changePct": 3.07,
       "bullCount": 55,
-      "bearCount": 0,
-      "scorePct": 90.0,
-      "weightedScore": 0.9,
+      "bearCount": 1,
+      "scorePct": 89.5,
+      "weightedScore": 0.895,
       "gateVerdict": "מאושר לכניסה",
       "waitInstruction": "",
       "analystSummary": "ממוצע המלצות: 1.28 | יעד אנליסטים: $502.07",
@@ -228,30 +228,113 @@
       "checksSummary": {
         "total": 66,
         "passed": 55,
-        "warned": 10,
-        "failed": 0
+        "warned": 9,
+        "failed": 1
       },
-      "breakoutLevel": 364.77,
-      "supportLevel": 330.99,
-      "entry": 343.65,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $343.65)",
-      "deltaToEntryPct": -4.72,
-      "stopLoss": 329.9,
-      "stopPct": 4.0,
-      "targetPrice": 364.77,
-      "targetPct": 6.1,
-      "recommendedExit": 364.77,
+      "breakoutLevel": 368.0,
+      "supportLevel": 352.07,
+      "entry": 354.19,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $354.19)",
+      "deltaToEntryPct": -1.8,
+      "stopLoss": 349.25,
+      "stopPct": 1.4,
+      "targetPrice": 375.44,
+      "targetPct": 6.0,
+      "recommendedExit": 375.44,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $364.77 | סטופ $329.90",
-      "rrRatio": 1.54,
+      "exitReason": "יעד $375.44 | סטופ $349.25",
+      "rrRatio": 4.3,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797473761.9115124,
-      "scannedAt": "17/12 02:16 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 04:01 UTC"
+    },
+    {
+      "ticker": "MU",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (5 מול 0)",
+        "posHits": 5,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 03:52:05 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Dow, S&P 500, Nasdaq Futures Edge Higher Overnight After Tech-Led Rebound — BB, LEN, JBL, SCHW, SNDK, LEN In Focus",
+            "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-edge-higher-overnight-after-tech-led-rebound-bb-len-jbl-schw-sndk-len-in-focus/cNdcTKdRacg?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 03:44:58 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+            "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 03:30:09 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock.",
+            "link": "https://www.fool.com/investing/2026/12/16/apple-just-picked-micron-to-make-memory-chips-in-virginia-here-s-what-the-deal-is-actually-worth-to-micron-stock/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 03:03:02 +0000",
+            "tone": "POSITIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 801.79,
+      "changePct": 7.87,
+      "bullCount": 55,
+      "bearCount": 1,
+      "scorePct": 89.5,
+      "weightedScore": 0.895,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.38 | יעד אנליסטים: $1394.58",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 55,
+        "warned": 9,
+        "failed": 1
+      },
+      "breakoutLevel": 809.57,
+      "supportLevel": 777.7,
+      "entry": 787.36,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $787.36)",
+      "deltaToEntryPct": -1.8,
+      "stopLoss": 771.48,
+      "stopPct": 2.0,
+      "targetPrice": 834.6,
+      "targetPct": 6.0,
+      "recommendedExit": 834.6,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $834.60 | סטופ $771.48",
+      "rrRatio": 2.97,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "ABNB",
@@ -331,10 +414,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797479153.1990705,
-      "scannedAt": "17/12 03:45 UTC",
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "V",
@@ -417,7 +500,7 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "AFRM",
@@ -500,90 +583,7 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
-    },
-    {
-      "ticker": "MU",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (3 מול 0)",
-        "posHits": 3,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Jim Cramer Says ‘Get Out Of Nvidia, Get Out Of Micron’ — Picks Elon Musk’s SpaceX As Stock To Own For The Next 10 Years",
-            "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-get-out-nvidia-micron-picks-elon-musk-spacex-own-next-10-years/cNdTCNfRace?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 01:57:46 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-            "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 01:55:04 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
-            "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 00:34:19 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
-            "link": "https://www.fool.com/investing/2026/12/16/micron-reports-earnings-thursday-afternoon-3-things-that-could-send-the-stock-soaring/?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 23:53:11 +0000",
-            "tone": "POSITIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 801.79,
-      "changePct": 7.87,
-      "bullCount": 52,
-      "bearCount": 0,
-      "scorePct": 87.0,
-      "weightedScore": 0.87,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.38 | יעד אנליסטים: $1394.58",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 52,
-        "warned": 13,
-        "failed": 0
-      },
-      "breakoutLevel": 794.55,
-      "supportLevel": 726.21,
-      "entry": 729.88,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $729.88)",
-      "deltaToEntryPct": -8.97,
-      "stopLoss": 720.4,
-      "stopPct": 1.3,
-      "targetPrice": 794.55,
-      "targetPct": 8.9,
-      "recommendedExit": 794.55,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $794.55 | סטופ $720.40",
-      "rrRatio": 6.82,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      },
-      "scannedTs": 1797473761.9115124,
-      "scannedAt": "17/12 02:16 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "GE",
@@ -666,7 +666,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "NFLX",
@@ -749,7 +749,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "PLTR",
@@ -829,10 +829,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797479153.1990705,
-      "scannedAt": "17/12 03:45 UTC",
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "SPOT",
@@ -915,7 +915,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "MA",
@@ -998,7 +998,7 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "RVTY",
@@ -1078,10 +1078,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797479153.1990705,
-      "scannedAt": "17/12 03:45 UTC",
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "PANW",
@@ -1145,26 +1145,26 @@
         "failed": 0
       },
       "breakoutLevel": 483.65,
-      "supportLevel": 420.49,
-      "entry": 431.73,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $431.73)",
-      "deltaToEntryPct": -5.17,
-      "stopLoss": 417.13,
-      "stopPct": 3.4,
+      "supportLevel": 439.7,
+      "entry": 447.08,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $447.08)",
+      "deltaToEntryPct": -1.8,
+      "stopLoss": 436.18,
+      "stopPct": 2.4,
       "targetPrice": 483.65,
-      "targetPct": 12.0,
+      "targetPct": 8.2,
       "recommendedExit": 483.65,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $483.65 | סטופ $417.13",
-      "rrRatio": 3.56,
+      "exitReason": "יעד $483.65 | סטופ $436.18",
+      "rrRatio": 3.36,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797473761.9115124,
-      "scannedAt": "17/12 02:16 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "ALLE",
@@ -1244,10 +1244,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797479153.1990705,
-      "scannedAt": "17/12 03:45 UTC",
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "TGT",
@@ -1330,7 +1330,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "DRI",
@@ -1410,10 +1410,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797479153.1990705,
-      "scannedAt": "17/12 03:45 UTC",
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "MCD",
@@ -1496,7 +1496,7 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "CAT",
@@ -1579,7 +1579,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "DIS",
@@ -1662,7 +1662,90 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
+    },
+    {
+      "ticker": "ORCL",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (2 מול 0)",
+        "posHits": 2,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test",
+            "link": "https://stocktwits.com/news-articles/markets/equity/dan-niles-santa-claus-rally-micron-earnings-orcl-jabil-ai-spending-2027-outlook/cNdcGBFRacJ?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 02:21:52 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Review & Preview: Miracle on Wall Street?",
+            "link": "https://finance.yahoo.com/m/d1455aa5-652b-350a-8717-376b20ef0075/review-%26-preview%3A-miracle-on.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 00:55:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Oracle wants to help pay power bills near its new data center",
+            "link": "https://www.thestreet.com/technology/oracle-wants-to-help-pay-power-bills?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 22:47:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Stock Market Today, Dec. 16: Oracle Stock Jumps Nearly 4%, Extending Its Rally as AI Cloud Demand Accelerates",
+            "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-oracle-stock-jumps-nearly-4-extending-its-rally-as-ai-cloud-demand-accelerates/?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 22:40:45 +0000",
+            "tone": "POSITIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 112.42,
+      "changePct": 3.79,
+      "bullCount": 47,
+      "bearCount": 0,
+      "scorePct": 82.7,
+      "weightedScore": 0.827,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $117.59 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.49 | יעד אנליסטים: $204.36",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 47,
+        "warned": 17,
+        "failed": 0
+      },
+      "breakoutLevel": 117.59,
+      "supportLevel": 106.61,
+      "entry": 117.59,
+      "entryType": "קנייה רק בפריצת $117.59",
+      "deltaToEntryPct": 4.6,
+      "stopLoss": 109.61,
+      "stopPct": 6.8,
+      "targetPrice": 128.61,
+      "targetPct": 9.4,
+      "recommendedExit": 128.61,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$117.59: יעד $128.61 | סטופ $109.61",
+      "rrRatio": 1.38,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
+      "nearEntry": false,
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "MSFT",
@@ -1742,10 +1825,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797479153.1990705,
-      "scannedAt": "17/12 03:45 UTC",
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "GS",
@@ -1828,7 +1911,173 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
+    },
+    {
+      "ticker": "SMCI",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (2 מול 0)",
+        "posHits": 2,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Forget Nvidia: Super Micro Has More to Lose From Bloomberg’s Report on an Alibaba Executive’s Firm",
+            "link": "https://www.tikr.com/blog/forget-nvidia-super-micro-has-more-to-lose-from-bloombergs-report-on-an-alibaba-executives-firm?ref=yahoofinance&tlnk=yf-261216-9j9jpjh4&.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 18:36:21 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Super Micro Soars 7%, Dell Up 5% as Jabil Sees AI Revenue “Up an Impressive 92%”",
+            "link": "https://www.tikr.com/blog/super-micro-soars-7-dell-up-5-as-jabil-sees-ai-revenue-up-an-impressive-92?ref=yahoofinance&tlnk=yf-261216-qc4gp656&.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 15:08:48 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Super Micro Computer (SMCI) Unveils High Density All Flash AI Storage Server",
+            "link": "https://finance.yahoo.com/technology/ai/articles/super-micro-computer-smci-unveils-140837656.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 14:08:37 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Super Micro’s Quarterly Revenue Nearly Quadrupled. Its Stock Is Down 28% in 2026: Dead Money, or Due for a Bounce?",
+            "link": "https://www.tikr.com/blog/super-micros-quarterly-revenue-nearly-quadrupled-its-stock-is-down-28-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261216-gvwfp9c8&.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 11:35:23 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 23.04,
+      "changePct": 9.25,
+      "bullCount": 46,
+      "bearCount": 1,
+      "scorePct": 81.9,
+      "weightedScore": 0.819,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $26.30 ואז להיכנס",
+      "analystSummary": "אין פיד אנליסטים חינמי מלא (מומלץ לאמת ידנית)",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 46,
+        "warned": 16,
+        "failed": 1
+      },
+      "breakoutLevel": 26.3,
+      "supportLevel": 21.73,
+      "entry": 26.3,
+      "entryType": "קנייה רק בפריצת $26.30",
+      "deltaToEntryPct": 14.15,
+      "stopLoss": 22.46,
+      "stopPct": 14.6,
+      "targetPrice": 29.14,
+      "targetPct": 10.8,
+      "recommendedExit": 29.14,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$26.30: יעד $29.14 | סטופ $22.46",
+      "rrRatio": 0.74,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
+      "nearEntry": false,
+      "priceAt": "17/12 04:01 UTC"
+    },
+    {
+      "ticker": "INTC",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (4 מול 1)",
+        "posHits": 4,
+        "negHits": 1,
+        "items": [
+          {
+            "title": "Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-climb-3-52-165741596.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 16:57:41 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Bechtel to Complete Intel's Arizona Chipmaking Facility",
+            "link": "https://finance.yahoo.com/technology/articles/bechtel-complete-intels-arizona-chipmaking-150000491.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 15:00:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity",
+            "link": "https://finance.yahoo.com/technology/articles/intel-corporation-intc-positioned-meet-145940618.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 14:59:40 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Intel Climbs 3% Despite Cantor Fitzgerald Cutting Its Price Target to $60 From $90 as Chip Stocks Rally on Trump’s China Talks",
+            "link": "https://247wallst.com/investing/2026/12/16/intel-climbs-3-despite-cantor-fitzgerald-cutting-its-price-target-to-60-from-90-as-chip-stocks-rally-on-trumps-china-talks/?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 14:54:50 +0000",
+            "tone": "POSITIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 53.65,
+      "changePct": 4.54,
+      "bullCount": 44,
+      "bearCount": 0,
+      "scorePct": 81.9,
+      "weightedScore": 0.819,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $63.19 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 2.50 | יעד אנליסטים: $88.24",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 44,
+        "warned": 17,
+        "failed": 0
+      },
+      "breakoutLevel": 63.19,
+      "supportLevel": 51.57,
+      "entry": 63.19,
+      "entryType": "קנייה רק בפריצת $63.19",
+      "deltaToEntryPct": 17.78,
+      "stopLoss": 52.31,
+      "stopPct": 17.2,
+      "targetPrice": 69.3,
+      "targetPct": 9.7,
+      "recommendedExit": 69.3,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$63.19: יעד $69.30 | סטופ $52.31",
+      "rrRatio": 0.56,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
+      "nearEntry": false,
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "NVDA",
@@ -1836,9 +2085,21 @@
         "count": 6,
         "tone": "MIXED",
         "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 2,
+        "posHits": 3,
         "negHits": 2,
         "items": [
+          {
+            "title": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 03:52:05 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Nvidia's Best Quarter Ever Came With a List of Warnings. Here Are 3 Worth Reading.",
+            "link": "https://www.fool.com/investing/2026/12/16/nvidia-s-best-quarter-ever-came-with-a-list-of-warnings-here-are-3-worth-reading/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 03:50:01 +0000",
+            "tone": "NEGATIVE"
+          },
           {
             "title": "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale",
             "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-pltr-bubble-stock-cult-following-other-side-cathie-wood-nvda-sale/cNdcT4ORacX?.tsrc=rss",
@@ -1850,18 +2111,6 @@
             "link": "https://247wallst.com/investing/2026/12/16/tesla-shareholders-allege-musk-diverted-500-million-of-nvidia-chips-to-x-and-xai-now-spacex-has-an-ai-unit-that-brought-in-7-56-billion-in-the-third-quarter/?.tsrc=rss",
             "published": "Thu, 17 Dec 2026 03:24:18 +0000",
             "tone": "NEUTRAL"
-          },
-          {
-            "title": "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
-            "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 03:08:27 +0000",
-            "tone": "NEGATIVE"
-          },
-          {
-            "title": "Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test",
-            "link": "https://stocktwits.com/news-articles/markets/equity/dan-niles-santa-claus-rally-micron-earnings-orcl-jabil-ai-spending-2027-outlook/cNdcGBFRacJ?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 02:21:52 +0000",
-            "tone": "POSITIVE"
           }
         ]
       },
@@ -1908,10 +2157,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797479153.1990705,
-      "scannedAt": "17/12 03:45 UTC",
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "AMZN",
@@ -1994,7 +2243,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "TTD",
@@ -2077,7 +2326,173 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
+    },
+    {
+      "ticker": "AMD",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (2 מול 0)",
+        "posHits": 2,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 03:52:05 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Trump Floats More Chip Exports to China: How to Play AMD Stock Here",
+            "link": "https://www.barchart.com/story/news/9316882/trump-floats-more-chip-exports-to-china-how-to-play-amd-stock-here?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 20:08:43 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Why Advanced Micro Devices Stock Is Up Today",
+            "link": "https://www.fool.com/investing/2026/12/16/why-advanced-micro-devices-stock-is-up-today/?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 18:55:01 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Nvidia and AMD Stocks Rise as Trump-Xi Talks Raise China Chip Hopes",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-stocks-rise-trump-180131234.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 18:01:31 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 454.45,
+      "changePct": 9.3,
+      "bullCount": 46,
+      "bearCount": 1,
+      "scorePct": 81.2,
+      "weightedScore": 0.812,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $495.23 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.33 | יעד אנליסטים: $643.13",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 46,
+        "warned": 17,
+        "failed": 1
+      },
+      "breakoutLevel": 495.23,
+      "supportLevel": 446.51,
+      "entry": 495.23,
+      "entryType": "קנייה רק בפריצת $495.23",
+      "deltaToEntryPct": 8.97,
+      "stopLoss": 443.09,
+      "stopPct": 10.5,
+      "targetPrice": 549.37,
+      "targetPct": 10.9,
+      "recommendedExit": 549.37,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$495.23: יעד $549.37 | סטופ $443.09",
+      "rrRatio": 1.04,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
+      "nearEntry": false,
+      "priceAt": "17/12 04:01 UTC"
+    },
+    {
+      "ticker": "QCOM",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 1,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
+            "link": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-completed-aimotive-acquisition-001739009.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 00:17:39 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Qualcomm Could Be the Sleeper AI Winner Nobody Saw Coming",
+            "link": "https://247wallst.com/investing/2026/12/16/qualcomm-could-be-the-sleeper-ai-winner-nobody-saw-coming/?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 18:06:48 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Can QCOM's aiMotive Deal Accelerate Its Autonomous Driving Business?",
+            "link": "https://finance.yahoo.com/technology/ai/articles/qcoms-aimotive-deal-accelerate-autonomous-145800273.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 14:58:00 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "QUALCOMM Incorporated (QCOM) Is a Trending Stock: Facts to Know Before Betting on It",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-incorporated-qcom-trending-stock-130006253.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 13:00:06 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 157.21,
+      "changePct": 7.69,
+      "bullCount": 45,
+      "bearCount": 1,
+      "scorePct": 80.9,
+      "weightedScore": 0.809,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $170.63 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 2.62 | יעד אנליסטים: $185.43",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 45,
+        "warned": 17,
+        "failed": 1
+      },
+      "breakoutLevel": 170.63,
+      "supportLevel": 149.61,
+      "entry": 170.63,
+      "entryType": "קנייה רק בפריצת $170.63",
+      "deltaToEntryPct": 8.54,
+      "stopLoss": 153.28,
+      "stopPct": 10.2,
+      "targetPrice": 184.03,
+      "targetPct": 7.9,
+      "recommendedExit": 184.03,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$170.63: יעד $184.03 | סטופ $153.28",
+      "rrRatio": 0.77,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
+      "nearEntry": false,
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "HD",
@@ -2160,7 +2575,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "DDOG",
@@ -2243,7 +2658,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "HOOD",
@@ -2326,7 +2741,173 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
+    },
+    {
+      "ticker": "ARM",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (2 מול 0)",
+        "posHits": 2,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Arm Holdings (ARM) Shares Moved, What Is Behind The Attention?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-arm-shares-moved-211221777.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 21:12:21 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Arm Stocks Jump 8.81% as Chip Export Readout Extends Semiconductor Rally",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/arm-stocks-jump-8-81-190132759.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 19:01:32 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Why Arm Holdings Stock Jumped Today",
+            "link": "https://www.fool.com/investing/2026/12/16/why-arm-holdings-stock-jumped-today/?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 16:40:02 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Arm’s Next Growth Opportunity Could Change Its 2027 Earnings Outlook",
+            "link": "https://247wallst.com/investing/2026/12/16/arms-next-growth-opportunity-could-change-its-2027-earnings-outlook/?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 15:17:20 +0000",
+            "tone": "POSITIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 170.79,
+      "changePct": 9.17,
+      "bullCount": 45,
+      "bearCount": 1,
+      "scorePct": 80.2,
+      "weightedScore": 0.802,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $186.64 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.89 | יעד אנליסטים: $267.73",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 45,
+        "warned": 18,
+        "failed": 1
+      },
+      "breakoutLevel": 186.64,
+      "supportLevel": 167.96,
+      "entry": 186.64,
+      "entryType": "קנייה רק בפריצת $186.64",
+      "deltaToEntryPct": 9.28,
+      "stopLoss": 166.52,
+      "stopPct": 10.8,
+      "targetPrice": 207.08,
+      "targetPct": 11.0,
+      "recommendedExit": 207.08,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$186.64: יעד $207.08 | סטופ $166.52",
+      "rrRatio": 1.02,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
+      "nearEntry": false,
+      "priceAt": "17/12 04:01 UTC"
+    },
+    {
+      "ticker": "ADBE",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 2,
+        "negHits": 1,
+        "items": [
+          {
+            "title": "Adobe (ADBE) Unveils Personal AI Agent Tools For Brands",
+            "link": "https://finance.yahoo.com/technology/ai/articles/adobe-adbe-unveils-personal-ai-001750185.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 00:17:50 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Adobe’s (ADBE) Q4 Print Makes it Hard to Justify a Bullish Stance",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-q4-print-makes-212400510.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 21:24:00 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Is Adobe Stock a Buy Under $200?",
+            "link": "https://247wallst.com/investing/2026/12/16/is-adobe-stock-a-buy-under-200/?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 18:06:51 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Adobe Launches AI Shopping Agent as Online Commerce Evolves",
+            "link": "https://finance.yahoo.com/technology/ai/articles/adobe-launches-ai-shopping-agent-173631594.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 17:36:31 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 201.28,
+      "changePct": 1.59,
+      "bullCount": 44,
+      "bearCount": 1,
+      "scorePct": 79.8,
+      "weightedScore": 0.798,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 3.00 | יעד אנליסטים: $232.00",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 44,
+        "warned": 18,
+        "failed": 1
+      },
+      "breakoutLevel": 228.43,
+      "supportLevel": 197.16,
+      "entry": 197.66,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $197.66)",
+      "deltaToEntryPct": -1.8,
+      "stopLoss": 195.29,
+      "stopPct": 1.2,
+      "targetPrice": 228.43,
+      "targetPct": 15.6,
+      "recommendedExit": 228.43,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $228.43 | סטופ $195.29",
+      "rrRatio": 12.98,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "BKNG",
@@ -2409,7 +2990,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "CVX",
@@ -2492,7 +3073,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "COST",
@@ -2575,173 +3156,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
-    },
-    {
-      "ticker": "ORCL",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 1,
-        "items": [
-          {
-            "title": "Review & Preview: Miracle on Wall Street?",
-            "link": "https://finance.yahoo.com/m/d1455aa5-652b-350a-8717-376b20ef0075/review-%26-preview%3A-miracle-on.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 00:55:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Oracle wants to help pay power bills near its new data center",
-            "link": "https://www.thestreet.com/technology/oracle-wants-to-help-pay-power-bills?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 22:47:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Stock Market Today, Dec. 16: Oracle Stock Jumps Nearly 4%, Extending Its Rally as AI Cloud Demand Accelerates",
-            "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-oracle-stock-jumps-nearly-4-extending-its-rally-as-ai-cloud-demand-accelerates/?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 22:40:45 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Earnings Calendar and Analysis for This Week",
-            "link": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 22:35:37 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 112.42,
-      "changePct": 3.79,
-      "bullCount": 44,
-      "bearCount": 1,
-      "scorePct": 79.1,
-      "weightedScore": 0.791,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $112.95 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.49 | יעד אנליסטים: $204.36",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 44,
-        "warned": 19,
-        "failed": 1
-      },
-      "breakoutLevel": 112.95,
-      "supportLevel": 105.88,
-      "entry": 112.95,
-      "entryType": "קנייה רק בפריצת $112.95",
-      "deltaToEntryPct": 0.47,
-      "stopLoss": 105.61,
-      "stopPct": 6.5,
-      "targetPrice": 124.12,
-      "targetPct": 9.9,
-      "recommendedExit": 124.12,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$112.95: יעד $124.12 | סטופ $105.61",
-      "rrRatio": 1.52,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1797473761.9115124,
-      "scannedAt": "17/12 02:16 UTC",
-      "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
-    },
-    {
-      "ticker": "AMD",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Why Advanced Micro Devices Stock Is Up Today",
-            "link": "https://www.fool.com/investing/2026/12/16/why-advanced-micro-devices-stock-is-up-today/?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 18:55:01 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Nvidia and AMD Stocks Rise as Trump-Xi Talks Raise China Chip Hopes",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-stocks-rise-trump-180131234.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 18:01:31 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "AMD Stocks Climb 4.99% as China Readout Lifts Hopes for Wider Chip Exports",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-climb-4-99-165427298.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 16:54:27 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "AMD Rises 4% as China Says Trump Is “Willing to Export More Chips to China”",
-            "link": "https://www.tikr.com/blog/amd-rises-4-as-china-says-trump-is-willing-to-export-more-chips-to-china?ref=yahoofinance&tlnk=yf-261216-66p9283f&.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 14:56:40 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 454.45,
-      "changePct": 9.3,
-      "bullCount": 44,
-      "bearCount": 1,
-      "scorePct": 79.1,
-      "weightedScore": 0.791,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $495.23 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.33 | יעד אנליסטים: $643.13",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 44,
-        "warned": 19,
-        "failed": 1
-      },
-      "breakoutLevel": 495.23,
-      "supportLevel": 403.69,
-      "entry": 495.23,
-      "entryType": "קנייה רק בפריצת $495.23",
-      "deltaToEntryPct": 8.97,
-      "stopLoss": 405.4,
-      "stopPct": 18.1,
-      "targetPrice": 549.14,
-      "targetPct": 10.9,
-      "recommendedExit": 549.14,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$495.23: יעד $549.14 | סטופ $405.40",
-      "rrRatio": 0.6,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1797473761.9115124,
-      "scannedAt": "17/12 02:16 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "UBER",
@@ -2824,39 +3239,39 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
-      "ticker": "CRWD",
+      "ticker": "NOW",
       "news": {
         "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 1,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (2 מול 0)",
+        "posHits": 2,
+        "negHits": 0,
         "items": [
           {
-            "title": "AI's next gold rush could be in cybersecurity",
-            "link": "https://finance.yahoo.com/video/ais-next-gold-rush-could-be-in-cybersecurity-212419641.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 21:24:19 +0000",
-            "tone": "NEGATIVE"
+            "title": "ServiceNow (NOW) Stock Sinks As Market Gains: What You Should Know",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-now-stock-sinks-market-214505500.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 21:45:05 +0000",
+            "tone": "POSITIVE"
           },
           {
-            "title": "Brokers Suggest Investing in CrowdStrike (CRWD): Read This Before Placing a Bet",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-crowdstrike-crwd-194742912.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 19:47:42 +0000",
+            "title": "Anthropic, Palo Alto Networks, Adobe, ServiceNow, and Databricks Lead Top Honors in Constellation Research's 2026 Enterprise Awards",
+            "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-palo-alto-networks-adobe-170000714.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 17:00:00 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "CrowdStrike (CRWD) Brings Falcon Protection to Autonomous AI Agents",
-            "link": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-crwd-brings-falcon-protection-171351317.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 17:13:51 +0000",
+            "title": "IT Operations and Services Management Market Forecast to Grow from $41.29 Billion (2026) to $55.22 Billion by 2030, Profiling ServiceNow, Microsoft, IBM & 17 Other Key Players",
+            "link": "https://finance.yahoo.com/technology/articles/operations-services-management-market-forecast-144100424.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 14:41:00 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Five saving tips for first-time homebuyers",
-            "link": "https://ca.finance.yahoo.com/video/five-saving-tips-first-time-132318492.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 13:23:18 +0000",
+            "title": "Baird Cut Its ServiceNow Target to $120. It Still Sees 56% Upside",
+            "link": "https://www.tikr.com/blog/baird-cut-its-servicenow-target-to-120-it-still-sees-56-upside?ref=yahoofinance&tlnk=yf-261216-9r3px9vw&.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 11:20:18 +0000",
             "tone": "NEUTRAL"
           }
         ]
@@ -2871,43 +3286,43 @@
         "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
       "sector": "Technology",
-      "price": 235.13,
-      "changePct": 1.46,
-      "bullCount": 41,
-      "bearCount": 0,
-      "scorePct": 78.7,
-      "weightedScore": 0.787,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $269.77 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.56 | יעד אנליסטים: $256.16",
+      "price": 75.91,
+      "changePct": -1.76,
+      "bullCount": 43,
+      "bearCount": 1,
+      "scorePct": 78.8,
+      "weightedScore": 0.788,
+      "gateVerdict": "לא להיכנס",
+      "waitInstruction": "לא להיכנס — להמתין שירד לשער $73.63 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.43 | יעד אנליסטים: $149.78",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 41,
-        "warned": 20,
-        "failed": 0
+        "passed": 43,
+        "warned": 19,
+        "failed": 1
       },
-      "breakoutLevel": 269.77,
-      "supportLevel": 229.95,
-      "entry": 269.77,
-      "entryType": "קנייה רק בפריצת $269.77",
-      "deltaToEntryPct": 14.73,
-      "stopLoss": 227.65,
-      "stopPct": 15.6,
-      "targetPrice": 300.15,
-      "targetPct": 11.3,
-      "recommendedExit": 300.15,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$269.77: יעד $300.15 | סטופ $227.65",
-      "rrRatio": 0.72,
+      "breakoutLevel": 91.8,
+      "supportLevel": 75.48,
+      "entry": 73.63,
+      "entryType": "להמתין שירד לשער $73.63 ואז להיכנס",
+      "deltaToEntryPct": -3.0,
+      "stopLoss": 70.68,
+      "stopPct": 4.0,
+      "targetPrice": 78.05,
+      "targetPct": 6.0,
+      "recommendedExit": 78.05,
+      "exitAction": "המתן לשער כניסה",
+      "exitReason": "בכניסה ב-$73.63: יעד $78.05 | סטופ $70.68",
+      "rrRatio": 1.5,
       "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
+        "code": "BEARISH",
+        "label": "דובי/המתנה"
       },
-      "scannedTs": 1797473761.9115124,
-      "scannedAt": "17/12 02:16 UTC",
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "BAC",
@@ -2990,173 +3405,7 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
-    },
-    {
-      "ticker": "NOW",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (2 מול 0)",
-        "posHits": 2,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "ServiceNow (NOW) Stock Sinks As Market Gains: What You Should Know",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-now-stock-sinks-market-214505500.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 21:45:05 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Anthropic, Palo Alto Networks, Adobe, ServiceNow, and Databricks Lead Top Honors in Constellation Research's 2026 Enterprise Awards",
-            "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-palo-alto-networks-adobe-170000714.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 17:00:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "IT Operations and Services Management Market Forecast to Grow from $41.29 Billion (2026) to $55.22 Billion by 2030, Profiling ServiceNow, Microsoft, IBM & 17 Other Key Players",
-            "link": "https://finance.yahoo.com/technology/articles/operations-services-management-market-forecast-144100424.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 14:41:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Baird Cut Its ServiceNow Target to $120. It Still Sees 56% Upside",
-            "link": "https://www.tikr.com/blog/baird-cut-its-servicenow-target-to-120-it-still-sees-56-upside?ref=yahoofinance&tlnk=yf-261216-9r3px9vw&.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 11:20:18 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 75.91,
-      "changePct": -1.76,
-      "bullCount": 43,
-      "bearCount": 2,
-      "scorePct": 78.3,
-      "weightedScore": 0.783,
-      "gateVerdict": "לא להיכנס",
-      "waitInstruction": "לא להיכנס — להמתין שירד לשער $76.73 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.43 | יעד אנליסטים: $149.78",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 43,
-        "warned": 18,
-        "failed": 2
-      },
-      "breakoutLevel": 91.8,
-      "supportLevel": 76.73,
-      "entry": 76.73,
-      "entryType": "להמתין שירד לשער $76.73 ואז להיכנס",
-      "deltaToEntryPct": 1.08,
-      "stopLoss": 73.66,
-      "stopPct": 4.0,
-      "targetPrice": 81.33,
-      "targetPct": 6.0,
-      "recommendedExit": 81.33,
-      "exitAction": "המתן לשער כניסה",
-      "exitReason": "בכניסה ב-$76.73: יעד $81.33 | סטופ $73.66",
-      "rrRatio": 1.5,
-      "sentiment": {
-        "code": "BEARISH",
-        "label": "דובי/המתנה"
-      },
-      "scannedTs": 1797473761.9115124,
-      "scannedAt": "17/12 02:16 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
-    },
-    {
-      "ticker": "SNOW",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Docusign vs. Snowflake: Which Tech Stock Is a Better Buy for 2027?",
-            "link": "https://www.fool.com/coverage/better-buy/2026/12/16/docusign-vs-snowflake-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 14:25:02 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "6 software stocks to buy for 2027: Mizuho",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/6-software-stocks-buy-2027-120241704.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 12:02:41 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Snowflake (SNOW) Moves Into UAE Sovereign Data With New AI Cloud Pact",
-            "link": "https://finance.yahoo.com/technology/ai/articles/snowflake-snow-moves-uae-sovereign-090939355.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 09:09:39 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Strong Core Product Demand Accelerates Snowflake (SNOW) Scale",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/strong-core-product-demand-accelerates-153515042.html?.tsrc=rss",
-            "published": "Tue, 15 Dec 2026 15:35:15 +0000",
-            "tone": "POSITIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 280.84,
-      "changePct": -0.39,
-      "bullCount": 40,
-      "bearCount": 0,
-      "scorePct": 78.3,
-      "weightedScore": 0.783,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $305.06 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.39 | יעד אנליסטים: $431.24",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 40,
-        "warned": 20,
-        "failed": 0
-      },
-      "breakoutLevel": 305.06,
-      "supportLevel": 280.31,
-      "entry": 305.06,
-      "entryType": "קנייה רק בפריצת $305.06",
-      "deltaToEntryPct": 8.62,
-      "stopLoss": 277.51,
-      "stopPct": 9.0,
-      "targetPrice": 338.9,
-      "targetPct": 11.1,
-      "recommendedExit": 338.9,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$305.06: יעד $338.90 | סטופ $277.51",
-      "rrRatio": 1.23,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1797473761.9115124,
-      "scannedAt": "17/12 02:16 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "GM",
@@ -3239,7 +3488,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "GOOGL",
@@ -3322,7 +3571,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "XOM",
@@ -3405,7 +3654,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "LI",
@@ -3488,90 +3737,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
-    },
-    {
-      "ticker": "SMCI",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (2 מול 0)",
-        "posHits": 2,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Forget Nvidia: Super Micro Has More to Lose From Bloomberg’s Report on an Alibaba Executive’s Firm",
-            "link": "https://www.tikr.com/blog/forget-nvidia-super-micro-has-more-to-lose-from-bloombergs-report-on-an-alibaba-executives-firm?ref=yahoofinance&tlnk=yf-261216-9j9jpjh4&.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 18:36:21 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Super Micro Soars 7%, Dell Up 5% as Jabil Sees AI Revenue “Up an Impressive 92%”",
-            "link": "https://www.tikr.com/blog/super-micro-soars-7-dell-up-5-as-jabil-sees-ai-revenue-up-an-impressive-92?ref=yahoofinance&tlnk=yf-261216-qc4gp656&.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 15:08:48 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Super Micro Computer (SMCI) Unveils High Density All Flash AI Storage Server",
-            "link": "https://finance.yahoo.com/technology/ai/articles/super-micro-computer-smci-unveils-140837656.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 14:08:37 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Super Micro’s Quarterly Revenue Nearly Quadrupled. Its Stock Is Down 28% in 2026: Dead Money, or Due for a Bounce?",
-            "link": "https://www.tikr.com/blog/super-micros-quarterly-revenue-nearly-quadrupled-its-stock-is-down-28-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261216-gvwfp9c8&.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 11:35:23 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 23.04,
-      "changePct": 9.25,
-      "bullCount": 42,
-      "bearCount": 1,
-      "scorePct": 77.8,
-      "weightedScore": 0.778,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $26.37 ואז להיכנס",
-      "analystSummary": "אין פיד אנליסטים חינמי מלא (מומלץ לאמת ידנית)",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 42,
-        "warned": 20,
-        "failed": 1
-      },
-      "breakoutLevel": 26.37,
-      "supportLevel": 20.76,
-      "entry": 26.37,
-      "entryType": "קנייה רק בפריצת $26.37",
-      "deltaToEntryPct": 14.45,
-      "stopLoss": 20.56,
-      "stopPct": 22.0,
-      "targetPrice": 29.25,
-      "targetPct": 10.9,
-      "recommendedExit": 29.25,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$26.37: יעד $29.25 | סטופ $20.56",
-      "rrRatio": 0.5,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1797473761.9115124,
-      "scannedAt": "17/12 02:16 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "UPST",
@@ -3654,7 +3820,7 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "JPM",
@@ -3737,7 +3903,90 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
+    },
+    {
+      "ticker": "CRWD",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 1,
+        "negHits": 1,
+        "items": [
+          {
+            "title": "AI's next gold rush could be in cybersecurity",
+            "link": "https://finance.yahoo.com/video/ais-next-gold-rush-could-be-in-cybersecurity-212419641.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 21:24:19 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "Brokers Suggest Investing in CrowdStrike (CRWD): Read This Before Placing a Bet",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-crowdstrike-crwd-194742912.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 19:47:42 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "CrowdStrike (CRWD) Brings Falcon Protection to Autonomous AI Agents",
+            "link": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-crwd-brings-falcon-protection-171351317.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 17:13:51 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Five saving tips for first-time homebuyers",
+            "link": "https://ca.finance.yahoo.com/video/five-saving-tips-first-time-132318492.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 13:23:18 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 235.13,
+      "changePct": 1.46,
+      "bullCount": 40,
+      "bearCount": 0,
+      "scorePct": 77.6,
+      "weightedScore": 0.776,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $269.81 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.56 | יעד אנליסטים: $256.16",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 40,
+        "warned": 21,
+        "failed": 0
+      },
+      "breakoutLevel": 269.81,
+      "supportLevel": 233.95,
+      "entry": 269.81,
+      "entryType": "קנייה רק בפריצת $269.81",
+      "deltaToEntryPct": 14.75,
+      "stopLoss": 231.61,
+      "stopPct": 14.2,
+      "targetPrice": 299.51,
+      "targetPct": 11.0,
+      "recommendedExit": 299.51,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$269.81: יעד $299.51 | סטופ $231.61",
+      "rrRatio": 0.78,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
+      "nearEntry": false,
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "LLY",
@@ -3820,90 +4069,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
-    },
-    {
-      "ticker": "CRM",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (3 מול 1)",
-        "posHits": 3,
-        "negHits": 1,
-        "items": [
-          {
-            "title": "Salesforce’s AI Push Could Hurt the Business That Built It",
-            "link": "https://finance.yahoo.com/m/e9b2af12-935e-3c9a-a035-b98149ce529c/salesforce%E2%80%99s-ai-push-could.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 18:46:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-chevron-upgraded-wall-streets-134235004.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 15:19:35 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "‘The SaaS Apocalypse Was Real’: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta",
-            "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64200037/joseph-carlson-salesforce-intuit-meta?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 13:48:29 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Competition for IT Budgets Likely to Weigh on Enterprise Software Fundamentals in 2027, KeyBanc Says",
-            "link": "https://finance.yahoo.com/technology/articles/competition-budgets-likely-weigh-enterprise-133749459.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 13:37:49 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 156.77,
-      "changePct": -2.69,
-      "bullCount": 43,
-      "bearCount": 1,
-      "scorePct": 77.5,
-      "weightedScore": 0.775,
-      "gateVerdict": "לא להיכנס",
-      "waitInstruction": "לא להיכנס — להמתין שירד לשער $159.56 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.65 | יעד אנליסטים: $246.42",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 43,
-        "warned": 21,
-        "failed": 1
-      },
-      "breakoutLevel": 197.55,
-      "supportLevel": 159.56,
-      "entry": 159.56,
-      "entryType": "להמתין שירד לשער $159.56 ואז להיכנס",
-      "deltaToEntryPct": 1.78,
-      "stopLoss": 153.18,
-      "stopPct": 4.0,
-      "targetPrice": 169.13,
-      "targetPct": 6.0,
-      "recommendedExit": 169.13,
-      "exitAction": "המתן לשער כניסה",
-      "exitReason": "בכניסה ב-$159.56: יעד $169.13 | סטופ $153.18",
-      "rrRatio": 1.5,
-      "sentiment": {
-        "code": "BEARISH",
-        "label": "דובי/המתנה"
-      },
-      "scannedTs": 1797473761.9115124,
-      "scannedAt": "17/12 02:16 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "AAPL",
@@ -3983,10 +4149,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797479153.1990705,
-      "scannedAt": "17/12 03:45 UTC",
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "PYPL",
@@ -4069,7 +4235,90 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
+    },
+    {
+      "ticker": "SNOW",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 1,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Docusign vs. Snowflake: Which Tech Stock Is a Better Buy for 2027?",
+            "link": "https://www.fool.com/coverage/better-buy/2026/12/16/docusign-vs-snowflake-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 14:25:02 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "6 software stocks to buy for 2027: Mizuho",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/6-software-stocks-buy-2027-120241704.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 12:02:41 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Snowflake (SNOW) Moves Into UAE Sovereign Data With New AI Cloud Pact",
+            "link": "https://finance.yahoo.com/technology/ai/articles/snowflake-snow-moves-uae-sovereign-090939355.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 09:09:39 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Strong Core Product Demand Accelerates Snowflake (SNOW) Scale",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/strong-core-product-demand-accelerates-153515042.html?.tsrc=rss",
+            "published": "Tue, 15 Dec 2026 15:35:15 +0000",
+            "tone": "POSITIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 280.84,
+      "changePct": -0.39,
+      "bullCount": 39,
+      "bearCount": 0,
+      "scorePct": 77.3,
+      "weightedScore": 0.773,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $305.21 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.39 | יעד אנליסטים: $431.24",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 39,
+        "warned": 21,
+        "failed": 0
+      },
+      "breakoutLevel": 305.21,
+      "supportLevel": 272.87,
+      "entry": 305.21,
+      "entryType": "קנייה רק בפריצת $305.21",
+      "deltaToEntryPct": 8.68,
+      "stopLoss": 273.82,
+      "stopPct": 10.3,
+      "targetPrice": 337.99,
+      "targetPct": 10.7,
+      "recommendedExit": 337.99,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$305.21: יעד $337.99 | סטופ $273.82",
+      "rrRatio": 1.04,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
+      "nearEntry": false,
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "MDB",
@@ -4152,7 +4401,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "MRNA",
@@ -4232,10 +4481,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797479153.1990705,
-      "scannedAt": "17/12 03:45 UTC",
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "RIVN",
@@ -4318,7 +4567,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "UNH",
@@ -4401,7 +4650,90 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
+    },
+    {
+      "ticker": "CRM",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (3 מול 1)",
+        "posHits": 3,
+        "negHits": 1,
+        "items": [
+          {
+            "title": "Salesforce’s AI Push Could Hurt the Business That Built It",
+            "link": "https://finance.yahoo.com/m/e9b2af12-935e-3c9a-a035-b98149ce529c/salesforce%E2%80%99s-ai-push-could.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 18:46:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-chevron-upgraded-wall-streets-134235004.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 15:19:35 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "‘The SaaS Apocalypse Was Real’: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta",
+            "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64200037/joseph-carlson-salesforce-intuit-meta?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 13:48:29 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Competition for IT Budgets Likely to Weigh on Enterprise Software Fundamentals in 2027, KeyBanc Says",
+            "link": "https://finance.yahoo.com/technology/articles/competition-budgets-likely-weigh-enterprise-133749459.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 13:37:49 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 156.77,
+      "changePct": -2.69,
+      "bullCount": 42,
+      "bearCount": 1,
+      "scorePct": 76.5,
+      "weightedScore": 0.765,
+      "gateVerdict": "לא להיכנס",
+      "waitInstruction": "לא להיכנס — להמתין שירד לשער $153.53 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.65 | יעד אנליסטים: $246.42",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 42,
+        "warned": 22,
+        "failed": 1
+      },
+      "breakoutLevel": 197.55,
+      "supportLevel": 153.53,
+      "entry": 153.53,
+      "entryType": "להמתין שירד לשער $153.53 ואז להיכנס",
+      "deltaToEntryPct": -2.07,
+      "stopLoss": 147.39,
+      "stopPct": 4.0,
+      "targetPrice": 162.74,
+      "targetPct": 6.0,
+      "recommendedExit": 162.74,
+      "exitAction": "המתן לשער כניסה",
+      "exitReason": "בכניסה ב-$153.53: יעד $162.74 | סטופ $147.39",
+      "rrRatio": 1.5,
+      "sentiment": {
+        "code": "BEARISH",
+        "label": "דובי/המתנה"
+      },
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
+      "nearEntry": false,
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "DLEKG.TA",
@@ -4481,259 +4813,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797479153.1990705,
-      "scannedAt": "17/12 03:45 UTC",
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
-    },
-    {
-      "ticker": "ARM",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (2 מול 0)",
-        "posHits": 2,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Arm Holdings (ARM) Shares Moved, What Is Behind The Attention?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-arm-shares-moved-211221777.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 21:12:21 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Arm Stocks Jump 8.81% as Chip Export Readout Extends Semiconductor Rally",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/arm-stocks-jump-8-81-190132759.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 19:01:32 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Why Arm Holdings Stock Jumped Today",
-            "link": "https://www.fool.com/investing/2026/12/16/why-arm-holdings-stock-jumped-today/?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 16:40:02 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Arm’s Next Growth Opportunity Could Change Its 2027 Earnings Outlook",
-            "link": "https://247wallst.com/investing/2026/12/16/arms-next-growth-opportunity-could-change-its-2027-earnings-outlook/?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 15:17:20 +0000",
-            "tone": "POSITIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 170.79,
-      "changePct": 9.17,
-      "bullCount": 41,
-      "bearCount": 1,
-      "scorePct": 76.1,
-      "weightedScore": 0.761,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $186.80 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.89 | יעד אנליסטים: $267.73",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 41,
-        "warned": 22,
-        "failed": 1
-      },
-      "breakoutLevel": 186.8,
-      "supportLevel": 154.16,
-      "entry": 186.8,
-      "entryType": "קנייה רק בפריצת $186.80",
-      "deltaToEntryPct": 9.37,
-      "stopLoss": 152.62,
-      "stopPct": 18.3,
-      "targetPrice": 207.61,
-      "targetPct": 11.1,
-      "recommendedExit": 207.61,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$186.80: יעד $207.61 | סטופ $152.62",
-      "rrRatio": 0.61,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1797473761.9115124,
-      "scannedAt": "17/12 02:16 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
-    },
-    {
-      "ticker": "INTC",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (4 מול 1)",
-        "posHits": 4,
-        "negHits": 1,
-        "items": [
-          {
-            "title": "Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-climb-3-52-165741596.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 16:57:41 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Bechtel to Complete Intel's Arizona Chipmaking Facility",
-            "link": "https://finance.yahoo.com/technology/articles/bechtel-complete-intels-arizona-chipmaking-150000491.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 15:00:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity",
-            "link": "https://finance.yahoo.com/technology/articles/intel-corporation-intc-positioned-meet-145940618.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 14:59:40 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Intel Climbs 3% Despite Cantor Fitzgerald Cutting Its Price Target to $60 From $90 as Chip Stocks Rally on Trump’s China Talks",
-            "link": "https://247wallst.com/investing/2026/12/16/intel-climbs-3-despite-cantor-fitzgerald-cutting-its-price-target-to-60-from-90-as-chip-stocks-rally-on-trumps-china-talks/?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 14:54:50 +0000",
-            "tone": "POSITIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 53.65,
-      "changePct": 4.54,
-      "bullCount": 39,
-      "bearCount": 1,
-      "scorePct": 76.0,
-      "weightedScore": 0.76,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $63.17 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 2.50 | יעד אנליסטים: $88.24",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 39,
-        "warned": 21,
-        "failed": 1
-      },
-      "breakoutLevel": 63.17,
-      "supportLevel": 50.04,
-      "entry": 63.17,
-      "entryType": "קנייה רק בפריצת $63.17",
-      "deltaToEntryPct": 17.74,
-      "stopLoss": 50.04,
-      "stopPct": 20.8,
-      "targetPrice": 69.62,
-      "targetPct": 10.2,
-      "recommendedExit": 69.62,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$63.17: יעד $69.62 | סטופ $50.04",
-      "rrRatio": 0.49,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1797473761.9115124,
-      "scannedAt": "17/12 02:16 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
-    },
-    {
-      "ticker": "ADBE",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 2,
-        "negHits": 1,
-        "items": [
-          {
-            "title": "Adobe (ADBE) Unveils Personal AI Agent Tools For Brands",
-            "link": "https://finance.yahoo.com/technology/ai/articles/adobe-adbe-unveils-personal-ai-001750185.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 00:17:50 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Adobe’s (ADBE) Q4 Print Makes it Hard to Justify a Bullish Stance",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-q4-print-makes-212400510.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 21:24:00 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Is Adobe Stock a Buy Under $200?",
-            "link": "https://247wallst.com/investing/2026/12/16/is-adobe-stock-a-buy-under-200/?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 18:06:51 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Adobe Launches AI Shopping Agent as Online Commerce Evolves",
-            "link": "https://finance.yahoo.com/technology/ai/articles/adobe-launches-ai-shopping-agent-173631594.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 17:36:31 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 201.28,
-      "changePct": 1.59,
-      "bullCount": 40,
-      "bearCount": 1,
-      "scorePct": 75.7,
-      "weightedScore": 0.757,
-      "gateVerdict": "לא להיכנס",
-      "waitInstruction": "לא להיכנס — להמתין שירד לשער $192.18 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 3.00 | יעד אנליסטים: $232.00",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 40,
-        "warned": 22,
-        "failed": 1
-      },
-      "breakoutLevel": 228.43,
-      "supportLevel": 197.16,
-      "entry": 192.18,
-      "entryType": "להמתין שירד לשער $192.18 ואז להיכנס",
-      "deltaToEntryPct": -4.52,
-      "stopLoss": 184.49,
-      "stopPct": 4.0,
-      "targetPrice": 203.71,
-      "targetPct": 6.0,
-      "recommendedExit": 203.71,
-      "exitAction": "המתן לשער כניסה",
-      "exitReason": "בכניסה ב-$192.18: יעד $203.71 | סטופ $184.49",
-      "rrRatio": 1.5,
-      "sentiment": {
-        "code": "BEARISH",
-        "label": "דובי/המתנה"
-      },
-      "scannedTs": 1797473761.9115124,
-      "scannedAt": "17/12 02:16 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "BA",
@@ -4816,7 +4899,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "GPN",
@@ -4896,10 +4979,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797479153.1990705,
-      "scannedAt": "17/12 03:45 UTC",
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "DE",
@@ -4982,90 +5065,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
-    },
-    {
-      "ticker": "QCOM",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
-            "link": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-completed-aimotive-acquisition-001739009.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 00:17:39 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Qualcomm Could Be the Sleeper AI Winner Nobody Saw Coming",
-            "link": "https://247wallst.com/investing/2026/12/16/qualcomm-could-be-the-sleeper-ai-winner-nobody-saw-coming/?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 18:06:48 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Can QCOM's aiMotive Deal Accelerate Its Autonomous Driving Business?",
-            "link": "https://finance.yahoo.com/technology/ai/articles/qcoms-aimotive-deal-accelerate-autonomous-145800273.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 14:58:00 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "QUALCOMM Incorporated (QCOM) Is a Trending Stock: Facts to Know Before Betting on It",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-incorporated-qcom-trending-stock-130006253.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 13:00:06 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 157.21,
-      "changePct": 7.69,
-      "bullCount": 39,
-      "bearCount": 1,
-      "scorePct": 74.7,
-      "weightedScore": 0.747,
-      "gateVerdict": "לא להיכנס",
-      "waitInstruction": "לא להיכנס — להמתין שירד לשער $142.33 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 2.62 | יעד אנליסטים: $185.43",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 39,
-        "warned": 23,
-        "failed": 1
-      },
-      "breakoutLevel": 172.04,
-      "supportLevel": 142.33,
-      "entry": 142.33,
-      "entryType": "להמתין שירד לשער $142.33 ואז להיכנס",
-      "deltaToEntryPct": -9.47,
-      "stopLoss": 136.64,
-      "stopPct": 4.0,
-      "targetPrice": 150.87,
-      "targetPct": 6.0,
-      "recommendedExit": 150.87,
-      "exitAction": "המתן לשער כניסה",
-      "exitReason": "בכניסה ב-$142.33: יעד $150.87 | סטופ $136.64",
-      "rrRatio": 1.5,
-      "sentiment": {
-        "code": "BEARISH",
-        "label": "דובי/המתנה"
-      },
-      "scannedTs": 1797473761.9115124,
-      "scannedAt": "17/12 02:16 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "XPEV",
@@ -5148,7 +5148,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "SLB",
@@ -5231,7 +5231,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "TSLA",
@@ -5311,10 +5311,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797479153.1990705,
-      "scannedAt": "17/12 03:45 UTC",
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "NKE",
@@ -5397,7 +5397,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "SWK",
@@ -5477,10 +5477,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797479153.1990705,
-      "scannedAt": "17/12 03:45 UTC",
+      "scannedTs": 1797480067.2678792,
+      "scannedAt": "17/12 04:01 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "OXY",
@@ -5563,7 +5563,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "JNJ",
@@ -5646,7 +5646,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "NIO",
@@ -5729,7 +5729,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "SOFI",
@@ -5812,7 +5812,7 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "COIN",
@@ -5895,7 +5895,7 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "LCID",
@@ -5978,7 +5978,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "WMT",
@@ -6061,7 +6061,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "SBUX",
@@ -6144,7 +6144,7 @@
       "scannedTs": 1797475553.4444609,
       "scannedAt": "17/12 02:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "F",
@@ -6227,7 +6227,7 @@
       "scannedTs": 1797479153.1990705,
       "scannedAt": "17/12 03:45 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "MSTR",
@@ -6310,7 +6310,7 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     },
     {
       "ticker": "MARA",
@@ -6393,7 +6393,7 @@
       "scannedTs": 1797477376.9047494,
       "scannedAt": "17/12 03:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 03:45 UTC"
+      "priceAt": "17/12 04:01 UTC"
     }
   ],
   "rsi2": [
