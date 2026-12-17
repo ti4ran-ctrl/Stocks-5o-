@@ -1,9 +1,92 @@
 {
-  "updatedAt": "17/12 21:16 UTC",
+  "updatedAt": "17/12 21:31 UTC",
   "targetPct": 6.0,
   "mode": "auto",
   "scannedCount": 78,
   "results": [
+    {
+      "ticker": "GE",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 2,
+        "negHits": 1,
+        "items": [
+          {
+            "title": "GE CEO delivers reassuring message after troubling engine setback",
+            "link": "https://www.thestreet.com/investing/stocks/ge-ge-aerospace-ceo-larry-culp-expresses-very-high-confidence-in-new-ge9x-mid-seal-fix?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 20:37:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "The Zacks Analyst Blog Highlights GE Aerospace, Oracle, American Express, Catalyst Bancorp and Hour Loop",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-ge-092000660.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 09:20:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "GE Aerospace (GE) Stock Sinks As Market Gains: What You Should Know",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospace-ge-stock-sinks-214504649.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 21:45:04 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Top Stock Reports for GE Aerospace, Oracle & American Express",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-ge-aerospace-201700882.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 20:17:00 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Industrials",
+      "price": 331.85,
+      "changePct": 3.64,
+      "bullCount": 60,
+      "bearCount": 0,
+      "scorePct": 95.0,
+      "weightedScore": 0.95,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.50 | יעד אנליסטים: $377.36",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 60,
+        "warned": 5,
+        "failed": 0
+      },
+      "breakoutLevel": 350.65,
+      "supportLevel": 330.31,
+      "entry": 330.31,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $330.31)",
+      "deltaToEntryPct": -0.46,
+      "stopLoss": 317.1,
+      "stopPct": 4.0,
+      "targetPrice": 350.65,
+      "targetPct": 6.2,
+      "recommendedExit": 350.65,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $350.65 | סטופ $317.10",
+      "rrRatio": 1.54,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 21:31 UTC"
+    },
     {
       "ticker": "AVGO",
       "news": {
@@ -85,7 +168,7 @@
       "scannedTs": 1797538557.4709845,
       "scannedAt": "17/12 20:15 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "PLTR",
@@ -165,10 +248,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797542177.3744898,
-      "scannedAt": "17/12 21:16 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "ABNB",
@@ -248,10 +331,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797542177.3744898,
-      "scannedAt": "17/12 21:16 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "V",
@@ -334,7 +417,7 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "META",
@@ -417,7 +500,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "SHOP",
@@ -500,7 +583,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "AFRM",
@@ -583,90 +666,7 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
-    },
-    {
-      "ticker": "GE",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 2,
-        "negHits": 1,
-        "items": [
-          {
-            "title": "The Zacks Analyst Blog Highlights GE Aerospace, Oracle, American Express, Catalyst Bancorp and Hour Loop",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-ge-092000660.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 09:20:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "GE Aerospace (GE) Stock Sinks As Market Gains: What You Should Know",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospace-ge-stock-sinks-214504649.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 21:45:04 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Top Stock Reports for GE Aerospace, Oracle & American Express",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-ge-aerospace-201700882.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 20:17:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "General Electric (GE) Stock Dropped, What Is Driving Attention Today?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/general-electric-ge-stock-dropped-200833856.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 20:08:33 +0000",
-            "tone": "NEGATIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Industrials",
-      "price": 331.85,
-      "changePct": 3.64,
-      "bullCount": 56,
-      "bearCount": 0,
-      "scorePct": 91.0,
-      "weightedScore": 0.91,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $350.55 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.50 | יעד אנליסטים: $377.36",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 56,
-        "warned": 9,
-        "failed": 0
-      },
-      "breakoutLevel": 350.55,
-      "supportLevel": 320.97,
-      "entry": 350.55,
-      "entryType": "קנייה רק בפריצת $350.55",
-      "deltaToEntryPct": 5.64,
-      "stopLoss": 321.77,
-      "stopPct": 8.2,
-      "targetPrice": 371.58,
-      "targetPct": 6.0,
-      "recommendedExit": 371.58,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$350.55: יעד $371.58 | סטופ $321.77",
-      "rrRatio": 0.73,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "MA",
@@ -749,7 +749,7 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "MU",
@@ -832,7 +832,90 @@
       "scannedTs": 1797538557.4709845,
       "scannedAt": "17/12 20:15 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
+    },
+    {
+      "ticker": "CAT",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (5 מול 0)",
+        "posHits": 5,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Direct Diesel Injection System Market Forecast to Grow from $18.85 Billion (2026) to $24.82 Billion by 2030, Profiling Bosch, Caterpillar, Volvo Group & 15 Other Key Players",
+            "link": "https://finance.yahoo.com/energy/articles/direct-diesel-injection-system-market-173300098.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 17:33:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Caterpillar Is Down 9% in 2026 While Deere Gained 29.4%. Now Barclays Has Upgraded It",
+            "link": "https://www.tikr.com/blog/caterpillar-is-down-9-in-2026-while-deere-gained-29-4-now-barclays-has-upgraded-it?ref=yahoofinance&tlnk=yf-261217-6vqggfgq&.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 00:29:20 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today’s Market",
+            "link": "https://finance.yahoo.com/m/e999557f-a5f6-3cae-af7d-848b9a30732f/nvidia%2C-micron%2C-ge-vernova%2C.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 21:33:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Caterpillar Stocks Climb 4.4% After Barclays Upgrade Despite Target Cut to $625",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stocks-climb-4-4-175823157.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 17:58:23 +0000",
+            "tone": "POSITIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Industrials",
+      "price": 569.64,
+      "changePct": 4.59,
+      "bullCount": 55,
+      "bearCount": 0,
+      "scorePct": 90.0,
+      "weightedScore": 0.9,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.93 | יעד אנליסטים: $778.18",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 55,
+        "warned": 10,
+        "failed": 0
+      },
+      "breakoutLevel": 604.08,
+      "supportLevel": 563.37,
+      "entry": 563.37,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $563.37)",
+      "deltaToEntryPct": -1.1,
+      "stopLoss": 540.84,
+      "stopPct": 4.0,
+      "targetPrice": 604.08,
+      "targetPct": 7.2,
+      "recommendedExit": 604.08,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $604.08 | סטופ $540.84",
+      "rrRatio": 1.81,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "DRI",
@@ -879,8 +962,8 @@
         "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
       "sector": "Consumer Cyclical",
-      "price": 232.02,
-      "changePct": 1.73,
+      "price": 231.51,
+      "changePct": 1.5,
       "bullCount": 54,
       "bearCount": 0,
       "scorePct": 89.8,
@@ -897,25 +980,25 @@
       },
       "breakoutLevel": 248.06,
       "supportLevel": 226.96,
-      "entry": 229.59,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $229.59)",
+      "entry": 229.08,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $229.08)",
       "deltaToEntryPct": -1.05,
       "stopLoss": 225.14,
-      "stopPct": 1.9,
+      "stopPct": 1.7,
       "targetPrice": 248.06,
-      "targetPct": 8.0,
+      "targetPct": 8.3,
       "recommendedExit": 248.06,
       "exitAction": "יעד רווח / סטופ",
       "exitReason": "יעד $248.06 | סטופ $225.14",
-      "rrRatio": 4.15,
+      "rrRatio": 4.82,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797542177.3744898,
-      "scannedAt": "17/12 21:16 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "HOOD",
@@ -998,90 +1081,7 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
-    },
-    {
-      "ticker": "CAT",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (5 מול 0)",
-        "posHits": 5,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Direct Diesel Injection System Market Forecast to Grow from $18.85 Billion (2026) to $24.82 Billion by 2030, Profiling Bosch, Caterpillar, Volvo Group & 15 Other Key Players",
-            "link": "https://finance.yahoo.com/energy/articles/direct-diesel-injection-system-market-173300098.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 17:33:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Caterpillar Is Down 9% in 2026 While Deere Gained 29.4%. Now Barclays Has Upgraded It",
-            "link": "https://www.tikr.com/blog/caterpillar-is-down-9-in-2026-while-deere-gained-29-4-now-barclays-has-upgraded-it?ref=yahoofinance&tlnk=yf-261217-6vqggfgq&.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 00:29:20 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today’s Market",
-            "link": "https://finance.yahoo.com/m/e999557f-a5f6-3cae-af7d-848b9a30732f/nvidia%2C-micron%2C-ge-vernova%2C.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 21:33:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Caterpillar Stocks Climb 4.4% After Barclays Upgrade Despite Target Cut to $625",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stocks-climb-4-4-175823157.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 17:58:23 +0000",
-            "tone": "POSITIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Industrials",
-      "price": 569.64,
-      "changePct": 4.59,
-      "bullCount": 54,
-      "bearCount": 0,
-      "scorePct": 89.0,
-      "weightedScore": 0.89,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.93 | יעד אנליסטים: $778.18",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 54,
-        "warned": 11,
-        "failed": 0
-      },
-      "breakoutLevel": 603.88,
-      "supportLevel": 563.19,
-      "entry": 563.19,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $563.19)",
-      "deltaToEntryPct": -1.13,
-      "stopLoss": 540.66,
-      "stopPct": 4.0,
-      "targetPrice": 603.88,
-      "targetPct": 7.2,
-      "recommendedExit": 603.88,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $603.88 | סטופ $540.66",
-      "rrRatio": 1.81,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
-      "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "ALLE",
@@ -1161,10 +1161,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797542177.3744898,
-      "scannedAt": "17/12 21:16 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "DIS",
@@ -1211,8 +1211,8 @@
         "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
       "sector": "Communication Services",
-      "price": 126.39,
-      "changePct": 0.12,
+      "price": 126.37,
+      "changePct": 0.1,
       "bullCount": 52,
       "bearCount": 0,
       "scorePct": 87.8,
@@ -1231,7 +1231,7 @@
       "supportLevel": 124.96,
       "entry": 134.02,
       "entryType": "קנייה רק בפריצת $134.02",
-      "deltaToEntryPct": 6.04,
+      "deltaToEntryPct": 6.05,
       "stopLoss": 123.71,
       "stopPct": 7.7,
       "targetPrice": 142.06,
@@ -1247,7 +1247,7 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "AMZN",
@@ -1330,7 +1330,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "SMCI",
@@ -1413,7 +1413,7 @@
       "scannedTs": 1797538557.4709845,
       "scannedAt": "17/12 20:15 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "ORCL",
@@ -1460,8 +1460,8 @@
         "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
       "sector": "Technology",
-      "price": 120.08,
-      "changePct": 6.81,
+      "price": 120.01,
+      "changePct": 6.75,
       "bullCount": 52,
       "bearCount": 1,
       "scorePct": 87.3,
@@ -1480,7 +1480,7 @@
       "supportLevel": 116.49,
       "entry": 118.2,
       "entryType": "שער כניסה מובחן (תמיכה/מבנה $118.20)",
-      "deltaToEntryPct": -1.57,
+      "deltaToEntryPct": -1.51,
       "stopLoss": 115.56,
       "stopPct": 2.2,
       "targetPrice": 125.29,
@@ -1496,7 +1496,7 @@
       "scannedTs": 1797538557.4709845,
       "scannedAt": "17/12 20:15 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "ARM",
@@ -1579,7 +1579,7 @@
       "scannedTs": 1797538557.4709845,
       "scannedAt": "17/12 20:15 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "TTD",
@@ -1662,7 +1662,7 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "INTC",
@@ -1745,7 +1745,7 @@
       "scannedTs": 1797538557.4709845,
       "scannedAt": "17/12 20:15 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "MRNA",
@@ -1757,6 +1757,18 @@
         "negHits": 1,
         "items": [
           {
+            "title": "Moderna Shoots 10% Higher On Cancer Vaccine Data; But Analysts Have Questions",
+            "link": "https://finance.yahoo.com/m/1be26f13-7249-3b6b-ad8a-9aaa7ca58228/moderna-shoots-10%25-higher-on.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 21:16:17 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Why Moderna Soared Today",
+            "link": "https://www.fool.com/investing/2026/12/17/why-moderna-soared-today/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 21:05:20 +0000",
+            "tone": "POSITIVE"
+          },
+          {
             "title": "Sector Update: Healthcare Stocks Advance Late Afternoon",
             "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-afternoon-204604140.html?.tsrc=rss",
             "published": "Thu, 17 Dec 2026 20:46:04 +0000",
@@ -1766,18 +1778,6 @@
             "title": "Citi Sees ‘Limited Reason’ For More Optimism On Moderna-Merck Cancer Vaccine; RBC Calls Companies’ Latest Update ‘Clearly Exciting’",
             "link": "https://stocktwits.com/news-articles/markets/equity/citi-sees-limited-reason-for-more-optimism-on-moderna-merck-cancer-vaccine-rbc-calls-companies-latest-update-clearly-exciting/cNdcrf5Ra2w?.tsrc=rss",
             "published": "Thu, 17 Dec 2026 20:30:35 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Stock Market Today: Dow Soars 900 Points; Micron, Moderna Lead Strong Gainers (Live Coverage)",
-            "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-soars.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 20:15:14 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Moderna’s Bladder Cancer Vaccine Data Is a Win. Why the Stakes Are Now Higher.",
-            "link": "https://finance.yahoo.com/m/8abbb36b-0a56-36b4-8c3c-337492d6ce65/moderna%E2%80%99s-bladder-cancer.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 19:15:00 +0000",
             "tone": "NEUTRAL"
           }
         ]
@@ -1825,10 +1825,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797542177.3744898,
-      "scannedAt": "17/12 21:16 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "AMD",
@@ -1911,7 +1911,7 @@
       "scannedTs": 1797538557.4709845,
       "scannedAt": "17/12 20:15 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "QCOM",
@@ -1994,7 +1994,7 @@
       "scannedTs": 1797538557.4709845,
       "scannedAt": "17/12 20:15 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "MCD",
@@ -2077,7 +2077,90 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
+    },
+    {
+      "ticker": "GM",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 2,
+        "negHits": 1,
+        "items": [
+          {
+            "title": "House follows Senate in passing China car ban bill, with Trump's signature the last hurdle",
+            "link": "https://finance.yahoo.com/markets/stocks/article/house-follows-senate-in-passing-china-car-ban-bill-with-trumps-signature-the-last-hurdle-164528356.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 16:45:28 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205520561.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 20:55:20 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "TSLA vs. GM: Which Auto Stock Offers Better Value Going Into 2027?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/tsla-vs-gm-auto-stock-151100082.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 15:11:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "HSBC Just Upgraded General Motors With a $105 Target. Here’s What Changed",
+            "link": "https://www.tikr.com/blog/general-motors-stock-hsbc-upgrade-105-price-target?ref=yahoofinance&tlnk=yf-261217-pgjhw5j9&.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 14:36:30 +0000",
+            "tone": "POSITIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Consumer Cyclical",
+      "price": 83.37,
+      "changePct": 0.99,
+      "bullCount": 50,
+      "bearCount": 0,
+      "scorePct": 86.6,
+      "weightedScore": 0.866,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.52 | יעד אנליסטים: $103.33",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 50,
+        "warned": 13,
+        "failed": 0
+      },
+      "breakoutLevel": 86.17,
+      "supportLevel": 82.83,
+      "entry": 82.83,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $82.83)",
+      "deltaToEntryPct": -0.65,
+      "stopLoss": 79.52,
+      "stopPct": 4.0,
+      "targetPrice": 87.8,
+      "targetPct": 6.0,
+      "recommendedExit": 87.8,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $87.80 | סטופ $79.52",
+      "rrRatio": 1.5,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "MSFT",
@@ -2157,43 +2240,43 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797542177.3744898,
-      "scannedAt": "17/12 21:16 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
-      "ticker": "GM",
+      "ticker": "NVDA",
       "news": {
         "count": 6,
         "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (2 מול 0)",
-        "posHits": 2,
-        "negHits": 0,
+        "summaryHe": "ידיעות חיוביות (3 מול 1)",
+        "posHits": 3,
+        "negHits": 1,
         "items": [
           {
-            "title": "House follows Senate in passing China car ban bill, with Trump's signature the last hurdle",
-            "link": "https://finance.yahoo.com/markets/stocks/article/house-follows-senate-in-passing-china-car-ban-bill-with-trumps-signature-the-last-hurdle-164528356.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 16:45:28 +0000",
+            "title": "Stock Market Sell-Off: 3 Space, EV, and Air Taxi Stocks Down 60% or More That I'd Buy Right Now",
+            "link": "https://www.fool.com/investing/2026/12/17/stock-market-sell-off-3-space-ev-and-air-taxi-stocks-down-60-or-more-that-i-d-buy-right-now/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 21:20:02 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "TSLA vs. GM: Which Auto Stock Offers Better Value Going Into 2027?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/tsla-vs-gm-auto-stock-151100082.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 15:11:00 +0000",
+            "title": "Nvidia's dependence on Jensen Huang is becoming a liability",
+            "link": "https://www.thestreet.com/investing/nvidia-jensen-huang-succession-risk?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 21:07:00 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "HSBC Just Upgraded General Motors With a $105 Target. Here’s What Changed",
-            "link": "https://www.tikr.com/blog/general-motors-stock-hsbc-upgrade-105-price-target?ref=yahoofinance&tlnk=yf-261217-pgjhw5j9&.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 14:36:30 +0000",
+            "title": "The AI Trade is Gaining Steam Again as Lutnick Stands by Nvidia. Stocks Soared.",
+            "link": "https://www.ibtimes.com/stocks-surge-nvidia-ai-trade-moderna-merck-oil-prices-3811032?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 21:05:34 +0000",
             "tone": "POSITIVE"
           },
           {
-            "title": "Does General Motors (GM) Look Cheap On Future Cash Flow?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/does-general-motors-gm-look-140839252.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 14:08:39 +0000",
-            "tone": "NEUTRAL"
+            "title": "This Artificial Intelligence (AI) Stock Just Surged 20% in a Day. Buy It Before It Doubles in 3 Years",
+            "link": "https://www.fool.com/investing/2026/12/17/this-artificial-intelligence-ai-stock-just-surged-20-in-a-day-buy-it-before-it-doubles-in-3-years/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 21:05:02 +0000",
+            "tone": "POSITIVE"
           }
         ]
       },
@@ -2206,44 +2289,44 @@
         "topInstFilers": [],
         "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "sector": "Consumer Cyclical",
-      "price": 83.37,
-      "changePct": 0.99,
-      "bullCount": 49,
-      "bearCount": 0,
-      "scorePct": 85.6,
-      "weightedScore": 0.856,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.52 | יעד אנליסטים: $103.33",
+      "sector": "Technology",
+      "price": 137.77,
+      "changePct": 11.75,
+      "bullCount": 52,
+      "bearCount": 1,
+      "scorePct": 86.5,
+      "weightedScore": 0.865,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $153.09 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.66 | יעד אנליסטים: $232.07",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 49,
-        "warned": 14,
-        "failed": 0
+        "passed": 52,
+        "warned": 12,
+        "failed": 1
       },
-      "breakoutLevel": 86.17,
-      "supportLevel": 82.83,
-      "entry": 82.83,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $82.83)",
-      "deltaToEntryPct": -0.65,
-      "stopLoss": 79.52,
-      "stopPct": 4.0,
-      "targetPrice": 87.8,
-      "targetPct": 6.0,
-      "recommendedExit": 87.8,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $87.80 | סטופ $79.52",
-      "rrRatio": 1.5,
+      "breakoutLevel": 153.09,
+      "supportLevel": 130.39,
+      "entry": 153.09,
+      "entryType": "קנייה רק בפריצת $153.09",
+      "deltaToEntryPct": 11.12,
+      "stopLoss": 134.33,
+      "stopPct": 12.3,
+      "targetPrice": 167.03,
+      "targetPct": 9.1,
+      "recommendedExit": 167.03,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$153.09: יעד $167.03 | סטופ $134.33",
+      "rrRatio": 0.74,
       "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
-      "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": false,
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "PANW",
@@ -2326,7 +2409,7 @@
       "scannedTs": 1797538557.4709845,
       "scannedAt": "17/12 20:15 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "GS",
@@ -2409,40 +2492,40 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
-      "ticker": "CVX",
+      "ticker": "UNH",
       "news": {
         "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (5 מול 0)",
+        "posHits": 5,
         "negHits": 0,
         "items": [
           {
-            "title": "How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story",
-            "link": "https://finance.yahoo.com/energy/articles/power-plant-approval-chevron-cvx-192257858.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 19:22:57 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Chevron Stocks Rise 2.06% as Gulf Tanker Attacks Lift Oil Prices",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/chevron-stocks-rise-2-06-175611430.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 17:56:11 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Chevron vs. Enbridge: Which Energy Giant Is Seeing Better Revenue Trends?",
-            "link": "https://www.fool.com/coverage/charts/2026/12/17/chevron-vs-enbridge-which-energy-giant-is-seeing-better-revenue-trends/?.tsrc=rss",
+            "title": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
+            "link": "https://www.fool.com/investing/2026/12/17/warren-buffett-s-berkshire-once-owned-abbvie-bristol-myers-squibb-and-unitedhealth-here-s-the-one-most-worth-buying-today/?.tsrc=rss",
             "published": "Thu, 17 Dec 2026 17:50:02 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Now Chevron Stock Is Becoming an AI Play",
-            "link": "https://247wallst.com/investing/2026/12/17/now-chevron-stock-is-becoming-an-ai-play/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 15:57:55 +0000",
+            "title": "UnitedHealth's Earnings Growth Set to Accelerate in 2028, RBC Says",
+            "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-apos-earnings-growth-set-165418660.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 16:54:18 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?",
+            "link": "https://www.tikr.com/blog/unitedhealth-expects-about-8-billion-of-returns-from-3-6-billion-of-ai-says-its-cfo-cue-margin-recovery?ref=yahoofinance&tlnk=yf-261217-hhmqpp7w&.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 14:46:52 +0000",
             "tone": "NEUTRAL"
+          },
+          {
+            "title": "“I Would Be Disappointed” if UnitedHealth Can’t Beat 13% to 16% Growth, Says Its CEO. Time to Buy?",
+            "link": "https://www.tikr.com/blog/i-would-be-disappointed-if-unitedhealth-cant-beat-13-to-16-growth-says-its-ceo-time-to-buy?ref=yahoofinance&tlnk=yf-261217-jqq4x2hp&.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 14:37:02 +0000",
+            "tone": "POSITIVE"
           }
         ]
       },
@@ -2455,44 +2538,44 @@
         "topInstFilers": [],
         "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
-      "sector": "Energy",
-      "price": 196.75,
-      "changePct": 2.04,
-      "bullCount": 51,
-      "bearCount": 1,
-      "scorePct": 85.5,
-      "weightedScore": 0.855,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.67 | יעד אנליסטים: $241.52",
+      "sector": "Healthcare",
+      "price": 349.16,
+      "changePct": 3.03,
+      "bullCount": 49,
+      "bearCount": 0,
+      "scorePct": 85.6,
+      "weightedScore": 0.856,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $367.24 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.52 | יעד אנליסטים: $465.46",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 51,
-        "warned": 13,
-        "failed": 1
+        "passed": 49,
+        "warned": 14,
+        "failed": 0
       },
-      "breakoutLevel": 216.29,
-      "supportLevel": 194.6,
-      "entry": 195.25,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $195.25)",
-      "deltaToEntryPct": -0.76,
-      "stopLoss": 192.91,
-      "stopPct": 1.2,
-      "targetPrice": 216.29,
-      "targetPct": 10.8,
-      "recommendedExit": 216.29,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $216.29 | סטופ $192.91",
-      "rrRatio": 8.99,
+      "breakoutLevel": 367.24,
+      "supportLevel": 347.23,
+      "entry": 367.24,
+      "entryType": "קנייה רק בפריצת $367.24",
+      "deltaToEntryPct": 5.18,
+      "stopLoss": 343.76,
+      "stopPct": 6.4,
+      "targetPrice": 389.27,
+      "targetPct": 6.0,
+      "recommendedExit": 389.27,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$367.24: יעד $389.27 | סטופ $343.76",
+      "rrRatio": 0.94,
       "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
-      "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": false,
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "JPM",
@@ -2575,7 +2658,7 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "GOOGL",
@@ -2658,7 +2741,90 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
+    },
+    {
+      "ticker": "CVX",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 1,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story",
+            "link": "https://finance.yahoo.com/energy/articles/power-plant-approval-chevron-cvx-192257858.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 19:22:57 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Chevron Stocks Rise 2.06% as Gulf Tanker Attacks Lift Oil Prices",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/chevron-stocks-rise-2-06-175611430.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 17:56:11 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Chevron vs. Enbridge: Which Energy Giant Is Seeing Better Revenue Trends?",
+            "link": "https://www.fool.com/coverage/charts/2026/12/17/chevron-vs-enbridge-which-energy-giant-is-seeing-better-revenue-trends/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 17:50:02 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Now Chevron Stock Is Becoming an AI Play",
+            "link": "https://247wallst.com/investing/2026/12/17/now-chevron-stock-is-becoming-an-ai-play/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 15:57:55 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Energy",
+      "price": 196.74,
+      "changePct": 2.04,
+      "bullCount": 50,
+      "bearCount": 1,
+      "scorePct": 84.5,
+      "weightedScore": 0.845,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.67 | יעד אנליסטים: $241.52",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 50,
+        "warned": 14,
+        "failed": 1
+      },
+      "breakoutLevel": 216.29,
+      "supportLevel": 194.6,
+      "entry": 194.78,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $194.78)",
+      "deltaToEntryPct": -1.0,
+      "stopLoss": 192.44,
+      "stopPct": 1.2,
+      "targetPrice": 216.29,
+      "targetPct": 11.0,
+      "recommendedExit": 216.29,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $216.29 | סטופ $192.44",
+      "rrRatio": 9.19,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "ACN",
@@ -2667,8 +2833,14 @@
         "tone": "MIXED",
         "summaryHe": "ידיעות מעורבות (6 כותרות)",
         "posHits": 1,
-        "negHits": 2,
+        "negHits": 1,
         "items": [
+          {
+            "title": "Meta Reportedly Plans To Float Enterprise Version Of Muse AI In First Half Of 2027",
+            "link": "https://stocktwits.com/news-articles/markets/equity/meta-plans-to-float-enterprise-version-of-muse-ai-in-first-half-of-2027/cNdctgORa2D?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 21:09:21 +0000",
+            "tone": "NEUTRAL"
+          },
           {
             "title": "Accenture earnings analysis: questions answered and next catalysts",
             "link": "https://finance.yahoo.com/markets/stocks/articles/accenture-earnings-analysis-questions-answered-204010993.html?.tsrc=rss",
@@ -2686,12 +2858,6 @@
             "link": "https://finance.yahoo.com/technology/ai/articles/accenture-acn-completes-tokyo-cybersecurity-192239656.html?.tsrc=rss",
             "published": "Thu, 17 Dec 2026 19:22:39 +0000",
             "tone": "NEGATIVE"
-          },
-          {
-            "title": "Accenture (ACN) Q1 2027 Earnings Call Transcript",
-            "link": "https://www.fool.com/earnings/call-transcripts/2026/12/17/accenture-acn-q1-2027-earnings-call-transcript/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 18:58:08 +0000",
-            "tone": "NEUTRAL"
           }
         ]
       },
@@ -2738,10 +2904,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797542177.3744898,
-      "scannedAt": "17/12 21:16 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "UPST",
@@ -2824,7 +2990,7 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "COST",
@@ -2907,7 +3073,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "RVTY",
@@ -2990,7 +3156,7 @@
       "scannedTs": 1797517861.4601116,
       "scannedAt": "17/12 14:31 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "CRWD",
@@ -3073,7 +3239,7 @@
       "scannedTs": 1797538557.4709845,
       "scannedAt": "17/12 20:15 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "BAC",
@@ -3156,7 +3322,7 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "TGT",
@@ -3203,8 +3369,8 @@
         "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
       "sector": "Consumer Defensive",
-      "price": 163.18,
-      "changePct": 0.5,
+      "price": 163.19,
+      "changePct": 0.51,
       "bullCount": 48,
       "bearCount": 0,
       "scorePct": 83.8,
@@ -3239,90 +3405,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
-    },
-    {
-      "ticker": "NVDA",
-      "news": {
-        "count": 6,
-        "tone": "NEGATIVE",
-        "summaryHe": "ידיעות שליליות (2 מול 0)",
-        "posHits": 0,
-        "negHits": 2,
-        "items": [
-          {
-            "title": "Nvidia's dependence on Jensen Huang is becoming a liability",
-            "link": "https://www.thestreet.com/investing/nvidia-jensen-huang-succession-risk?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 21:07:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Nvidia Stock Rises As Commerce Secretary Decries 'Fake News'",
-            "link": "https://finance.yahoo.com/m/477829d5-def7-3ed2-9657-17b1c438662d/nvidia-stock-rises-as.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 21:01:33 +0000",
-            "tone": "NEGATIVE"
-          },
-          {
-            "title": "12-17-2026: AI Rebound, Central Bank Hikes + 2026 Year-End Reflections",
-            "link": "https://finance.yahoo.com/video/12-17-2026-ai-rebound-204645336.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 20:46:45 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Sector Update: Tech Stocks Sharply Higher Late Afternoon",
-            "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-sharply-higher-204444676.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 20:44:44 +0000",
-            "tone": "NEGATIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 137.77,
-      "changePct": 11.75,
-      "bullCount": 49,
-      "bearCount": 1,
-      "scorePct": 83.5,
-      "weightedScore": 0.835,
-      "gateVerdict": "לא להיכנס",
-      "waitInstruction": "לא להיכנס — להמתין שירד לשער $133.64 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.66 | יעד אנליסטים: $232.07",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 49,
-        "warned": 15,
-        "failed": 1
-      },
-      "breakoutLevel": 153.09,
-      "supportLevel": 130.39,
-      "entry": 133.64,
-      "entryType": "להמתין שירד לשער $133.64 ואז להיכנס",
-      "deltaToEntryPct": -3.0,
-      "stopLoss": 128.29,
-      "stopPct": 4.0,
-      "targetPrice": 141.66,
-      "targetPct": 6.0,
-      "recommendedExit": 141.66,
-      "exitAction": "המתן לשער כניסה",
-      "exitReason": "בכניסה ב-$133.64: יעד $141.66 | סטופ $128.29",
-      "rrRatio": 1.5,
-      "sentiment": {
-        "code": "BEARISH",
-        "label": "דובי/המתנה"
-      },
-      "scannedTs": 1797542177.3744898,
-      "scannedAt": "17/12 21:16 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "BKNG",
@@ -3405,7 +3488,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "XOM",
@@ -3452,8 +3535,8 @@
         "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
       "sector": "Energy",
-      "price": 150.11,
-      "changePct": 2.19,
+      "price": 150.13,
+      "changePct": 2.2,
       "bullCount": 48,
       "bearCount": 1,
       "scorePct": 83.2,
@@ -3470,25 +3553,25 @@
       },
       "breakoutLevel": 165.72,
       "supportLevel": 148.03,
-      "entry": 148.52,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $148.52)",
-      "deltaToEntryPct": -1.06,
-      "stopLoss": 146.74,
+      "entry": 148.59,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $148.59)",
+      "deltaToEntryPct": -1.03,
+      "stopLoss": 146.81,
       "stopPct": 1.2,
       "targetPrice": 165.72,
-      "targetPct": 11.6,
+      "targetPct": 11.5,
       "recommendedExit": 165.72,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $165.72 | סטופ $146.74",
-      "rrRatio": 9.66,
+      "exitReason": "יעד $165.72 | סטופ $146.81",
+      "rrRatio": 9.62,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "NFLX",
@@ -3571,7 +3654,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "ADBE",
@@ -3654,7 +3737,7 @@
       "scannedTs": 1797538557.4709845,
       "scannedAt": "17/12 20:15 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "NOW",
@@ -3737,7 +3820,90 @@
       "scannedTs": 1797538557.4709845,
       "scannedAt": "17/12 20:15 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
+    },
+    {
+      "ticker": "SLB",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 1,
+        "negHits": 1,
+        "items": [
+          {
+            "title": "SLB, Halliburton and Baker Hughes Face the Same Oil Cycle but Have Different Dividend Risks",
+            "link": "https://247wallst.com/investing/2026/12/17/slb-halliburton-and-baker-hughes-face-the-same-oil-cycle-but-have-different-dividend-risks/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 19:47:30 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "SLB OneSubsea Wins 6th ExxonMobil Guyana Umbilical Supply Contract",
+            "link": "https://finance.yahoo.com/energy/articles/slb-onesubsea-wins-6th-exxonmobil-155300101.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 15:53:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "XLE Trailed Exxon Over 20 Years, But Beat SLB",
+            "link": "https://www.trefis.com/stock/xle/articles/635605/on-100-000-xle-made-39-300-less-than-exxon-in-20-years-worth-it/2026-12-17?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 15:35:29 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "ExxonMobil Just Dropped 10% in a Week. Is It Time to Sell, or Load Up?",
+            "link": "https://www.tikr.com/blog/exxonmobil-just-dropped-10-in-a-week-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261217-px7843jr&.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 11:18:37 +0000",
+            "tone": "NEGATIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Energy",
+      "price": 43.41,
+      "changePct": 3.6,
+      "bullCount": 47,
+      "bearCount": 1,
+      "scorePct": 82.9,
+      "weightedScore": 0.829,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.50 | יעד אנליסטים: $61.86",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 47,
+        "warned": 15,
+        "failed": 1
+      },
+      "breakoutLevel": 50.05,
+      "supportLevel": 42.18,
+      "entry": 42.79,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $42.79)",
+      "deltaToEntryPct": -1.43,
+      "stopLoss": 41.84,
+      "stopPct": 2.2,
+      "targetPrice": 50.05,
+      "targetPct": 17.0,
+      "recommendedExit": 50.05,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $50.05 | סטופ $41.84",
+      "rrRatio": 7.64,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "SPOT",
@@ -3820,7 +3986,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "CRM",
@@ -3903,16 +4069,16 @@
       "scannedTs": 1797538557.4709845,
       "scannedAt": "17/12 20:15 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "AAPL",
       "news": {
         "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (4 מול 0)",
-        "posHits": 4,
-        "negHits": 0,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 2,
+        "negHits": 2,
         "items": [
           {
             "title": "The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High",
@@ -3933,10 +4099,10 @@
             "tone": "NEUTRAL"
           },
           {
-            "title": "SK hynix Stocks Climb 4.08% as Apple-Micron Deal Spotlights Tight Memory Supply",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-climb-4-155740933.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 15:57:40 +0000",
-            "tone": "POSITIVE"
+            "title": "Meta's Alexandr Wang 'spices' things up with Dune-inspired Muse Video 2 launch",
+            "link": "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 21:23:05 +0000",
+            "tone": "NEUTRAL"
           }
         ]
       },
@@ -3983,10 +4149,176 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797542177.3744898,
-      "scannedAt": "17/12 21:16 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
+    },
+    {
+      "ticker": "LLY",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 1,
+        "negHits": 2,
+        "items": [
+          {
+            "title": "Eli Lilly Is Trying to Disrupt Its Own Business. Here's Why That's Great News for Investors",
+            "link": "https://www.fool.com/investing/2026/12/17/eli-lilly-is-trying-to-disrupt-its-own-business-here-s-why-that-s-great-news-for-investors/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 21:05:02 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Eli Lilly vs. Pfizer: Which Pharma Giant Is Seeing the Better Revenue Trend?",
+            "link": "https://www.fool.com/coverage/charts/2026/12/17/eli-lilly-vs-pfizer-which-pharma-giant-is-seeing-the-better-revenue-trend/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 18:20:02 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Lilly’s Foundayo secures EC approval in weight management, T2D",
+            "link": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 16:59:10 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "Edison Scientific Announces Collaboration with Lilly to Accelerate Discovery and Development of New Medicines",
+            "link": "https://finance.yahoo.com/technology/ai/articles/edison-scientific-announces-collaboration-lilly-155000129.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 15:50:00 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Healthcare",
+      "price": 1325.0,
+      "changePct": -0.46,
+      "bullCount": 48,
+      "bearCount": 1,
+      "scorePct": 82.5,
+      "weightedScore": 0.825,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.62 | יעד אנליסטים: $1528.23",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 48,
+        "warned": 16,
+        "failed": 1
+      },
+      "breakoutLevel": 1443.34,
+      "supportLevel": 1315.25,
+      "entry": 1315.25,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $1315.25)",
+      "deltaToEntryPct": -0.74,
+      "stopLoss": 1262.64,
+      "stopPct": 4.0,
+      "targetPrice": 1443.34,
+      "targetPct": 9.7,
+      "recommendedExit": 1443.34,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $1443.34 | סטופ $1262.64",
+      "rrRatio": 2.43,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 21:31 UTC"
+    },
+    {
+      "ticker": "RIVN",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 1,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
+            "link": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 20:36:01 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Did Robotaxi Competition Just Shift Uber Stock's Investment Narrative?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/did-robotaxi-competition-just-shift-232109393.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 23:21:09 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Rivian Just Showed Wall Street Its Self-Driving Plan. Here's the 1 Thing I Wanted to Hear -- and Whether I Heard It.",
+            "link": "https://www.fool.com/investing/2026/12/16/rivian-just-showed-wall-street-its-self-driving-plan-heres-the-1-thing-i-wanted-to-hear-and-whether-i-heard-it/?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 16:05:02 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Rivian Launches Cheaper R2 Variant In Run-Up To Profitability, But Deliveries Will Have To Wait Until 2027",
+            "link": "https://stocktwits.com/news-articles/markets/equity/rivian-launches-cheaper-r2-variant-in-run-up-to-profitability-but-deliveries-will-have-to-wait-until-2027/cN5yfkfRabw?.tsrc=rss",
+            "published": "Tue, 15 Dec 2026 19:34:42 +0000",
+            "tone": "POSITIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Consumer Cyclical",
+      "price": 11.82,
+      "changePct": 1.46,
+      "bullCount": 43,
+      "bearCount": 0,
+      "scorePct": 82.4,
+      "weightedScore": 0.824,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $12.82 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 2.23 | יעד אנליסטים: $17.79",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 43,
+        "warned": 16,
+        "failed": 0
+      },
+      "breakoutLevel": 12.82,
+      "supportLevel": 11.73,
+      "entry": 12.82,
+      "entryType": "קנייה רק בפריצת $12.82",
+      "deltaToEntryPct": 8.46,
+      "stopLoss": 11.61,
+      "stopPct": 9.4,
+      "targetPrice": 13.93,
+      "targetPct": 8.7,
+      "recommendedExit": 13.93,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$12.82: יעד $13.93 | סטופ $11.61",
+      "rrRatio": 0.92,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": false,
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "UBER",
@@ -4069,7 +4401,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "DDOG",
@@ -4152,256 +4484,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
-    },
-    {
-      "ticker": "SLB",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 2,
-        "items": [
-          {
-            "title": "SLB OneSubsea Wins 6th ExxonMobil Guyana Umbilical Supply Contract",
-            "link": "https://finance.yahoo.com/energy/articles/slb-onesubsea-wins-6th-exxonmobil-155300101.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 15:53:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "XLE Trailed Exxon Over 20 Years, But Beat SLB",
-            "link": "https://www.trefis.com/stock/xle/articles/635605/on-100-000-xle-made-39-300-less-than-exxon-in-20-years-worth-it/2026-12-17?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 15:35:29 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "ExxonMobil Just Dropped 10% in a Week. Is It Time to Sell, or Load Up?",
-            "link": "https://www.tikr.com/blog/exxonmobil-just-dropped-10-in-a-week-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261217-px7843jr&.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 11:18:37 +0000",
-            "tone": "NEGATIVE"
-          },
-          {
-            "title": "2027 Plans Land Across the Oil Patch, From Guyana's Stabroek Block to a Western Pipeline",
-            "link": "https://finance.yahoo.com/news/2027-plans-land-across-oil-181700137.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 18:17:00 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Energy",
-      "price": 43.41,
-      "changePct": 3.6,
-      "bullCount": 46,
-      "bearCount": 1,
-      "scorePct": 81.9,
-      "weightedScore": 0.819,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.50 | יעד אנליסטים: $61.86",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 46,
-        "warned": 16,
-        "failed": 1
-      },
-      "breakoutLevel": 50.05,
-      "supportLevel": 42.18,
-      "entry": 42.67,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $42.67)",
-      "deltaToEntryPct": -1.7,
-      "stopLoss": 41.84,
-      "stopPct": 1.9,
-      "targetPrice": 50.05,
-      "targetPct": 17.3,
-      "recommendedExit": 50.05,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $50.05 | סטופ $41.84",
-      "rrRatio": 8.89,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
-      "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
-    },
-    {
-      "ticker": "LLY",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 2,
-        "items": [
-          {
-            "title": "Eli Lilly vs. Pfizer: Which Pharma Giant Is Seeing the Better Revenue Trend?",
-            "link": "https://www.fool.com/coverage/charts/2026/12/17/eli-lilly-vs-pfizer-which-pharma-giant-is-seeing-the-better-revenue-trend/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 18:20:02 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Lilly’s Foundayo secures EC approval in weight management, T2D",
-            "link": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 16:59:10 +0000",
-            "tone": "NEGATIVE"
-          },
-          {
-            "title": "Edison Scientific Announces Collaboration with Lilly to Accelerate Discovery and Development of New Medicines",
-            "link": "https://finance.yahoo.com/technology/ai/articles/edison-scientific-announces-collaboration-lilly-155000129.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 15:50:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "PeptiDream Announces Expansion of PDPS® Technology Transfer Partnership with Lilly",
-            "link": "https://finance.yahoo.com/healthcare/articles/peptidream-announces-expansion-pdps-technology-133000067.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 13:30:00 +0000",
-            "tone": "POSITIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Healthcare",
-      "price": 1325.75,
-      "changePct": -0.4,
-      "bullCount": 47,
-      "bearCount": 1,
-      "scorePct": 81.5,
-      "weightedScore": 0.815,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.62 | יעד אנליסטים: $1528.23",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 47,
-        "warned": 17,
-        "failed": 1
-      },
-      "breakoutLevel": 1443.63,
-      "supportLevel": 1315.3,
-      "entry": 1315.3,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $1315.30)",
-      "deltaToEntryPct": -0.79,
-      "stopLoss": 1262.69,
-      "stopPct": 4.0,
-      "targetPrice": 1443.63,
-      "targetPct": 9.8,
-      "recommendedExit": 1443.63,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $1443.63 | סטופ $1262.69",
-      "rrRatio": 2.44,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
-      "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
-    },
-    {
-      "ticker": "UNH",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (5 מול 0)",
-        "posHits": 5,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
-            "link": "https://www.fool.com/investing/2026/12/17/warren-buffett-s-berkshire-once-owned-abbvie-bristol-myers-squibb-and-unitedhealth-here-s-the-one-most-worth-buying-today/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 17:50:02 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "UnitedHealth's Earnings Growth Set to Accelerate in 2028, RBC Says",
-            "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-apos-earnings-growth-set-165418660.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 16:54:18 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?",
-            "link": "https://www.tikr.com/blog/unitedhealth-expects-about-8-billion-of-returns-from-3-6-billion-of-ai-says-its-cfo-cue-margin-recovery?ref=yahoofinance&tlnk=yf-261217-hhmqpp7w&.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 14:46:52 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "“I Would Be Disappointed” if UnitedHealth Can’t Beat 13% to 16% Growth, Says Its CEO. Time to Buy?",
-            "link": "https://www.tikr.com/blog/i-would-be-disappointed-if-unitedhealth-cant-beat-13-to-16-growth-says-its-ceo-time-to-buy?ref=yahoofinance&tlnk=yf-261217-jqq4x2hp&.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 14:37:02 +0000",
-            "tone": "POSITIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Healthcare",
-      "price": 349.16,
-      "changePct": 3.03,
-      "bullCount": 45,
-      "bearCount": 0,
-      "scorePct": 81.4,
-      "weightedScore": 0.814,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $367.08 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.52 | יעד אנליסטים: $465.46",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 45,
-        "warned": 18,
-        "failed": 0
-      },
-      "breakoutLevel": 367.08,
-      "supportLevel": 344.68,
-      "entry": 367.08,
-      "entryType": "קנייה רק בפריצת $367.08",
-      "deltaToEntryPct": 5.13,
-      "stopLoss": 341.23,
-      "stopPct": 7.0,
-      "targetPrice": 389.1,
-      "targetPct": 6.0,
-      "recommendedExit": 389.1,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$367.08: יעד $389.10 | סטופ $341.23",
-      "rrRatio": 0.85,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "OXY",
@@ -4450,18 +4533,18 @@
       "sector": "Energy",
       "price": 49.24,
       "changePct": 1.86,
-      "bullCount": 46,
+      "bullCount": 47,
       "bearCount": 1,
-      "scorePct": 80.5,
-      "weightedScore": 0.805,
+      "scorePct": 81.5,
+      "weightedScore": 0.815,
       "gateVerdict": "לא להיכנס",
       "waitInstruction": "לא להיכנס — להמתין שירד לשער $48.78 ואז להיכנס",
       "analystSummary": "ממוצע המלצות: 2.28 | יעד אנליסטים: $69.54",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
-        "passed": 46,
-        "warned": 18,
+        "passed": 47,
+        "warned": 17,
         "failed": 1
       },
       "breakoutLevel": 55.83,
@@ -4481,10 +4564,176 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
+    },
+    {
+      "ticker": "JNJ",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 0,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Drugmakers, Medical Device Makers and Health Insurers: The Monthly Income From $350,000 in Health Care Dividend Stocks",
+            "link": "https://247wallst.com/personal-finance/2026/12/17/drugmakers-medical-device-makers-and-health-insurers-the-monthly-income-from-350000-in-health-care-dividend-stocks/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 18:47:44 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
+            "link": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 16:04:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "He’ll Retire to Mexico on Dividends. His $600,000 Portfolio Pays in Dollars, but His Bills Will Come in Pesos",
+            "link": "https://247wallst.com/personal-finance/2026/12/17/hell-retire-to-mexico-on-dividends-his-600000-portfolio-pays-in-dollars-but-his-bills-will-come-in-pesos/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 14:56:24 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "J&J-backed Airfield Bio launches with $285m to target COPD",
+            "link": "https://www.pharmaceutical-technology.com/news/jj-backed-airfield-bio-launches-with-285m-to-target-copd/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 14:37:59 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Healthcare",
+      "price": 252.92,
+      "changePct": -0.23,
+      "bullCount": 46,
+      "bearCount": 1,
+      "scorePct": 81.2,
+      "weightedScore": 0.812,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.96 | יעד אנליסטים: $286.12",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 46,
+        "warned": 17,
+        "failed": 1
+      },
+      "breakoutLevel": 272.48,
+      "supportLevel": 251.34,
+      "entry": 251.34,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $251.34)",
+      "deltaToEntryPct": -0.62,
+      "stopLoss": 241.29,
+      "stopPct": 4.0,
+      "targetPrice": 272.48,
+      "targetPct": 8.4,
+      "recommendedExit": 272.48,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $272.48 | סטופ $241.29",
+      "rrRatio": 2.1,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 21:31 UTC"
+    },
+    {
+      "ticker": "BA",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (2 מול 0)",
+        "posHits": 2,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Boeing Lands UPS Freighter Order, Boosting 777-8F Firm Orders Past 100",
+            "link": "https://stocktwits.com/news-articles/markets/equity/boeing-lands-ups-freighter-order-boosting-777-8-f-firm-orders-past-100/cNdcVrlRa28?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 17:01:40 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Commercial Aircraft Lavatory Systems Market Assessment 2026-2035 Featuring Safran Group, JAMCO Corp., Diehl Stiftung & Co., Geven, Collins Aerospace and Others | Mandates and Smart Retrofits Drive 6.1% CAGR",
+            "link": "https://finance.yahoo.com/real-estate/articles/commercial-aircraft-lavatory-systems-market-155600858.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 15:56:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Boeing Keeps Stumbling: Why Bank of America Still Sees 56% Upside",
+            "link": "https://www.tikr.com/blog/boeing-stock-bank-of-america-235-price-target?ref=yahoofinance&tlnk=yf-261217-w3c9q26x&.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 13:07:01 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Trump Calls India Pact “a $500 Billion Deal.” Boeing Jets Are Part of It, and Boeing Needs the Orders",
+            "link": "https://www.tikr.com/blog/trump-calls-india-pact-a-500-billion-deal-boeing-jets-are-part-of-it-and-boeing-needs-the-orders?ref=yahoofinance&tlnk=yf-261217-fc57x2h8&.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 05:30:20 +0000",
+            "tone": "POSITIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Industrials",
+      "price": 152.2,
+      "changePct": 1.12,
+      "bullCount": 43,
+      "bearCount": 1,
+      "scorePct": 81.0,
+      "weightedScore": 0.81,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.39 | יעד אנליסטים: $232.70",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 43,
+        "warned": 16,
+        "failed": 1
+      },
+      "breakoutLevel": 175.36,
+      "supportLevel": 150.0,
+      "entry": 150.0,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $150.00)",
+      "deltaToEntryPct": -1.45,
+      "stopLoss": 144.0,
+      "stopPct": 4.0,
+      "targetPrice": 175.36,
+      "targetPct": 16.9,
+      "recommendedExit": 175.36,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $175.36 | סטופ $144.00",
+      "rrRatio": 4.23,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "PYPL",
@@ -4567,39 +4816,39 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
-      "ticker": "RIVN",
+      "ticker": "LI",
       "news": {
         "count": 6,
         "tone": "MIXED",
         "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
+        "posHits": 0,
         "negHits": 0,
         "items": [
           {
-            "title": "Did Robotaxi Competition Just Shift Uber Stock's Investment Narrative?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/did-robotaxi-competition-just-shift-232109393.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 23:21:09 +0000",
+            "title": "Li Auto (LI) Gets A Chris Harris Endorsement As Europe Rollout Nears",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/li-auto-li-gets-chris-071023949.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 07:10:23 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Rivian Just Showed Wall Street Its Self-Driving Plan. Here's the 1 Thing I Wanted to Hear -- and Whether I Heard It.",
-            "link": "https://www.fool.com/investing/2026/12/16/rivian-just-showed-wall-street-its-self-driving-plan-heres-the-1-thing-i-wanted-to-hear-and-whether-i-heard-it/?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 16:05:02 +0000",
+            "title": "Li Auto (LI) Stock May Look Pricey As Hong Kong Launch Raises Stakes",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/li-auto-li-stock-may-060954367.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 06:09:54 +0000",
             "tone": "NEUTRAL"
           },
           {
-            "title": "Rivian Launches Cheaper R2 Variant In Run-Up To Profitability, But Deliveries Will Have To Wait Until 2027",
-            "link": "https://stocktwits.com/news-articles/markets/equity/rivian-launches-cheaper-r2-variant-in-run-up-to-profitability-but-deliveries-will-have-to-wait-until-2027/cN5yfkfRabw?.tsrc=rss",
-            "published": "Tue, 15 Dec 2026 19:34:42 +0000",
-            "tone": "POSITIVE"
+            "title": "Li Auto (LI) Rebounds On Earnings But Is The Valuation Story Changing",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/li-auto-li-rebounds-earnings-051112100.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 05:11:12 +0000",
+            "tone": "NEUTRAL"
           },
           {
-            "title": "50,000 Reasons to Bet on Rivian and Uber Stocks Here",
-            "link": "https://www.barchart.com/story/news/9290676/50-000-reasons-to-bet-on-rivian-and-uber-stocks-here?.tsrc=rss",
-            "published": "Tue, 15 Dec 2026 14:00:03 +0000",
+            "title": "Right Hand Drive MEGA Launch Could Be A Game Changer For Li Auto Stock",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/hand-drive-mega-launch-could-042534545.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 04:25:34 +0000",
             "tone": "NEUTRAL"
           }
         ]
@@ -4614,15 +4863,15 @@
         "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
       },
       "sector": "Consumer Cyclical",
-      "price": 11.82,
-      "changePct": 1.46,
+      "price": 11.38,
+      "changePct": 0.62,
       "bullCount": 41,
       "bearCount": 0,
       "scorePct": 80.2,
       "weightedScore": 0.802,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $12.82 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 2.23 | יעד אנליסטים: $17.79",
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 2.38 | יעד אנליסטים: $14.76",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
@@ -4630,110 +4879,27 @@
         "warned": 18,
         "failed": 0
       },
-      "breakoutLevel": 12.82,
-      "supportLevel": 11.73,
-      "entry": 12.82,
-      "entryType": "קנייה רק בפריצת $12.82",
-      "deltaToEntryPct": 8.46,
-      "stopLoss": 11.61,
-      "stopPct": 9.4,
-      "targetPrice": 13.93,
-      "targetPct": 8.7,
-      "recommendedExit": 13.93,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$12.82: יעד $13.93 | סטופ $11.61",
-      "rrRatio": 0.92,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
-    },
-    {
-      "ticker": "BA",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (2 מול 0)",
-        "posHits": 2,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Boeing Lands UPS Freighter Order, Boosting 777-8F Firm Orders Past 100",
-            "link": "https://stocktwits.com/news-articles/markets/equity/boeing-lands-ups-freighter-order-boosting-777-8-f-firm-orders-past-100/cNdcVrlRa28?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 17:01:40 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Commercial Aircraft Lavatory Systems Market Assessment 2026-2035 Featuring Safran Group, JAMCO Corp., Diehl Stiftung & Co., Geven, Collins Aerospace and Others | Mandates and Smart Retrofits Drive 6.1% CAGR",
-            "link": "https://finance.yahoo.com/real-estate/articles/commercial-aircraft-lavatory-systems-market-155600858.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 15:56:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Boeing Keeps Stumbling: Why Bank of America Still Sees 56% Upside",
-            "link": "https://www.tikr.com/blog/boeing-stock-bank-of-america-235-price-target?ref=yahoofinance&tlnk=yf-261217-w3c9q26x&.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 13:07:01 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Trump Calls India Pact “a $500 Billion Deal.” Boeing Jets Are Part of It, and Boeing Needs the Orders",
-            "link": "https://www.tikr.com/blog/trump-calls-india-pact-a-500-billion-deal-boeing-jets-are-part-of-it-and-boeing-needs-the-orders?ref=yahoofinance&tlnk=yf-261217-fc57x2h8&.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 05:30:20 +0000",
-            "tone": "POSITIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Industrials",
-      "price": 152.2,
-      "changePct": 1.12,
-      "bullCount": 42,
-      "bearCount": 1,
-      "scorePct": 79.9,
-      "weightedScore": 0.799,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.39 | יעד אנליסטים: $232.70",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 42,
-        "warned": 17,
-        "failed": 1
-      },
-      "breakoutLevel": 175.36,
-      "supportLevel": 150.0,
-      "entry": 150.13,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $150.13)",
-      "deltaToEntryPct": -1.36,
-      "stopLoss": 148.33,
-      "stopPct": 1.2,
-      "targetPrice": 175.36,
-      "targetPct": 16.8,
-      "recommendedExit": 175.36,
+      "breakoutLevel": 12.12,
+      "supportLevel": 11.3,
+      "entry": 11.3,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $11.30)",
+      "deltaToEntryPct": -0.7,
+      "stopLoss": 10.85,
+      "stopPct": 4.0,
+      "targetPrice": 12.12,
+      "targetPct": 7.3,
+      "recommendedExit": 12.12,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $175.36 | סטופ $148.33",
-      "rrRatio": 14.02,
+      "exitReason": "יעד $12.12 | סטופ $10.85",
+      "rrRatio": 1.82,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "SOFI",
@@ -4816,7 +4982,90 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
+    },
+    {
+      "ticker": "DE",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (2 מול 0)",
+        "posHits": 2,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Deere Just Raised Its Dividend Nearly 5% as the Farm Equipment Industry Shows Signs of Recovery",
+            "link": "https://247wallst.com/investing/2026/12/17/deere-just-raised-its-dividend-nearly-5-as-the-farm-equipment-industry-shows-signs-of-recovery/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 16:17:47 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Caterpillar Is Down 9% in 2026 While Deere Gained 29.4%. Now Barclays Has Upgraded It",
+            "link": "https://www.tikr.com/blog/caterpillar-is-down-9-in-2026-while-deere-gained-29-4-now-barclays-has-upgraded-it?ref=yahoofinance&tlnk=yf-261217-6vqggfgq&.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 00:29:20 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Americas Precision Farming Software Market Forecast to Grow from $2.25 Billion (2025) to $7.30 Billion by 2035, Profiling Trimble, Deere & Company, CNH Industrial & 6 Other Key Players",
+            "link": "https://finance.yahoo.com/technology/articles/americas-precision-farming-software-market-205600175.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 20:56:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "DE vs. AGCO: Which Farm Equipment Stock Is the Better Bet Now?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/vs-agco-farm-equipment-stock-154900784.html?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 15:49:00 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Industrials",
+      "price": 613.52,
+      "changePct": 1.57,
+      "bullCount": 44,
+      "bearCount": 1,
+      "scorePct": 79.8,
+      "weightedScore": 0.798,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.92 | יעד אנליסטים: $704.05",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 44,
+        "warned": 18,
+        "failed": 1
+      },
+      "breakoutLevel": 680.64,
+      "supportLevel": 602.11,
+      "entry": 605.65,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $605.65)",
+      "deltaToEntryPct": -1.28,
+      "stopLoss": 597.29,
+      "stopPct": 1.4,
+      "targetPrice": 680.64,
+      "targetPct": 12.4,
+      "recommendedExit": 680.64,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $680.64 | סטופ $597.29",
+      "rrRatio": 8.97,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "NKE",
@@ -4899,7 +5148,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "SWK",
@@ -4979,10 +5228,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797542177.3744898,
-      "scannedAt": "17/12 21:16 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "SNOW",
@@ -5065,7 +5314,90 @@
       "scannedTs": 1797538557.4709845,
       "scannedAt": "17/12 20:15 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
+    },
+    {
+      "ticker": "XPEV",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 1,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "XPeng Is Still Down 56% in 2026: Did Record Deliveries Just Mark the Bottom?",
+            "link": "https://www.tikr.com/blog/xpeng-is-still-down-56-in-2026-did-record-deliveries-just-mark-the-bottom?ref=yahoofinance&tlnk=yf-261215-p9942g37&.tsrc=rss",
+            "published": "Tue, 15 Dec 2026 21:21:07 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Does Hong Kong R And D Hub Change The Bull Case For XPeng (XPEV)?",
+            "link": "https://finance.yahoo.com/technology/ai/articles/does-hong-kong-r-d-002006907.html?.tsrc=rss",
+            "published": "Tue, 15 Dec 2026 00:20:06 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "XPeng Inc. (XPEV) Shares Pop Double Digits. What’s Brewing?",
+            "link": "https://finance.yahoo.com/technology/ai/articles/xpeng-inc-xpev-shares-pop-024046354.html?.tsrc=rss",
+            "published": "Mon, 14 Dec 2026 02:40:46 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy",
+            "link": "https://finance.yahoo.com/technology/ai/articles/xpeng-establishes-hong-kong-r-134100754.html?.tsrc=rss",
+            "published": "Thu, 10 Dec 2026 13:41:00 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Consumer Cyclical",
+      "price": 8.82,
+      "changePct": 2.32,
+      "bullCount": 40,
+      "bearCount": 1,
+      "scorePct": 79.2,
+      "weightedScore": 0.792,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $9.28 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.96 | יעד אנליסטים: $14.99",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 40,
+        "warned": 17,
+        "failed": 1
+      },
+      "breakoutLevel": 9.28,
+      "supportLevel": 8.78,
+      "entry": 9.28,
+      "entryType": "קנייה רק בפריצת $9.28",
+      "deltaToEntryPct": 5.22,
+      "stopLoss": 8.69,
+      "stopPct": 6.4,
+      "targetPrice": 9.94,
+      "targetPct": 7.1,
+      "recommendedExit": 9.94,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$9.28: יעד $9.94 | סטופ $8.69",
+      "rrRatio": 1.12,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": false,
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "WMT",
@@ -5148,7 +5480,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "TSLA",
@@ -5228,10 +5560,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797542177.3744898,
-      "scannedAt": "17/12 21:16 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "GPN",
@@ -5311,10 +5643,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1797542177.3744898,
-      "scannedAt": "17/12 21:16 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "COIN",
@@ -5397,7 +5729,7 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "HD",
@@ -5480,7 +5812,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "DLEKG.TA",
@@ -5560,10 +5892,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797542177.3744898,
-      "scannedAt": "17/12 21:16 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "MDB",
@@ -5646,339 +5978,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
-    },
-    {
-      "ticker": "XPEV",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "XPeng Is Still Down 56% in 2026: Did Record Deliveries Just Mark the Bottom?",
-            "link": "https://www.tikr.com/blog/xpeng-is-still-down-56-in-2026-did-record-deliveries-just-mark-the-bottom?ref=yahoofinance&tlnk=yf-261215-p9942g37&.tsrc=rss",
-            "published": "Tue, 15 Dec 2026 21:21:07 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Does Hong Kong R And D Hub Change The Bull Case For XPeng (XPEV)?",
-            "link": "https://finance.yahoo.com/technology/ai/articles/does-hong-kong-r-d-002006907.html?.tsrc=rss",
-            "published": "Tue, 15 Dec 2026 00:20:06 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "XPeng Inc. (XPEV) Shares Pop Double Digits. What’s Brewing?",
-            "link": "https://finance.yahoo.com/technology/ai/articles/xpeng-inc-xpev-shares-pop-024046354.html?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 02:40:46 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy",
-            "link": "https://finance.yahoo.com/technology/ai/articles/xpeng-establishes-hong-kong-r-134100754.html?.tsrc=rss",
-            "published": "Thu, 10 Dec 2026 13:41:00 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Consumer Cyclical",
-      "price": 8.81,
-      "changePct": 2.26,
-      "bullCount": 39,
-      "bearCount": 1,
-      "scorePct": 78.1,
-      "weightedScore": 0.781,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $9.28 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.96 | יעד אנליסטים: $14.99",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 39,
-        "warned": 18,
-        "failed": 1
-      },
-      "breakoutLevel": 9.28,
-      "supportLevel": 8.82,
-      "entry": 9.28,
-      "entryType": "קנייה רק בפריצת $9.28",
-      "deltaToEntryPct": 5.28,
-      "stopLoss": 8.73,
-      "stopPct": 5.9,
-      "targetPrice": 9.94,
-      "targetPct": 7.1,
-      "recommendedExit": 9.94,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$9.28: יעד $9.94 | סטופ $8.73",
-      "rrRatio": 1.2,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
-    },
-    {
-      "ticker": "JNJ",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 0,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Drugmakers, Medical Device Makers and Health Insurers: The Monthly Income From $350,000 in Health Care Dividend Stocks",
-            "link": "https://247wallst.com/personal-finance/2026/12/17/drugmakers-medical-device-makers-and-health-insurers-the-monthly-income-from-350000-in-health-care-dividend-stocks/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 18:47:44 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
-            "link": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 16:04:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "He’ll Retire to Mexico on Dividends. His $600,000 Portfolio Pays in Dollars, but His Bills Will Come in Pesos",
-            "link": "https://247wallst.com/personal-finance/2026/12/17/hell-retire-to-mexico-on-dividends-his-600000-portfolio-pays-in-dollars-but-his-bills-will-come-in-pesos/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 14:56:24 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "J&J-backed Airfield Bio launches with $285m to target COPD",
-            "link": "https://www.pharmaceutical-technology.com/news/jj-backed-airfield-bio-launches-with-285m-to-target-copd/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 14:37:59 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Healthcare",
-      "price": 252.92,
-      "changePct": -0.23,
-      "bullCount": 42,
-      "bearCount": 1,
-      "scorePct": 77.1,
-      "weightedScore": 0.771,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.96 | יעד אנליסטים: $286.12",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 42,
-        "warned": 21,
-        "failed": 1
-      },
-      "breakoutLevel": 272.48,
-      "supportLevel": 249.91,
-      "entry": 249.91,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $249.91)",
-      "deltaToEntryPct": -1.19,
-      "stopLoss": 239.91,
-      "stopPct": 4.0,
-      "targetPrice": 272.48,
-      "targetPct": 9.0,
-      "recommendedExit": 272.48,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $272.48 | סטופ $239.91",
-      "rrRatio": 2.26,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
-      "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
-    },
-    {
-      "ticker": "LI",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 0,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Li Auto (LI) Gets A Chris Harris Endorsement As Europe Rollout Nears",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/li-auto-li-gets-chris-071023949.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 07:10:23 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Li Auto (LI) Stock May Look Pricey As Hong Kong Launch Raises Stakes",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/li-auto-li-stock-may-060954367.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 06:09:54 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Li Auto (LI) Rebounds On Earnings But Is The Valuation Story Changing",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/li-auto-li-rebounds-earnings-051112100.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 05:11:12 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Right Hand Drive MEGA Launch Could Be A Game Changer For Li Auto Stock",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/hand-drive-mega-launch-could-042534545.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 04:25:34 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Consumer Cyclical",
-      "price": 11.38,
-      "changePct": 0.62,
-      "bullCount": 38,
-      "bearCount": 0,
-      "scorePct": 76.9,
-      "weightedScore": 0.769,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 2.38 | יעד אנליסטים: $14.76",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 38,
-        "warned": 21,
-        "failed": 0
-      },
-      "breakoutLevel": 12.12,
-      "supportLevel": 11.3,
-      "entry": 11.3,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $11.30)",
-      "deltaToEntryPct": -0.7,
-      "stopLoss": 10.85,
-      "stopPct": 4.0,
-      "targetPrice": 12.12,
-      "targetPct": 7.3,
-      "recommendedExit": 12.12,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $12.12 | סטופ $10.85",
-      "rrRatio": 1.82,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
-      "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
-    },
-    {
-      "ticker": "DE",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (2 מול 0)",
-        "posHits": 2,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Deere Just Raised Its Dividend Nearly 5% as the Farm Equipment Industry Shows Signs of Recovery",
-            "link": "https://247wallst.com/investing/2026/12/17/deere-just-raised-its-dividend-nearly-5-as-the-farm-equipment-industry-shows-signs-of-recovery/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 16:17:47 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Caterpillar Is Down 9% in 2026 While Deere Gained 29.4%. Now Barclays Has Upgraded It",
-            "link": "https://www.tikr.com/blog/caterpillar-is-down-9-in-2026-while-deere-gained-29-4-now-barclays-has-upgraded-it?ref=yahoofinance&tlnk=yf-261217-6vqggfgq&.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 00:29:20 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Americas Precision Farming Software Market Forecast to Grow from $2.25 Billion (2025) to $7.30 Billion by 2035, Profiling Trimble, Deere & Company, CNH Industrial & 6 Other Key Players",
-            "link": "https://finance.yahoo.com/technology/articles/americas-precision-farming-software-market-205600175.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 20:56:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "DE vs. AGCO: Which Farm Equipment Stock Is the Better Bet Now?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/vs-agco-farm-equipment-stock-154900784.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 15:49:00 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Industrials",
-      "price": 613.52,
-      "changePct": 1.57,
-      "bullCount": 41,
-      "bearCount": 1,
-      "scorePct": 76.7,
-      "weightedScore": 0.767,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.92 | יעד אנליסטים: $704.05",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 41,
-        "warned": 21,
-        "failed": 1
-      },
-      "breakoutLevel": 680.85,
-      "supportLevel": 602.11,
-      "entry": 603.0,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $603.00)",
-      "deltaToEntryPct": -1.71,
-      "stopLoss": 595.76,
-      "stopPct": 1.2,
-      "targetPrice": 680.85,
-      "targetPct": 12.9,
-      "recommendedExit": 680.85,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $680.85 | סטופ $595.76",
-      "rrRatio": 10.75,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
-      "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "NIO",
@@ -6031,8 +6031,8 @@
       "bearCount": 1,
       "scorePct": 75.9,
       "weightedScore": 0.759,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $2.89 ואז להיכנס",
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
       "analystSummary": "ממוצע המלצות: 1.83 | יעד אנליסטים: $4.80",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
@@ -6041,27 +6041,193 @@
         "warned": 20,
         "failed": 1
       },
-      "breakoutLevel": 2.89,
-      "supportLevel": 2.52,
-      "entry": 2.89,
-      "entryType": "קנייה רק בפריצת $2.89",
-      "deltaToEntryPct": 14.23,
-      "stopLoss": 2.49,
-      "stopPct": 13.8,
-      "targetPrice": 3.18,
-      "targetPct": 10.0,
-      "recommendedExit": 3.18,
+      "breakoutLevel": 2.88,
+      "supportLevel": 2.25,
+      "entry": 2.48,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $2.48)",
+      "deltaToEntryPct": -1.98,
+      "stopLoss": 2.38,
+      "stopPct": 4.0,
+      "targetPrice": 2.88,
+      "targetPct": 16.1,
+      "recommendedExit": 2.63,
+      "exitAction": "יציאה דינמית (עולה)",
+      "exitReason": "שער יציאה עודכן ל-$2.63 (יעד $2.88)",
+      "rrRatio": 4.0,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 21:31 UTC"
+    },
+    {
+      "ticker": "F",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 0,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Chinese Cars Aren’t Coming to the U.S. What It Means for Ford and GM Stock.",
+            "link": "https://finance.yahoo.com/m/e0c4de1d-665e-3646-be3d-da2775414a1f/chinese-cars-aren%E2%80%99t-coming-to.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 18:36:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?",
+            "link": "https://247wallst.com/investing/2026/12/17/ford-is-still-down-11-this-year-could-congresss-15-year-ban-on-chinese-cars-now-headed-to-trump-get-ford-stock-back-to-13/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 17:48:46 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Ford, GM and Tesla Stock Could Get a 16-Year Shield From Chinese Cars",
+            "link": "https://247wallst.com/investing/2026/12/17/ford-gm-and-tesla-stock-could-get-a-16-year-shield-from-chinese-cars/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 15:08:16 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "US Car Companies Get The Best News In Years, Or Longer",
+            "link": "https://247wallst.com/investing/2026/12/17/us-car-companies-get-the-best-news-in-years-or-longer/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 14:51:33 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Consumer Cyclical",
+      "price": 11.61,
+      "changePct": 1.57,
+      "bullCount": 37,
+      "bearCount": 0,
+      "scorePct": 75.8,
+      "weightedScore": 0.758,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $12.28 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 2.24 | יעד אנליסטים: $15.02",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 37,
+        "warned": 22,
+        "failed": 0
+      },
+      "breakoutLevel": 12.28,
+      "supportLevel": 11.37,
+      "entry": 12.28,
+      "entryType": "קנייה רק בפריצת $12.28",
+      "deltaToEntryPct": 5.77,
+      "stopLoss": 11.32,
+      "stopPct": 7.8,
+      "targetPrice": 13.02,
+      "targetPct": 6.0,
+      "recommendedExit": 13.02,
       "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$2.89: יעד $3.18 | סטופ $2.49",
-      "rrRatio": 0.73,
+      "exitReason": "לאחר פריצה ב-$12.28: יעד $13.02 | סטופ $11.32",
+      "rrRatio": 0.77,
       "sentiment": {
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
+    },
+    {
+      "ticker": "LCID",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 1,
+        "negHits": 1,
+        "items": [
+          {
+            "title": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
+            "link": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 20:36:01 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Lucid Group (LCID) Recalls Nearly 28,000 Air Sedans Over Passenger Air Bag Faults",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/lucid-group-lcid-recalls-nearly-141102212.html?.tsrc=rss",
+            "published": "Tue, 15 Dec 2026 14:11:02 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "Lucid Just Gained 17% in a Week. Is Its Affordable Midsize Platform Really That Good?",
+            "link": "https://www.tikr.com/blog/lucid-just-gained-17-in-a-week-is-its-affordable-midsize-platform-really-that-good?ref=yahoofinance&tlnk=yf-261215-3vc8rxj6&.tsrc=rss",
+            "published": "Tue, 15 Dec 2026 13:10:20 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Even Lucid’s Biggest Wall Street Optimist Is Losing Hope -- Is It Time to Sell?",
+            "link": "https://www.fool.com/investing/2026/12/15/even-lucid-biggest-wall-street-optimist-losing-hope-time-to-sell/?.tsrc=rss",
+            "published": "Tue, 15 Dec 2026 12:05:02 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Consumer Cyclical",
+      "price": 2.99,
+      "changePct": 7.94,
+      "bullCount": 37,
+      "bearCount": 0,
+      "scorePct": 75.8,
+      "weightedScore": 0.758,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 3.33 | יעד אנליסטים: $4.05",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 37,
+        "warned": 22,
+        "failed": 0
+      },
+      "breakoutLevel": 3.07,
+      "supportLevel": 2.81,
+      "entry": 2.94,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $2.94)",
+      "deltaToEntryPct": -1.67,
+      "stopLoss": 2.82,
+      "stopPct": 4.1,
+      "targetPrice": 3.12,
+      "targetPct": 6.1,
+      "recommendedExit": 3.12,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $3.12 | סטופ $2.82",
+      "rrRatio": 1.5,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1797543071.9799297,
+      "scannedAt": "17/12 21:31 UTC",
+      "nearEntry": true,
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "SBUX",
@@ -6144,7 +6310,7 @@
       "scannedTs": 1797540370.311366,
       "scannedAt": "17/12 20:46 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "MSTR",
@@ -6227,90 +6393,7 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": true,
-      "priceAt": "17/12 21:16 UTC"
-    },
-    {
-      "ticker": "F",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?",
-            "link": "https://247wallst.com/investing/2026/12/17/ford-is-still-down-11-this-year-could-congresss-15-year-ban-on-chinese-cars-now-headed-to-trump-get-ford-stock-back-to-13/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 17:48:46 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Ford, GM and Tesla Stock Could Get a 16-Year Shield From Chinese Cars",
-            "link": "https://247wallst.com/investing/2026/12/17/ford-gm-and-tesla-stock-could-get-a-16-year-shield-from-chinese-cars/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 15:08:16 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "US Car Companies Get The Best News In Years, Or Longer",
-            "link": "https://247wallst.com/investing/2026/12/17/us-car-companies-get-the-best-news-in-years-or-longer/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 14:51:33 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "WitnessAI Welcomes Monte Ford to Board of Directors",
-            "link": "https://finance.yahoo.com/technology/ai/articles/witnessai-welcomes-monte-ford-board-140000086.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 14:00:00 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Consumer Cyclical",
-      "price": 11.62,
-      "changePct": 1.66,
-      "bullCount": 35,
-      "bearCount": 0,
-      "scorePct": 73.6,
-      "weightedScore": 0.736,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $12.28 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 2.24 | יעד אנליסטים: $15.02",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 35,
-        "warned": 24,
-        "failed": 0
-      },
-      "breakoutLevel": 12.28,
-      "supportLevel": 11.37,
-      "entry": 12.28,
-      "entryType": "קנייה רק בפריצת $12.28",
-      "deltaToEntryPct": 5.68,
-      "stopLoss": 11.35,
-      "stopPct": 7.6,
-      "targetPrice": 13.02,
-      "targetPct": 6.0,
-      "recommendedExit": 13.02,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$12.28: יעד $13.02 | סטופ $11.35",
-      "rrRatio": 0.8,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     },
     {
       "ticker": "MARA",
@@ -6393,90 +6476,7 @@
       "scannedTs": 1797542177.3744898,
       "scannedAt": "17/12 21:16 UTC",
       "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
-    },
-    {
-      "ticker": "LCID",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
-        "negHits": 1,
-        "items": [
-          {
-            "title": "Lucid Group (LCID) Recalls Nearly 28,000 Air Sedans Over Passenger Air Bag Faults",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/lucid-group-lcid-recalls-nearly-141102212.html?.tsrc=rss",
-            "published": "Tue, 15 Dec 2026 14:11:02 +0000",
-            "tone": "NEGATIVE"
-          },
-          {
-            "title": "Lucid Just Gained 17% in a Week. Is Its Affordable Midsize Platform Really That Good?",
-            "link": "https://www.tikr.com/blog/lucid-just-gained-17-in-a-week-is-its-affordable-midsize-platform-really-that-good?ref=yahoofinance&tlnk=yf-261215-3vc8rxj6&.tsrc=rss",
-            "published": "Tue, 15 Dec 2026 13:10:20 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Even Lucid’s Biggest Wall Street Optimist Is Losing Hope -- Is It Time to Sell?",
-            "link": "https://www.fool.com/investing/2026/12/15/even-lucid-biggest-wall-street-optimist-losing-hope-time-to-sell/?.tsrc=rss",
-            "published": "Tue, 15 Dec 2026 12:05:02 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
-            "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/?.tsrc=rss",
-            "published": "Mon, 14 Dec 2026 22:14:23 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Consumer Cyclical",
-      "price": 2.99,
-      "changePct": 7.94,
-      "bullCount": 32,
-      "bearCount": 0,
-      "scorePct": 70.3,
-      "weightedScore": 0.703,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $3.05 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 3.33 | יעד אנליסטים: $4.05",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 32,
-        "warned": 27,
-        "failed": 0
-      },
-      "breakoutLevel": 3.05,
-      "supportLevel": 2.8,
-      "entry": 3.05,
-      "entryType": "קנייה רק בפריצת $3.05",
-      "deltaToEntryPct": 2.01,
-      "stopLoss": 2.79,
-      "stopPct": 8.5,
-      "targetPrice": 3.53,
-      "targetPct": 15.7,
-      "recommendedExit": 3.53,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$3.05: יעד $3.53 | סטופ $2.79",
-      "rrRatio": 1.85,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1797536768.1096735,
-      "scannedAt": "17/12 19:46 UTC",
-      "nearEntry": false,
-      "priceAt": "17/12 21:16 UTC"
+      "priceAt": "17/12 21:31 UTC"
     }
   ],
   "rsi2": [
@@ -6490,7 +6490,7 @@
       "s5": 227.11,
       "rsi2": 0.49,
       "rankPct": 98.8,
-      "rsPct": 74.03,
+      "rsPct": 74.02,
       "strong": true,
       "signal": true,
       "buyBelow": 213.98,
@@ -6513,7 +6513,7 @@
       "s5": 72.19,
       "rsi2": 0.69,
       "rankPct": 81.64,
-      "rsPct": 24.82,
+      "rsPct": 24.81,
       "strong": true,
       "signal": true,
       "buyBelow": 71.37,
@@ -6536,7 +6536,7 @@
       "s5": 354.26,
       "rsi2": 6.41,
       "rankPct": 87.62,
-      "rsPct": 32.48,
+      "rsPct": 32.47,
       "strong": true,
       "signal": true,
       "buyBelow": 349.36,
@@ -6559,7 +6559,7 @@
       "s5": 110.56,
       "rsi2": 5.69,
       "rankPct": 76.65,
-      "rsPct": 19.98,
+      "rsPct": 19.97,
       "strong": true,
       "signal": true,
       "buyBelow": 108.75,
@@ -6582,7 +6582,7 @@
       "s5": 311.27,
       "rsi2": 2.05,
       "rankPct": 84.63,
-      "rsPct": 29.03,
+      "rsPct": 29.02,
       "strong": true,
       "signal": true,
       "buyBelow": 306.66,
@@ -6605,7 +6605,7 @@
       "s5": 93.37,
       "rsi2": 1.51,
       "rankPct": 78.04,
-      "rsPct": 21.7,
+      "rsPct": 21.69,
       "strong": true,
       "signal": true,
       "buyBelow": 92.79,
@@ -6628,7 +6628,7 @@
       "s5": 25.88,
       "rsi2": 8.06,
       "rankPct": 77.45,
-      "rsPct": 20.68,
+      "rsPct": 20.67,
       "strong": true,
       "signal": true,
       "buyBelow": 25.54,
@@ -6651,7 +6651,7 @@
       "s5": 106.82,
       "rsi2": 7.96,
       "rankPct": 84.03,
-      "rsPct": 28.17,
+      "rsPct": 28.16,
       "strong": true,
       "signal": true,
       "buyBelow": 105.07,
@@ -6674,7 +6674,7 @@
       "s5": 69.38,
       "rsi2": 1.94,
       "rankPct": 89.42,
-      "rsPct": 35.16,
+      "rsPct": 35.15,
       "strong": true,
       "signal": true,
       "buyBelow": 68.48,
@@ -6697,7 +6697,7 @@
       "s5": 62.0,
       "rsi2": 1.64,
       "rankPct": 89.02,
-      "rsPct": 33.93,
+      "rsPct": 33.92,
       "strong": true,
       "signal": true,
       "buyBelow": 60.95,
@@ -6720,7 +6720,7 @@
       "s5": 256.02,
       "rsi2": 6.99,
       "rankPct": 71.86,
-      "rsPct": 15.31,
+      "rsPct": 15.3,
       "strong": true,
       "signal": true,
       "buyBelow": 252.92,
@@ -6735,23 +6735,23 @@
     },
     {
       "ticker": "LLY",
-      "price": 1325.75,
-      "close": 1325.75,
+      "price": 1325.0,
+      "close": 1325.0,
       "chgPct": 0.0,
-      "s200": 1147.38,
+      "s200": 1147.37,
       "above200": true,
-      "s5": 1348.51,
-      "rsi2": 1.94,
+      "s5": 1348.36,
+      "rsi2": 1.87,
       "rankPct": 81.24,
-      "rsPct": 24.47,
+      "rsPct": 24.39,
       "strong": true,
       "signal": true,
-      "buyBelow": 1325.75,
+      "buyBelow": 1325.0,
       "distPct": 0.0,
-      "exitAbove": 1348.51,
-      "stop": 1224.38,
+      "exitAbove": 1348.36,
+      "stop": 1223.63,
       "stopPct": -7.65,
-      "exitPct": 1.72,
+      "exitPct": 1.76,
       "status": "איתות קנייה",
       "code": "signal",
       "day": "2026-12-17"
@@ -6766,7 +6766,7 @@
       "s5": 1047.32,
       "rsi2": 2.37,
       "rankPct": 93.21,
-      "rsPct": 41.07,
+      "rsPct": 41.06,
       "strong": true,
       "signal": true,
       "buyBelow": 1030.89,
@@ -6789,7 +6789,7 @@
       "s5": 452.35,
       "rsi2": 1.63,
       "rankPct": 91.82,
-      "rsPct": 39.02,
+      "rsPct": 39.0,
       "strong": true,
       "signal": true,
       "buyBelow": 445.42,
@@ -6812,7 +6812,7 @@
       "s5": 126.26,
       "rsi2": 0.52,
       "rankPct": 72.65,
-      "rsPct": 17.15,
+      "rsPct": 17.14,
       "strong": true,
       "signal": true,
       "buyBelow": 123.8,
@@ -6835,7 +6835,7 @@
       "s5": 208.19,
       "rsi2": 7.43,
       "rankPct": 78.44,
-      "rsPct": 21.95,
+      "rsPct": 21.94,
       "strong": true,
       "signal": true,
       "buyBelow": 204.88,
@@ -6850,25 +6850,25 @@
     },
     {
       "ticker": "DIS",
-      "price": 126.39,
-      "close": 126.39,
+      "price": 126.37,
+      "close": 126.37,
       "chgPct": 0.0,
       "s200": 105.06,
       "above200": true,
-      "s5": 128.65,
-      "rsi2": 10.6,
+      "s5": 128.64,
+      "rsi2": 9.76,
       "rankPct": 83.03,
-      "rsPct": 27.01,
+      "rsPct": 26.98,
       "strong": true,
-      "signal": false,
-      "buyBelow": 126.33,
-      "distPct": -0.05,
-      "exitAbove": 128.65,
-      "stop": 118.91,
+      "signal": true,
+      "buyBelow": 126.37,
+      "distPct": 0.0,
+      "exitAbove": 128.64,
+      "stop": 118.89,
       "stopPct": -5.92,
-      "exitPct": 1.78,
-      "status": "קרובה לאיתות",
-      "code": "near",
+      "exitPct": 1.8,
+      "status": "איתות קנייה",
+      "code": "signal",
       "day": "2026-12-17"
     },
     {
@@ -6881,7 +6881,7 @@
       "s5": 105.2,
       "rsi2": 14.39,
       "rankPct": 78.84,
-      "rsPct": 22.48,
+      "rsPct": 22.47,
       "strong": true,
       "signal": false,
       "buyBelow": 103.93,
@@ -6904,7 +6904,7 @@
       "s5": 157.68,
       "rsi2": 12.48,
       "rankPct": 85.23,
-      "rsPct": 29.71,
+      "rsPct": 29.7,
       "strong": true,
       "signal": false,
       "buyBelow": 154.15,
@@ -6927,7 +6927,7 @@
       "s5": 297.82,
       "rsi2": 19.19,
       "rankPct": 74.25,
-      "rsPct": 18.2,
+      "rsPct": 18.18,
       "strong": true,
       "signal": false,
       "buyBelow": 295.2,
@@ -6950,7 +6950,7 @@
       "s5": 110.18,
       "rsi2": 20.19,
       "rankPct": 75.05,
-      "rsPct": 18.79,
+      "rsPct": 18.77,
       "strong": true,
       "signal": false,
       "buyBelow": 109.22,
@@ -6973,7 +6973,7 @@
       "s5": 242.68,
       "rsi2": 18.23,
       "rankPct": 78.24,
-      "rsPct": 21.73,
+      "rsPct": 21.71,
       "strong": true,
       "signal": false,
       "buyBelow": 239.88,
@@ -6996,7 +6996,7 @@
       "s5": 264.93,
       "rsi2": 37.63,
       "rankPct": 79.84,
-      "rsPct": 23.21,
+      "rsPct": 23.19,
       "strong": true,
       "signal": false,
       "buyBelow": 262.93,
@@ -7019,7 +7019,7 @@
       "s5": 175.78,
       "rsi2": 21.64,
       "rankPct": 89.22,
-      "rsPct": 34.23,
+      "rsPct": 34.22,
       "strong": true,
       "signal": false,
       "buyBelow": 172.74,
@@ -7042,7 +7042,7 @@
       "s5": 62.88,
       "rsi2": 16.81,
       "rankPct": 73.25,
-      "rsPct": 17.83,
+      "rsPct": 17.82,
       "strong": true,
       "signal": false,
       "buyBelow": 61.86,
@@ -7065,7 +7065,7 @@
       "s5": 196.43,
       "rsi2": 84.5,
       "rankPct": 99.0,
-      "rsPct": 74.88,
+      "rsPct": 74.86,
       "strong": true,
       "signal": false,
       "buyBelow": 195.22,
@@ -7088,7 +7088,7 @@
       "s5": 207.39,
       "rsi2": 21.38,
       "rankPct": 86.23,
-      "rsPct": 31.55,
+      "rsPct": 31.54,
       "strong": true,
       "signal": false,
       "buyBelow": 204.09,
@@ -7103,23 +7103,23 @@
     },
     {
       "ticker": "PG",
-      "price": 171.92,
-      "close": 171.92,
+      "price": 171.9,
+      "close": 171.9,
       "chgPct": 0.0,
       "s200": 149.9,
       "above200": true,
       "s5": 172.46,
-      "rsi2": 27.55,
+      "rsi2": 27.23,
       "rankPct": 75.85,
-      "rsPct": 19.41,
+      "rsPct": 19.38,
       "strong": true,
       "signal": false,
-      "buyBelow": 170.39,
-      "distPct": -0.89,
+      "buyBelow": 170.38,
+      "distPct": -0.88,
       "exitAbove": 172.46,
-      "stop": 164.48,
+      "stop": 164.46,
       "stopPct": -4.33,
-      "exitPct": 0.32,
+      "exitPct": 0.33,
       "status": "קרובה לאיתות",
       "code": "near",
       "day": "2026-12-17"
@@ -7134,7 +7134,7 @@
       "s5": 275.03,
       "rsi2": 44.45,
       "rankPct": 87.82,
-      "rsPct": 32.73,
+      "rsPct": 32.72,
       "strong": true,
       "signal": false,
       "buyBelow": 272.35,
@@ -7157,7 +7157,7 @@
       "s5": 237.72,
       "rsi2": 38.77,
       "rankPct": 85.43,
-      "rsPct": 29.88,
+      "rsPct": 29.86,
       "strong": true,
       "signal": false,
       "buyBelow": 234.5,
@@ -7180,7 +7180,7 @@
       "s5": 25.53,
       "rsi2": 39.39,
       "rankPct": 87.03,
-      "rsPct": 31.77,
+      "rsPct": 31.76,
       "strong": true,
       "signal": false,
       "buyBelow": 25.21,
@@ -7203,7 +7203,7 @@
       "s5": 192.64,
       "rsi2": 32.23,
       "rankPct": 94.01,
-      "rsPct": 43.9,
+      "rsPct": 43.89,
       "strong": true,
       "signal": false,
       "buyBelow": 188.55,
@@ -7226,7 +7226,7 @@
       "s5": 249.01,
       "rsi2": 23.8,
       "rankPct": 82.44,
-      "rsPct": 26.16,
+      "rsPct": 26.15,
       "strong": true,
       "signal": false,
       "buyBelow": 244.02,
@@ -7249,7 +7249,7 @@
       "s5": 237.08,
       "rsi2": 30.49,
       "rankPct": 70.86,
-      "rsPct": 13.98,
+      "rsPct": 13.97,
       "strong": true,
       "signal": false,
       "buyBelow": 232.19,
@@ -7272,7 +7272,7 @@
       "s5": 362.88,
       "rsi2": 38.39,
       "rankPct": 77.25,
-      "rsPct": 20.49,
+      "rsPct": 20.48,
       "strong": true,
       "signal": false,
       "buyBelow": 356.66,
@@ -7295,7 +7295,7 @@
       "s5": 155.57,
       "rsi2": 26.71,
       "rankPct": 83.83,
-      "rsPct": 27.82,
+      "rsPct": 27.81,
       "strong": true,
       "signal": false,
       "buyBelow": 151.41,
@@ -7318,7 +7318,7 @@
       "s5": 273.71,
       "rsi2": 41.36,
       "rankPct": 77.84,
-      "rsPct": 21.0,
+      "rsPct": 20.99,
       "strong": true,
       "signal": false,
       "buyBelow": 268.9,
@@ -7341,7 +7341,7 @@
       "s5": 405.21,
       "rsi2": 25.39,
       "rankPct": 95.41,
-      "rsPct": 46.89,
+      "rsPct": 46.88,
       "strong": true,
       "signal": false,
       "buyBelow": 392.82,
@@ -7364,7 +7364,7 @@
       "s5": 87.63,
       "rsi2": 23.34,
       "rankPct": 81.44,
-      "rsPct": 24.82,
+      "rsPct": 24.8,
       "strong": true,
       "signal": false,
       "buyBelow": 83.93,
@@ -7387,7 +7387,7 @@
       "s5": 368.67,
       "rsi2": 27.48,
       "rankPct": 96.61,
-      "rsPct": 50.45,
+      "rsPct": 50.44,
       "strong": true,
       "signal": false,
       "buyBelow": 356.53,
@@ -7410,7 +7410,7 @@
       "s5": 386.96,
       "rsi2": 43.11,
       "rankPct": 76.45,
-      "rsPct": 19.86,
+      "rsPct": 19.85,
       "strong": true,
       "signal": false,
       "buyBelow": 378.51,
@@ -7433,7 +7433,7 @@
       "s5": 101.16,
       "rsi2": 20.29,
       "rankPct": 86.83,
-      "rsPct": 31.75,
+      "rsPct": 31.74,
       "strong": true,
       "signal": false,
       "buyBelow": 96.63,
@@ -7456,7 +7456,7 @@
       "s5": 181.21,
       "rsi2": 42.93,
       "rankPct": 92.02,
-      "rsPct": 39.18,
+      "rsPct": 39.17,
       "strong": true,
       "signal": false,
       "buyBelow": 175.89,
@@ -7479,7 +7479,7 @@
       "s5": 59.41,
       "rsi2": 25.15,
       "rankPct": 91.22,
-      "rsPct": 37.99,
+      "rsPct": 37.98,
       "strong": true,
       "signal": false,
       "buyBelow": 56.79,
@@ -7502,7 +7502,7 @@
       "s5": 593.96,
       "rsi2": 28.39,
       "rankPct": 75.25,
-      "rsPct": 18.89,
+      "rsPct": 18.88,
       "strong": true,
       "signal": false,
       "buyBelow": 568.33,
@@ -7525,7 +7525,7 @@
       "s5": 173.85,
       "rsi2": 47.59,
       "rankPct": 92.81,
-      "rsPct": 40.63,
+      "rsPct": 40.62,
       "strong": true,
       "signal": false,
       "buyBelow": 168.77,
@@ -7548,7 +7548,7 @@
       "s5": 325.78,
       "rsi2": 32.09,
       "rankPct": 82.63,
-      "rsPct": 26.56,
+      "rsPct": 26.54,
       "strong": true,
       "signal": false,
       "buyBelow": 315.71,
@@ -7571,7 +7571,7 @@
       "s5": 330.86,
       "rsi2": 41.64,
       "rankPct": 70.66,
-      "rsPct": 13.96,
+      "rsPct": 13.94,
       "strong": true,
       "signal": false,
       "buyBelow": 320.33,
@@ -7594,7 +7594,7 @@
       "s5": 93.36,
       "rsi2": 36.17,
       "rankPct": 80.04,
-      "rsPct": 23.21,
+      "rsPct": 23.2,
       "strong": true,
       "signal": false,
       "buyBelow": 90.98,
@@ -7617,7 +7617,7 @@
       "s5": 103.94,
       "rsi2": 36.39,
       "rankPct": 78.64,
-      "rsPct": 22.32,
+      "rsPct": 22.3,
       "strong": true,
       "signal": false,
       "buyBelow": 100.97,
@@ -7640,7 +7640,7 @@
       "s5": 264.91,
       "rsi2": 46.17,
       "rankPct": 99.2,
-      "rsPct": 76.61,
+      "rsPct": 76.59,
       "strong": true,
       "signal": false,
       "buyBelow": 258.4,
@@ -7663,7 +7663,7 @@
       "s5": 1026.09,
       "rsi2": 42.73,
       "rankPct": 71.06,
-      "rsPct": 13.99,
+      "rsPct": 13.98,
       "strong": true,
       "signal": false,
       "buyBelow": 992.62,
@@ -7686,7 +7686,7 @@
       "s5": 117.15,
       "rsi2": 23.96,
       "rankPct": 93.41,
-      "rsPct": 41.19,
+      "rsPct": 41.18,
       "strong": true,
       "signal": false,
       "buyBelow": 112.04,
@@ -7709,7 +7709,7 @@
       "s5": 649.25,
       "rsi2": 46.1,
       "rankPct": 89.82,
-      "rsPct": 35.74,
+      "rsPct": 35.72,
       "strong": true,
       "signal": false,
       "buyBelow": 627.89,
@@ -7732,7 +7732,7 @@
       "s5": 298.39,
       "rsi2": 36.87,
       "rankPct": 97.21,
-      "rsPct": 54.31,
+      "rsPct": 54.3,
       "strong": true,
       "signal": false,
       "buyBelow": 287.85,
@@ -7755,7 +7755,7 @@
       "s5": 1026.45,
       "rsi2": 51.32,
       "rankPct": 98.4,
-      "rsPct": 71.68,
+      "rsPct": 71.66,
       "strong": true,
       "signal": false,
       "buyBelow": 991.98,
@@ -7778,7 +7778,7 @@
       "s5": 85.79,
       "rsi2": 52.04,
       "rankPct": 87.43,
-      "rsPct": 32.29,
+      "rsPct": 32.28,
       "strong": true,
       "signal": false,
       "buyBelow": 83.01,
@@ -7801,7 +7801,7 @@
       "s5": 76.96,
       "rsi2": 40.82,
       "rankPct": 84.23,
-      "rsPct": 28.19,
+      "rsPct": 28.18,
       "strong": true,
       "signal": false,
       "buyBelow": 74.2,
@@ -7824,7 +7824,7 @@
       "s5": 85.78,
       "rsi2": 65.11,
       "rankPct": 74.45,
-      "rsPct": 18.3,
+      "rsPct": 18.29,
       "strong": true,
       "signal": false,
       "buyBelow": 83.68,
@@ -7833,6 +7833,29 @@
       "stop": 80.42,
       "stopPct": -7.16,
       "exitPct": -0.97,
+      "status": "במעקב - עוד לא",
+      "code": "wait",
+      "day": "2026-12-17"
+    },
+    {
+      "ticker": "ABBV",
+      "price": 284.88,
+      "close": 284.88,
+      "chgPct": 0.0,
+      "s200": 245.89,
+      "above200": true,
+      "s5": 285.45,
+      "rsi2": 52.81,
+      "rankPct": 90.62,
+      "rsPct": 36.8,
+      "strong": true,
+      "signal": false,
+      "buyBelow": 274.98,
+      "distPct": -3.47,
+      "exitAbove": 285.45,
+      "stop": 266.22,
+      "stopPct": -6.55,
+      "exitPct": 0.2,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -7847,7 +7870,7 @@
       "s5": 184.03,
       "rsi2": 45.36,
       "rankPct": 86.43,
-      "rsPct": 31.59,
+      "rsPct": 31.57,
       "strong": true,
       "signal": false,
       "buyBelow": 175.75,
@@ -7856,29 +7879,6 @@
       "stop": 166.33,
       "stopPct": -8.84,
       "exitPct": 0.87,
-      "status": "במעקב - עוד לא",
-      "code": "wait",
-      "day": "2026-12-17"
-    },
-    {
-      "ticker": "ABBV",
-      "price": 285.14,
-      "close": 285.14,
-      "chgPct": 0.0,
-      "s200": 245.89,
-      "above200": true,
-      "s5": 285.51,
-      "rsi2": 55.33,
-      "rankPct": 90.62,
-      "rsPct": 36.93,
-      "strong": true,
-      "signal": false,
-      "buyBelow": 274.07,
-      "distPct": -3.88,
-      "exitAbove": 285.51,
-      "stop": 266.48,
-      "stopPct": -6.54,
-      "exitPct": 0.13,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -7893,7 +7893,7 @@
       "s5": 207.39,
       "rsi2": 53.71,
       "rankPct": 95.81,
-      "rsPct": 49.03,
+      "rsPct": 49.01,
       "strong": true,
       "signal": false,
       "buyBelow": 198.73,
@@ -7902,6 +7902,29 @@
       "stop": 192.23,
       "stopPct": -7.27,
       "exitPct": 0.04,
+      "status": "במעקב - עוד לא",
+      "code": "wait",
+      "day": "2026-12-17"
+    },
+    {
+      "ticker": "VLTO",
+      "price": 115.14,
+      "close": 115.14,
+      "chgPct": 0.0,
+      "s200": 96.32,
+      "above200": true,
+      "s5": 115.1,
+      "rsi2": 58.29,
+      "rankPct": 93.01,
+      "rsPct": 40.88,
+      "strong": true,
+      "signal": false,
+      "buyBelow": 110.35,
+      "distPct": -4.16,
+      "exitAbove": 115.1,
+      "stop": 108.13,
+      "stopPct": -6.09,
+      "exitPct": -0.04,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -7916,7 +7939,7 @@
       "s5": 180.46,
       "rsi2": 85.02,
       "rankPct": 88.62,
-      "rsPct": 33.04,
+      "rsPct": 33.03,
       "strong": true,
       "signal": false,
       "buyBelow": 174.87,
@@ -7939,7 +7962,7 @@
       "s5": 105.79,
       "rsi2": 60.62,
       "rankPct": 81.84,
-      "rsPct": 25.15,
+      "rsPct": 25.14,
       "strong": true,
       "signal": false,
       "buyBelow": 101.73,
@@ -7962,7 +7985,7 @@
       "s5": 341.97,
       "rsi2": 57.53,
       "rankPct": 91.42,
-      "rsPct": 38.5,
+      "rsPct": 38.49,
       "strong": true,
       "signal": false,
       "buyBelow": 327.49,
@@ -7970,29 +7993,6 @@
       "exitAbove": 341.97,
       "stop": 316.62,
       "stopPct": -7.48,
-      "exitPct": -0.07,
-      "status": "במעקב - עוד לא",
-      "code": "wait",
-      "day": "2026-12-17"
-    },
-    {
-      "ticker": "VLTO",
-      "price": 115.18,
-      "close": 115.18,
-      "chgPct": 0.0,
-      "s200": 96.32,
-      "above200": true,
-      "s5": 115.1,
-      "rsi2": 59.11,
-      "rankPct": 93.01,
-      "rsPct": 40.94,
-      "strong": true,
-      "signal": false,
-      "buyBelow": 110.21,
-      "distPct": -4.32,
-      "exitAbove": 115.1,
-      "stop": 108.17,
-      "stopPct": -6.08,
       "exitPct": -0.07,
       "status": "במעקב - עוד לא",
       "code": "wait",
@@ -8008,7 +8008,7 @@
       "s5": 257.05,
       "rsi2": 39.19,
       "rankPct": 75.65,
-      "rsPct": 19.24,
+      "rsPct": 19.23,
       "strong": true,
       "signal": false,
       "buyBelow": 241.89,
@@ -8031,7 +8031,7 @@
       "s5": 252.83,
       "rsi2": 78.49,
       "rankPct": 83.43,
-      "rsPct": 27.49,
+      "rsPct": 27.48,
       "strong": true,
       "signal": false,
       "buyBelow": 243.35,
@@ -8040,6 +8040,29 @@
       "stop": 238.99,
       "stopPct": -6.08,
       "exitPct": -0.64,
+      "status": "במעקב - עוד לא",
+      "code": "wait",
+      "day": "2026-12-17"
+    },
+    {
+      "ticker": "ECL",
+      "price": 298.8,
+      "close": 298.8,
+      "chgPct": 0.0,
+      "s200": 276.58,
+      "above200": true,
+      "s5": 298.63,
+      "rsi2": 61.23,
+      "rankPct": 71.66,
+      "rsPct": 15.09,
+      "strong": true,
+      "signal": false,
+      "buyBelow": 284.26,
+      "distPct": -4.87,
+      "exitAbove": 298.63,
+      "stop": 279.37,
+      "stopPct": -6.5,
+      "exitPct": -0.06,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -8054,7 +8077,7 @@
       "s5": 67.23,
       "rsi2": 55.97,
       "rankPct": 81.04,
-      "rsPct": 23.97,
+      "rsPct": 23.96,
       "strong": true,
       "signal": false,
       "buyBelow": 64.1,
@@ -8063,29 +8086,6 @@
       "stop": 61.07,
       "stopPct": -9.37,
       "exitPct": -0.22,
-      "status": "במעקב - עוד לא",
-      "code": "wait",
-      "day": "2026-12-17"
-    },
-    {
-      "ticker": "ECL",
-      "price": 298.82,
-      "close": 298.82,
-      "chgPct": 0.0,
-      "s200": 276.58,
-      "above200": true,
-      "s5": 298.63,
-      "rsi2": 61.37,
-      "rankPct": 71.66,
-      "rsPct": 15.11,
-      "strong": true,
-      "signal": false,
-      "buyBelow": 284.19,
-      "distPct": -4.9,
-      "exitAbove": 298.63,
-      "stop": 279.39,
-      "stopPct": -6.5,
-      "exitPct": -0.06,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -8100,7 +8100,7 @@
       "s5": 306.36,
       "rsi2": 58.43,
       "rankPct": 95.01,
-      "rsPct": 45.56,
+      "rsPct": 45.55,
       "strong": true,
       "signal": false,
       "buyBelow": 291.03,
@@ -8123,7 +8123,7 @@
       "s5": 51.73,
       "rsi2": 68.53,
       "rankPct": 73.05,
-      "rsPct": 17.63,
+      "rsPct": 17.62,
       "strong": true,
       "signal": false,
       "buyBelow": 49.04,
@@ -8146,7 +8146,7 @@
       "s5": 93.52,
       "rsi2": 52.01,
       "rankPct": 86.03,
-      "rsPct": 31.12,
+      "rsPct": 31.11,
       "strong": true,
       "signal": false,
       "buyBelow": 88.32,
@@ -8169,7 +8169,7 @@
       "s5": 423.55,
       "rsi2": 62.98,
       "rankPct": 88.82,
-      "rsPct": 33.41,
+      "rsPct": 33.4,
       "strong": true,
       "signal": false,
       "buyBelow": 399.62,
@@ -8192,7 +8192,7 @@
       "s5": 377.78,
       "rsi2": 84.63,
       "rankPct": 97.01,
-      "rsPct": 53.36,
+      "rsPct": 53.35,
       "strong": true,
       "signal": false,
       "buyBelow": 359.48,
@@ -8215,7 +8215,7 @@
       "s5": 109.82,
       "rsi2": 71.87,
       "rankPct": 91.62,
-      "rsPct": 38.6,
+      "rsPct": 38.59,
       "strong": true,
       "signal": false,
       "buyBelow": 103.95,
@@ -8224,6 +8224,29 @@
       "stop": 102.54,
       "stopPct": -7.16,
       "exitPct": -0.57,
+      "status": "במעקב - עוד לא",
+      "code": "wait",
+      "day": "2026-12-17"
+    },
+    {
+      "ticker": "CVNA",
+      "price": 77.37,
+      "close": 77.37,
+      "chgPct": 0.0,
+      "s200": 68.37,
+      "above200": true,
+      "s5": 77.33,
+      "rsi2": 67.33,
+      "rankPct": 76.25,
+      "rsPct": 19.7,
+      "strong": true,
+      "signal": false,
+      "buyBelow": 72.6,
+      "distPct": -6.16,
+      "exitAbove": 77.33,
+      "stop": 68.42,
+      "stopPct": -11.57,
+      "exitPct": -0.05,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -8238,7 +8261,7 @@
       "s5": 470.02,
       "rsi2": 69.31,
       "rankPct": 94.61,
-      "rsPct": 44.89,
+      "rsPct": 44.88,
       "strong": true,
       "signal": false,
       "buyBelow": 442.66,
@@ -8261,7 +8284,7 @@
       "s5": 375.36,
       "rsi2": 67.34,
       "rankPct": 82.83,
-      "rsPct": 26.91,
+      "rsPct": 26.9,
       "strong": true,
       "signal": false,
       "buyBelow": 353.84,
@@ -8284,7 +8307,7 @@
       "s5": 30.84,
       "rsi2": 60.0,
       "rankPct": 87.23,
-      "rsPct": 32.15,
+      "rsPct": 32.13,
       "strong": true,
       "signal": false,
       "buyBelow": 28.8,
@@ -8293,29 +8316,6 @@
       "stop": 27.42,
       "stopPct": -11.12,
       "exitPct": -0.05,
-      "status": "במעקב - עוד לא",
-      "code": "wait",
-      "day": "2026-12-17"
-    },
-    {
-      "ticker": "CVNA",
-      "price": 77.46,
-      "close": 77.46,
-      "chgPct": 0.0,
-      "s200": 68.37,
-      "above200": true,
-      "s5": 77.35,
-      "rsi2": 69.01,
-      "rankPct": 76.25,
-      "rsPct": 19.85,
-      "strong": true,
-      "signal": false,
-      "buyBelow": 72.29,
-      "distPct": -6.68,
-      "exitAbove": 77.35,
-      "stop": 68.51,
-      "stopPct": -11.56,
-      "exitPct": -0.15,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -8330,7 +8330,7 @@
       "s5": 299.45,
       "rsi2": 33.21,
       "rankPct": 91.02,
-      "rsPct": 37.9,
+      "rsPct": 37.89,
       "strong": true,
       "signal": false,
       "buyBelow": 275.4,
@@ -8345,21 +8345,21 @@
     },
     {
       "ticker": "TGT",
-      "price": 163.18,
-      "close": 163.18,
+      "price": 163.19,
+      "close": 163.19,
       "chgPct": 0.0,
       "s200": 141.31,
       "above200": true,
       "s5": 162.27,
-      "rsi2": 63.27,
+      "rsi2": 63.36,
       "rankPct": 85.83,
-      "rsPct": 30.13,
+      "rsPct": 30.12,
       "strong": true,
       "signal": false,
-      "buyBelow": 151.81,
-      "distPct": -6.97,
+      "buyBelow": 151.77,
+      "distPct": -7.0,
       "exitAbove": 162.27,
-      "stop": 147.96,
+      "stop": 147.97,
       "stopPct": -9.33,
       "exitPct": -0.56,
       "status": "במעקב - עוד לא",
@@ -8376,7 +8376,7 @@
       "s5": 192.4,
       "rsi2": 97.01,
       "rankPct": 72.26,
-      "rsPct": 16.08,
+      "rsPct": 16.07,
       "strong": true,
       "signal": false,
       "buyBelow": 181.53,
@@ -8399,7 +8399,7 @@
       "s5": 97.9,
       "rsi2": 56.16,
       "rankPct": 73.45,
-      "rsPct": 17.91,
+      "rsPct": 17.9,
       "strong": true,
       "signal": false,
       "buyBelow": 90.4,
@@ -8422,7 +8422,7 @@
       "s5": 621.29,
       "rsi2": 54.59,
       "rankPct": 92.22,
-      "rsPct": 39.44,
+      "rsPct": 39.43,
       "strong": true,
       "signal": false,
       "buyBelow": 573.09,
@@ -8445,7 +8445,7 @@
       "s5": 699.93,
       "rsi2": 79.46,
       "rankPct": 84.83,
-      "rsPct": 29.23,
+      "rsPct": 29.22,
       "strong": true,
       "signal": false,
       "buyBelow": 653.0,
@@ -8460,23 +8460,23 @@
     },
     {
       "ticker": "MMM",
-      "price": 181.66,
-      "close": 181.66,
+      "price": 181.65,
+      "close": 181.65,
       "chgPct": 0.0,
       "s200": 163.52,
       "above200": true,
       "s5": 181.32,
-      "rsi2": 66.37,
+      "rsi2": 66.27,
       "rankPct": 72.85,
-      "rsPct": 17.56,
+      "rsPct": 17.54,
       "strong": true,
       "signal": false,
-      "buyBelow": 167.35,
-      "distPct": -7.88,
+      "buyBelow": 167.4,
+      "distPct": -7.84,
       "exitAbove": 181.32,
-      "stop": 169.11,
+      "stop": 169.09,
       "stopPct": -6.91,
-      "exitPct": -0.19,
+      "exitPct": -0.18,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -8491,7 +8491,7 @@
       "s5": 1651.27,
       "rsi2": 60.76,
       "rankPct": 95.61,
-      "rsPct": 48.52,
+      "rsPct": 48.5,
       "strong": true,
       "signal": false,
       "buyBelow": 1527.43,
@@ -8514,7 +8514,7 @@
       "s5": 560.23,
       "rsi2": 81.9,
       "rankPct": 75.45,
-      "rsPct": 19.23,
+      "rsPct": 19.22,
       "strong": true,
       "signal": false,
       "buyBelow": 520.46,
@@ -8528,47 +8528,24 @@
       "day": "2026-12-17"
     },
     {
-      "ticker": "DRI",
-      "price": 232.02,
-      "close": 232.02,
-      "chgPct": 0.0,
-      "s200": 207.52,
-      "above200": true,
-      "s5": 230.34,
-      "rsi2": 74.16,
-      "rankPct": 70.46,
-      "rsPct": 13.94,
-      "strong": true,
-      "signal": false,
-      "buyBelow": 212.5,
-      "distPct": -8.41,
-      "exitAbove": 230.34,
-      "stop": 215.79,
-      "stopPct": -6.99,
-      "exitPct": -0.72,
-      "status": "במעקב - עוד לא",
-      "code": "wait",
-      "day": "2026-12-17"
-    },
-    {
       "ticker": "WST",
-      "price": 375.17,
-      "close": 375.17,
+      "price": 374.91,
+      "close": 374.91,
       "chgPct": 0.0,
       "s200": 336.5,
       "above200": true,
-      "s5": 371.27,
-      "rsi2": 53.96,
+      "s5": 371.22,
+      "rsi2": 53.0,
       "rankPct": 73.65,
-      "rsPct": 18.01,
+      "rsPct": 17.92,
       "strong": true,
       "signal": false,
-      "buyBelow": 343.48,
-      "distPct": -8.45,
-      "exitAbove": 371.27,
-      "stop": 339.37,
-      "stopPct": -9.54,
-      "exitPct": -1.04,
+      "buyBelow": 343.35,
+      "distPct": -8.42,
+      "exitAbove": 371.22,
+      "stop": 339.11,
+      "stopPct": -9.55,
+      "exitPct": -0.98,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -8583,7 +8560,7 @@
       "s5": 478.45,
       "rsi2": 79.81,
       "rankPct": 88.22,
-      "rsPct": 32.85,
+      "rsPct": 32.83,
       "strong": true,
       "signal": false,
       "buyBelow": 441.92,
@@ -8606,7 +8583,7 @@
       "s5": 146.08,
       "rsi2": 71.77,
       "rankPct": 89.62,
-      "rsPct": 35.58,
+      "rsPct": 35.57,
       "strong": true,
       "signal": false,
       "buyBelow": 133.85,
@@ -8629,7 +8606,7 @@
       "s5": 547.65,
       "rsi2": 79.32,
       "rankPct": 94.21,
-      "rsPct": 44.1,
+      "rsPct": 44.09,
       "strong": true,
       "signal": false,
       "buyBelow": 501.51,
@@ -8652,7 +8629,7 @@
       "s5": 198.0,
       "rsi2": 70.58,
       "rankPct": 83.63,
-      "rsPct": 27.56,
+      "rsPct": 27.55,
       "strong": true,
       "signal": false,
       "buyBelow": 180.55,
@@ -8667,23 +8644,23 @@
     },
     {
       "ticker": "DGX",
-      "price": 271.43,
-      "close": 271.43,
+      "price": 271.33,
+      "close": 271.33,
       "chgPct": 0.0,
       "s200": 221.96,
       "above200": true,
-      "s5": 265.95,
-      "rsi2": 92.22,
+      "s5": 265.93,
+      "rsi2": 92.09,
       "rankPct": 93.81,
-      "rsPct": 43.75,
+      "rsPct": 43.69,
       "strong": true,
       "signal": false,
-      "buyBelow": 245.35,
-      "distPct": -9.61,
-      "exitAbove": 265.95,
-      "stop": 254.61,
+      "buyBelow": 245.72,
+      "distPct": -9.44,
+      "exitAbove": 265.93,
+      "stop": 254.51,
       "stopPct": -6.2,
-      "exitPct": -2.02,
+      "exitPct": -1.99,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -8698,7 +8675,7 @@
       "s5": 419.12,
       "rsi2": 87.01,
       "rankPct": 79.44,
-      "rsPct": 22.99,
+      "rsPct": 22.97,
       "strong": true,
       "signal": false,
       "buyBelow": 385.74,
@@ -8721,7 +8698,7 @@
       "s5": 19.34,
       "rsi2": 72.88,
       "rankPct": 88.02,
-      "rsPct": 32.74,
+      "rsPct": 32.72,
       "strong": true,
       "signal": false,
       "buyBelow": 17.43,
@@ -8744,7 +8721,7 @@
       "s5": 138.47,
       "rsi2": 86.63,
       "rankPct": 84.43,
-      "rsPct": 28.51,
+      "rsPct": 28.5,
       "strong": true,
       "signal": false,
       "buyBelow": 124.73,
@@ -8753,6 +8730,29 @@
       "stop": 126.53,
       "stopPct": -9.91,
       "exitPct": -1.4,
+      "status": "במעקב - עוד לא",
+      "code": "wait",
+      "day": "2026-12-17"
+    },
+    {
+      "ticker": "IQV",
+      "price": 268.89,
+      "close": 268.89,
+      "chgPct": 0.0,
+      "s200": 219.86,
+      "above200": true,
+      "s5": 260.98,
+      "rsi2": 94.9,
+      "rankPct": 98.0,
+      "rsPct": 63.73,
+      "strong": true,
+      "signal": false,
+      "buyBelow": 236.5,
+      "distPct": -12.04,
+      "exitAbove": 260.98,
+      "stop": 244.12,
+      "stopPct": -9.21,
+      "exitPct": -2.94,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -8767,7 +8767,7 @@
       "s5": 242.98,
       "rsi2": 85.4,
       "rankPct": 99.4,
-      "rsPct": 79.87,
+      "rsPct": 79.86,
       "strong": true,
       "signal": false,
       "buyBelow": 218.27,
@@ -8781,70 +8781,47 @@
       "day": "2026-12-17"
     },
     {
-      "ticker": "IQV",
-      "price": 268.97,
-      "close": 268.97,
-      "chgPct": 0.0,
-      "s200": 219.86,
-      "above200": true,
-      "s5": 260.99,
-      "rsi2": 94.96,
-      "rankPct": 98.0,
-      "rsPct": 63.79,
-      "strong": true,
-      "signal": false,
-      "buyBelow": 236.22,
-      "distPct": -12.17,
-      "exitAbove": 260.99,
-      "stop": 244.2,
-      "stopPct": -9.21,
-      "exitPct": -2.97,
-      "status": "במעקב - עוד לא",
-      "code": "wait",
-      "day": "2026-12-17"
-    },
-    {
       "ticker": "WAT",
-      "price": 484.5,
-      "close": 484.5,
+      "price": 484.42,
+      "close": 484.42,
       "chgPct": 0.0,
       "s200": 388.02,
       "above200": true,
-      "s5": 469.24,
-      "rsi2": 94.77,
+      "s5": 469.23,
+      "rsi2": 94.74,
       "rankPct": 92.42,
-      "rsPct": 39.78,
+      "rsPct": 39.74,
       "strong": true,
       "signal": false,
-      "buyBelow": 419.71,
-      "distPct": -13.37,
-      "exitAbove": 469.24,
-      "stop": 446.92,
+      "buyBelow": 419.99,
+      "distPct": -13.3,
+      "exitAbove": 469.23,
+      "stop": 446.84,
       "stopPct": -7.76,
-      "exitPct": -3.15,
+      "exitPct": -3.14,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
     },
     {
       "ticker": "A",
-      "price": 185.1,
-      "close": 185.1,
+      "price": 185.19,
+      "close": 185.19,
       "chgPct": 0.0,
       "s200": 143.79,
       "above200": true,
-      "s5": 178.98,
-      "rsi2": 93.12,
+      "s5": 179.0,
+      "rsi2": 93.22,
       "rankPct": 96.21,
-      "rsPct": 49.65,
+      "rsPct": 49.71,
       "strong": true,
       "signal": false,
-      "buyBelow": 159.06,
-      "distPct": -14.07,
-      "exitAbove": 178.98,
-      "stop": 172.28,
-      "stopPct": -6.93,
-      "exitPct": -3.3,
+      "buyBelow": 158.74,
+      "distPct": -14.28,
+      "exitAbove": 179.0,
+      "stop": 172.37,
+      "stopPct": -6.92,
+      "exitPct": -3.34,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -8859,7 +8836,7 @@
       "s5": 329.85,
       "rsi2": 89.49,
       "rankPct": 99.8,
-      "rsPct": 87.84,
+      "rsPct": 87.83,
       "strong": true,
       "signal": false,
       "buyBelow": 291.71,
@@ -8882,7 +8859,7 @@
       "s5": 204.14,
       "rsi2": 90.91,
       "rankPct": 99.6,
-      "rsPct": 84.07,
+      "rsPct": 84.06,
       "strong": true,
       "signal": false,
       "buyBelow": 179.28,
@@ -8905,7 +8882,7 @@
       "s5": 233.34,
       "rsi2": 86.92,
       "rankPct": 94.41,
-      "rsPct": 44.29,
+      "rsPct": 44.27,
       "strong": true,
       "signal": false,
       "buyBelow": 201.76,
@@ -8928,7 +8905,7 @@
       "s5": 150.97,
       "rsi2": 95.02,
       "rankPct": 97.8,
-      "rsPct": 61.23,
+      "rsPct": 61.22,
       "strong": true,
       "signal": false,
       "buyBelow": 130.15,
@@ -8951,7 +8928,7 @@
       "s5": 173.34,
       "rsi2": 89.48,
       "rankPct": 83.23,
-      "rsPct": 27.48,
+      "rsPct": 27.47,
       "strong": true,
       "signal": false,
       "buyBelow": 145.27,
@@ -8974,7 +8951,7 @@
       "s5": 446.17,
       "rsi2": 91.29,
       "rankPct": 98.2,
-      "rsPct": 65.39,
+      "rsPct": 65.38,
       "strong": true,
       "signal": false,
       "buyBelow": 371.8,
@@ -8997,7 +8974,7 @@
       "s5": 171.77,
       "rsi2": 92.21,
       "rankPct": 94.81,
-      "rsPct": 45.18,
+      "rsPct": 45.17,
       "strong": true,
       "signal": false,
       "buyBelow": 139.38,
@@ -9020,7 +8997,7 @@
       "s5": 228.76,
       "rsi2": 85.36,
       "rankPct": 100.0,
-      "rsPct": 281.91,
+      "rsPct": 281.9,
       "strong": true,
       "signal": false,
       "buyBelow": 143.33,
@@ -9043,7 +9020,7 @@
       "s5": 248.87,
       "rsi2": 73.14,
       "rankPct": 74.65,
-      "rsPct": 18.32,
+      "rsPct": 18.31,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9058,23 +9035,23 @@
     },
     {
       "ticker": "MO",
-      "price": 75.77,
-      "close": 75.77,
+      "price": 75.76,
+      "close": 75.76,
       "chgPct": 0.0,
       "s200": 69.63,
       "above200": true,
-      "s5": 75.09,
-      "rsi2": 69.34,
+      "s5": 75.08,
+      "rsi2": 69.21,
       "rankPct": 71.46,
-      "rsPct": 14.84,
+      "rsPct": 14.81,
       "strong": true,
       "signal": false,
       "buyBelow": null,
       "distPct": null,
-      "exitAbove": 75.09,
-      "stop": 70.7,
+      "exitAbove": 75.08,
+      "stop": 70.69,
       "stopPct": -6.69,
-      "exitPct": -0.9,
+      "exitPct": -0.89,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -9089,7 +9066,7 @@
       "s5": 198.61,
       "rsi2": 98.76,
       "rankPct": 88.42,
-      "rsPct": 32.94,
+      "rsPct": 32.93,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9104,21 +9081,21 @@
     },
     {
       "ticker": "CVX",
-      "price": 196.75,
-      "close": 196.75,
+      "price": 196.74,
+      "close": 196.74,
       "chgPct": 0.0,
       "s200": 195.82,
       "above200": true,
-      "s5": 195.27,
-      "rsi2": 66.22,
+      "s5": 195.26,
+      "rsi2": 66.17,
       "rankPct": 74.85,
-      "rsPct": 18.72,
+      "rsPct": 18.7,
       "strong": true,
       "signal": false,
       "buyBelow": null,
       "distPct": null,
-      "exitAbove": 195.27,
-      "stop": 183.71,
+      "exitAbove": 195.26,
+      "stop": 183.7,
       "stopPct": -6.63,
       "exitPct": -0.75,
       "status": "במעקב - עוד לא",
@@ -9135,7 +9112,7 @@
       "s5": 220.63,
       "rsi2": 85.47,
       "rankPct": 90.02,
-      "rsPct": 36.04,
+      "rsPct": 36.03,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9158,7 +9135,7 @@
       "s5": 125.46,
       "rsi2": 72.74,
       "rankPct": 79.24,
-      "rsPct": 22.98,
+      "rsPct": 22.97,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9181,7 +9158,7 @@
       "s5": 443.22,
       "rsi2": 91.95,
       "rankPct": 90.82,
-      "rsPct": 37.42,
+      "rsPct": 37.41,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9204,7 +9181,7 @@
       "s5": 226.66,
       "rsi2": 91.1,
       "rankPct": 90.22,
-      "rsPct": 36.14,
+      "rsPct": 36.13,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9219,23 +9196,23 @@
     },
     {
       "ticker": "P",
-      "price": 127.04,
-      "close": 127.04,
+      "price": 127.02,
+      "close": 127.02,
       "chgPct": 0.0,
       "s200": 91.58,
       "above200": true,
-      "s5": 113.79,
-      "rsi2": 96.98,
+      "s5": 113.78,
+      "rsi2": 96.97,
       "rankPct": 98.6,
-      "rsPct": 73.74,
+      "rsPct": 73.7,
       "strong": true,
       "signal": false,
       "buyBelow": null,
       "distPct": null,
-      "exitAbove": 113.79,
-      "stop": 105.9,
+      "exitAbove": 113.78,
+      "stop": 105.88,
       "stopPct": -16.64,
-      "exitPct": -10.43,
+      "exitPct": -10.42,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -9250,7 +9227,7 @@
       "s5": 416.53,
       "rsi2": 95.03,
       "rankPct": 73.85,
-      "rsPct": 18.09,
+      "rsPct": 18.08,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9273,7 +9250,7 @@
       "s5": 28.12,
       "rsi2": 80.74,
       "rankPct": 85.03,
-      "rsPct": 29.24,
+      "rsPct": 29.22,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9296,7 +9273,7 @@
       "s5": 213.26,
       "rsi2": 96.6,
       "rankPct": 95.21,
-      "rsPct": 46.32,
+      "rsPct": 46.31,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9319,7 +9296,7 @@
       "s5": 118.44,
       "rsi2": 57.56,
       "rankPct": 80.84,
-      "rsPct": 23.97,
+      "rsPct": 23.96,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9342,7 +9319,7 @@
       "s5": 145.33,
       "rsi2": 55.02,
       "rankPct": 80.44,
-      "rsPct": 23.42,
+      "rsPct": 23.41,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9365,7 +9342,7 @@
       "s5": 136.75,
       "rsi2": 38.72,
       "rankPct": 85.63,
-      "rsPct": 30.07,
+      "rsPct": 30.06,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9388,7 +9365,7 @@
       "s5": 344.14,
       "rsi2": 80.61,
       "rankPct": 96.01,
-      "rsPct": 49.59,
+      "rsPct": 49.58,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9403,23 +9380,23 @@
     },
     {
       "ticker": "MRK",
-      "price": 137.94,
-      "close": 137.94,
+      "price": 137.89,
+      "close": 137.89,
       "chgPct": 0.0,
       "s200": 129.34,
       "above200": true,
-      "s5": 136.91,
-      "rsi2": 70.63,
+      "s5": 136.9,
+      "rsi2": 70.34,
       "rankPct": 82.24,
-      "rsPct": 26.1,
+      "rsPct": 26.04,
       "strong": true,
       "signal": false,
       "buyBelow": null,
       "distPct": null,
-      "exitAbove": 136.91,
-      "stop": 128.02,
-      "stopPct": -7.19,
-      "exitPct": -0.75,
+      "exitAbove": 136.9,
+      "stop": 127.97,
+      "stopPct": -7.2,
+      "exitPct": -0.72,
       "status": "במעקב - עוד לא",
       "code": "wait",
       "day": "2026-12-17"
@@ -9434,7 +9411,7 @@
       "s5": 677.08,
       "rsi2": 90.51,
       "rankPct": 82.04,
-      "rsPct": 25.59,
+      "rsPct": 25.58,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9457,7 +9434,7 @@
       "s5": 173.42,
       "rsi2": 95.84,
       "rankPct": 80.64,
-      "rsPct": 23.53,
+      "rsPct": 23.52,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9480,7 +9457,7 @@
       "s5": 182.29,
       "rsi2": 94.9,
       "rankPct": 97.41,
-      "rsPct": 55.1,
+      "rsPct": 55.09,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9503,7 +9480,7 @@
       "s5": 108.25,
       "rsi2": 49.35,
       "rankPct": 72.06,
-      "rsPct": 15.51,
+      "rsPct": 15.5,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9526,7 +9503,7 @@
       "s5": 54.17,
       "rsi2": 62.86,
       "rankPct": 86.63,
-      "rsPct": 31.69,
+      "rsPct": 31.67,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9549,7 +9526,7 @@
       "s5": 235.42,
       "rsi2": 81.1,
       "rankPct": 96.41,
-      "rsPct": 50.31,
+      "rsPct": 50.3,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9572,7 +9549,7 @@
       "s5": 222.53,
       "rsi2": 84.29,
       "rankPct": 70.06,
-      "rsPct": 13.79,
+      "rsPct": 13.78,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9595,7 +9572,7 @@
       "s5": 449.64,
       "rsi2": 71.79,
       "rankPct": 77.64,
-      "rsPct": 20.76,
+      "rsPct": 20.75,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9618,7 +9595,7 @@
       "s5": 293.18,
       "rsi2": 78.83,
       "rankPct": 76.85,
-      "rsPct": 20.08,
+      "rsPct": 20.07,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9641,7 +9618,7 @@
       "s5": 683.19,
       "rsi2": 90.15,
       "rankPct": 97.6,
-      "rsPct": 56.95,
+      "rsPct": 56.94,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9664,7 +9641,7 @@
       "s5": 35.04,
       "rsi2": 82.45,
       "rankPct": 79.64,
-      "rsPct": 23.09,
+      "rsPct": 23.07,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9687,7 +9664,7 @@
       "s5": 334.34,
       "rsi2": 89.25,
       "rankPct": 96.81,
-      "rsPct": 51.63,
+      "rsPct": 51.62,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9710,7 +9687,7 @@
       "s5": 88.82,
       "rsi2": 78.13,
       "rankPct": 71.26,
-      "rsPct": 14.63,
+      "rsPct": 14.62,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9732,8 +9709,8 @@
       "above200": true,
       "s5": 48.11,
       "rsi2": 77.62,
-      "rankPct": 70.26,
-      "rsPct": 13.81,
+      "rankPct": 70.46,
+      "rsPct": 13.8,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9756,7 +9733,7 @@
       "s5": 523.2,
       "rsi2": 72.87,
       "rankPct": 77.05,
-      "rsPct": 20.46,
+      "rsPct": 20.44,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9779,7 +9756,7 @@
       "s5": 162.23,
       "rsi2": 60.51,
       "rankPct": 93.61,
-      "rsPct": 42.43,
+      "rsPct": 42.42,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9802,7 +9779,7 @@
       "s5": 309.47,
       "rsi2": 91.19,
       "rankPct": 92.61,
-      "rsPct": 40.42,
+      "rsPct": 40.41,
       "strong": true,
       "signal": false,
       "buyBelow": null,
@@ -9816,6 +9793,29 @@
       "day": "2026-12-17"
     },
     {
+      "ticker": "DRI",
+      "price": 231.51,
+      "close": 231.51,
+      "chgPct": 0.0,
+      "s200": 207.52,
+      "above200": true,
+      "s5": 230.24,
+      "rsi2": 71.79,
+      "rankPct": 69.46,
+      "rsPct": 13.69,
+      "strong": false,
+      "signal": false,
+      "buyBelow": 214.29,
+      "distPct": -7.44,
+      "exitAbove": 230.24,
+      "stop": 215.28,
+      "stopPct": -7.01,
+      "exitPct": -0.55,
+      "status": "לא מספיק חזקה",
+      "code": "weak",
+      "day": "2026-12-17"
+    },
+    {
       "ticker": "NVDA",
       "price": 137.77,
       "close": 137.77,
@@ -9825,7 +9825,7 @@
       "s5": 126.28,
       "rsi2": 89.87,
       "rankPct": 5.39,
-      "rsPct": -30.96,
+      "rsPct": -30.98,
       "strong": false,
       "signal": false,
       "buyBelow": null,
@@ -9848,7 +9848,7 @@
       "s5": 363.5,
       "rsi2": 89.31,
       "rankPct": 34.13,
-      "rsPct": -2.64,
+      "rsPct": -2.65,
       "strong": false,
       "signal": false,
       "buyBelow": null,
@@ -9871,7 +9871,7 @@
       "s5": 7878.2,
       "rsi2": 50.85,
       "rankPct": 39.32,
-      "rsPct": 0.85,
+      "rsPct": 0.83,
       "strong": false,
       "signal": false,
       "buyBelow": null,
