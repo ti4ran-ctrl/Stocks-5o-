@@ -348,7 +348,7 @@ function r2card(x){const L=lpx(x),bar=Math.max(3,Math.min(100,100-(x.rsi2||0)));
   <div class="score"><div class="l"><span>RSI 2 · ירידה חדה כשמתחת ל-10</span><b>${N(f2(x.rsi2))}</b></div><div class="bar"><i style="width:${bar}%"></i></div></div>
   <div class="lv"><div class="in"><small>${x.code=="signal"?"מחיר האיתות":"איתות אם תיסגר מתחת"}</small><b>${x.code=="signal"?USD(x.close):(x.buyBelow?USD(x.buyBelow):"—")}</b><em class="wr">${x.code=="signal"?"קנייה בפתיחה הבאה":(L.dist!=null?PCT(L.dist)+" מהמחיר":"לא צפוי כרגע")}</em></div>
   <div class="out"><small>יציאה: סגירה מעל</small><b>${USD(x.exitAbove)}</b><em class="up">${PCT(L.exit)} מהמחיר</em></div></div>
-  <div class="meta"><span>סטופ <b>${USD(x.stop)}</b> (${PCT(x.stopPct)})</span><span>ממוצע 200 <b>${USD(x.s200)}</b></span><span>מקסימום החזקה <b>10 ימים</b></span></div>
+  <div class="meta">${(cfg.bot||{}).rsi2_stop?`<span>סטופ <b>${USD(x.stop)}</b> (${PCT(x.stopPct)})</span>`:"<span>בלי סטופ לוס</span>"}<span>ממוצע 200 <b>${USD(x.s200)}</b></span><span>מקסימום החזקה <b>10 ימים</b></span></div>
   ${x.above200&&x.strong?`<button class="btn ghost blk" onclick="prefill2('${esc(x.ticker)}')">העתק לתיק הדמו שלי</button>`:""}</article>`}
 function rScan(){const q=$("fq").value.trim().toUpperCase(),v=$("fv").value,all=scan.rsi2||[];
   const a=all.filter(x=>(!q||x.ticker.includes(q))&&(v==""||(v=="signal"?x.code=="signal":v=="hot"?["signal","near"].includes(x.code):["signal","near","wait"].includes(x.code))));

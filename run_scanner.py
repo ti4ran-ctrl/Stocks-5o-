@@ -16,7 +16,8 @@ DEF_BOT = {"enabled": True, "initial_capital": 10000, "reset_id": "", "max_posit
            "per_trade_pct": 16.7, "min_score": 0.65, "order_ttl_days": 3, "actions": [],
            "max_per_sector": 2, "market_filter": True, "confirm_entry": True,
            "strategy": "rsi2", "rs_filter": "spy", "rsi2_market_filter": False,
-           "gap_up_max": 0.03, "universe": "sp500"}
+           "gap_up_max": 0.03, "universe": "sp500",
+           "rsi2_stop": False}  # בדיקת עבר 5 שנים: בלי סטופ לוס התשואה גבוהה יותר והירידה המקסימלית קטנה יותר
 EV, _B = [], {}
 
 
@@ -358,6 +359,10 @@ def rsi2_scan(cfg, tickers=None):
 
 
 def rsi2_step(cfg, b, st, orders, cap, regime):
+    if not b.get("rsi2_stop"):  # בלי סטופ: יוצאים רק בהתאוששות מעל ממוצע 5 או אחרי 10 ימים
+        for o in orders:
+            if o.get("strategy") == "rsi2" and o["status"] in ("pending", "open"):
+                o["stop"], o["atr_stop"] = 0, 0
     tks = universe(cfg)
     data = completed_daily(tks)
     if "SPY" not in data:
@@ -408,7 +413,8 @@ def rsi2_step(cfg, b, st, orders, cap, regime):
             break
         orders.append({"id": st["next_id"], "owner": "בוט", "ticker": t, "status": "pending", "type": "mkt",
                        "strategy": "rsi2", "side": "market", "entry": round(float(last["close"]), 2), "target": None,
-                       "stop": 0, "atr_stop": round(R2.ATR_STOP * float(last["atr"]), 2), "amount": round(amt, 2),
+                       "stop": 0, "atr_stop": round(R2.ATR_STOP * float(last["atr"]), 2) if b.get("rsi2_stop") else 0,
+                       "amount": round(amt, 2),
                        "created_ts": now, "trail": False, "created_at": stamp(), "signal_day": day,
                        "rsi2": round(float(last["r2"]), 1), "rs": round(float(rs) * 100, 1),
                        "gap_up_max": b.get("gap_up_max", 0.03)})
@@ -592,7 +598,9 @@ def main():
     if EV or sig_new:
         lines = ["<b>עדכון תיקים</b>"] + EV[:10]
         lines += [f"🔔 איתות קנייה: <b>{x['ticker']}</b> ${x['close']:.2f} | RSI2 {x['rsi2']:.1f} | "
-                  f"יציאה מעל ${x['exitAbove']:.2f} | סטופ ${x['stop']:.2f}" for x in sig_new[:6]]
+                  f"יציאה מעל ${x['exitAbove']:.2f}"
+                  + (f" | סטופ ${x['stop']:.2f}" if cfg["bot"].get("rsi2_stop") else " | בלי סטופ, עד 10 ימים")
+                  for x in sig_new[:6]]
         try:
             sc.send_telegram_message("\n".join(lines))
         except Exception as ex:
