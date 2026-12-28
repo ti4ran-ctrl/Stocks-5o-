@@ -123,6 +123,7 @@ nav button.on::before{content:"";position:absolute;top:0;inset-inline:0;height:3
 .seg button{height:38px;border:0;font:inherit;font-size:.8rem;font-weight:600;color:#46546c;background:#fff;cursor:pointer;border-top:1px solid #dfe4ee;border-inline-start:1px solid #dfe4ee;margin:-1px 0 0 -1px}
 .seg button.on{background:var(--acc);color:#fff;font-weight:800}
 .tbh .hint{margin:0}
+.bsw{margin-bottom:14px;grid-template-columns:1fr 1fr!important;background:#fff;box-shadow:var(--sh)}.bsw button{height:44px;font-size:.88rem;border-top:0}
 .sr,.srh{display:grid;grid-template-columns:1.15fr 1fr 1fr 1fr;gap:4px 8px;padding:10px 12px;align-items:start;grid-template-areas:"tk px in out" "mt mt mt mt" "al al al al" "ac ac ac ac"}
 .srh{background:#f8f9fc;font-size:.68rem;font-weight:700;color:var(--mut);padding:8px 12px;grid-template-areas:"tk px in out"}.srh .x{display:none}
 .sr{border-top:1px solid #eef1f6}
@@ -171,7 +172,9 @@ nav button.on::before{content:"";position:absolute;top:0;inset-inline:0;height:3
 <button class="btn full" onclick="runManualScan()">הרץ בדיקה</button></div><div class="hint" id="mst"></div></div>
 <div class="list" id="manG"></div></section>
 
-<section id="p-bot" class="hide"><div class="ph"><h2>תיק בוט</h2><p>הבוט קונה ומוכר אוטומטית, רק כשהמחיר מגיע לשער.</p></div>
+<section id="p-bot" class="hide"><div class="ph"><h2>תיקי בוטים</h2><p>שני בוטים עובדים במקביל, כל אחד בתיק דמו נפרד. עבור ביניהם כדי להשוות.</p></div>
+<div class="seg bsw" id="bsw" role="group" aria-label="בחר בוט"><button class="on" data-b="A" onclick="botSw('A')">בוט תיקון · ימים</button><button data-b="B" onclick="botSw('B')">בוט מגמה · חודשים</button></div>
+<div id="botA"><div class="hint" style="margin:0 2px 12px">קונה מניה חזקה אחרי ירידה חדה וקצרה (RSI 2), ומוכר כשהיא מתאוששת או אחרי 10 ימים.</div>
 <div class="kpis" id="botK"></div>
 <div class="card"><div class="f"><div class="fld"><label>הון התחלתי ($)</label><input id="bc" type="number" inputmode="decimal"></div>
 <div class="fld"><label>מקסימום פוזיציות</label><input id="bm" type="number" inputmode="numeric"></div>
@@ -182,7 +185,16 @@ nav button.on::before{content:"";position:absolute;top:0;inset-inline:0;height:3
 <div class="fld full"><label>סינון חוזק (לתיקון במגמה)</label><select id="brs"><option value="spy">רק מניות שחזקות מ-S&amp;P 500</option><option value="top30">רק 30% החזקות ברשימה</option><option value="none">בלי סינון</option></select></div>
 <label class="chk full"><input id="be" type="checkbox">הבוט פעיל</label>
 <div class="btns full"><button class="btn" onclick="saveBot(false)">שמור הגדרות</button><button class="btn danger" onclick="resetBot()">אפס תיק</button></div></div></div>
-<div id="botL"></div></section>
+<div id="botL"></div></div>
+<div id="botB" class="hide"><div class="hint" style="margin:0 2px 12px">צלב הזהב: קונה כשממוצע 50 יום חוצה למעלה את ממוצע 200, ומוכר כשהוא חוצה למטה (צלב המוות). מחזיק מניות חודשים. בבדיקת עבר: כ-24% בשנה, ירידה מקסימלית כ-23%.</div>
+<div class="kpis" id="longK"></div>
+<div class="card"><div class="f"><div class="fld"><label>הון התחלתי ($)</label><input id="lc" type="number" inputmode="decimal"></div>
+<div class="fld"><label>מקסימום פוזיציות</label><input id="lm" type="number" inputmode="numeric"></div>
+<div class="fld"><label>% מההון לעסקה</label><input id="lpt" type="number" inputmode="decimal" step="0.1"></div>
+<label class="chk"><input id="le" type="checkbox">הבוט פעיל</label>
+<div class="btns full"><button class="btn" onclick="saveLong(false)">שמור הגדרות</button><button class="btn danger" onclick="resetLong()">אפס תיק</button></div></div>
+<div class="hint">צלבי זהב לא קורים כל יום, אז ייתכן שיעברו כמה ימים עד הקנייה הראשונה. גם כאן יורדות עמלות: 0.1% + ‎$1 לפקודה.</div></div>
+<div id="longL"></div></div></section>
 
 <section id="p-my" class="hide"><div class="ph"><h2>תיק הדמו שלי</h2><p>הגדר שער כניסה ושער מכירה. הקנייה והמכירה מתבצעות רק כשהמחיר מגיע אליהם.</p></div>
 <div class="kpis" id="myK"></div>
@@ -235,7 +247,7 @@ function ask(title,o={}){return new Promise(res=>{$("shT").textContent=title;$("
  const i=$("shI");i.classList.toggle("hide",!o.input);i.value=o.val??"";const y=$("shY");y.textContent=o.ok||"אישור";y.className="btn"+(o.danger?" danger":"");
  const done=v=>{$("sheet").classList.add("hide");res(v)};$("shN").onclick=()=>done(null);y.onclick=()=>done(o.input?(i.value===""?null:i.value):true);$("sheet").classList.remove("hide");if(o.input)setTimeout(()=>i.focus(),50)})}
 
-let btr={},scan={results:[]},bot={},ms={orders:{}},mo={capital:10000,orders:[]},cfg={bot:{},watchlist:[],profit_target_pct:6},mscan={};
+let blong={},btr={},scan={results:[]},bot={},ms={orders:{}},mo={capital:10000,orders:[]},cfg={bot:{},watchlist:[],profit_target_pct:6},mscan={};
 const guess=()=>{const h=location.hostname.split(".");return h[1]=="github"&&h[2]=="io"?h[0]+"/"+location.pathname.split("/")[1]:""};
 $("gr").value=L.gh_repo||guess();$("gb").value=L.gh_branch||"main";$("gt").value=L.gh_token||"";$("fk").value=L.fh_key||"";
 const CL=x=>String(x||"").replace(/[‎‏‪-‮⁦-⁩\s]/g,"");
@@ -302,7 +314,7 @@ async function commit(p,obj,msg){try{await save(p,obj)}catch(e){toast(e.message)
 const LIVE={};let ws=null,wsSubs=new Set(),liveT=null,liveOK=false;
 const lp=(t,fb)=>LIVE[t]?LIVE[t].p:fb;
 function liveTickers(){const s=new Set();
-  (cfg.watchlist||[]).forEach(t=>s.add(t));(bot.orders||[]).forEach(o=>(o.status=="open"||o.status=="pending")&&s.add(o.ticker));
+  (cfg.watchlist||[]).forEach(t=>s.add(t));(bot.orders||[]).forEach(o=>(o.status=="open"||o.status=="pending")&&s.add(o.ticker));(blong.orders||[]).forEach(o=>(o.status=="open"||o.status=="pending")&&s.add(o.ticker));
   myOrders().forEach(o=>(o.status=="open"||o.status=="pending")&&s.add(o.ticker));
   scan.results.filter(r=>r.nearEntry).forEach(r=>s.add(r.ticker));(scan.rsi2||[]).filter(x=>["signal","near"].includes(x.code)).forEach(x=>s.add(x.ticker));scan.results.forEach(r=>s.size<45&&s.add(r.ticker));(mscan.results||[]).forEach(r=>s.size<50&&s.add(r.ticker));
   return [...s].slice(0,50)}
@@ -316,7 +328,7 @@ function startLive(){try{ws&&ws.close()}catch(e){}ws=null;wsSubs=new Set();liveO
     m.data.forEach(d=>{if(!LIVE[d.s]||d.t>=LIVE[d.s].t)LIVE[d.s]={p:d.p,t:d.t}});clearTimeout(liveT);liveT=setTimeout(renderLive,1200)};
   ws.onclose=()=>{liveOK=false;liveBadge();if(L.fh_key)setTimeout(startLive,8000)};ws.onerror=()=>{}}
 function liveBadge(){const b=$("liveB");if(b)b.className="lb "+(liveOK?"on":"")}
-function renderLive(){if(document.hidden)return;for(const f of [rScan,rMan,()=>rBot(false),()=>rMy(false),rWatch]){try{f()}catch(e){}}}
+function renderLive(){if(document.hidden)return;for(const f of [rScan,rMan,()=>rBot(false),()=>rLong(false),()=>rMy(false),rWatch]){try{f()}catch(e){}}}
 document.addEventListener("visibilitychange",()=>{if(!document.hidden){if(L.fh_key&&(!ws||ws.readyState>1))startLive();loadAll()}});
 function rBt(){const r=btr||{},S=(r.strategies||[]).filter(x=>x.trades);
   if(!S.length){$("btR").innerHTML='<div class="empty">עוד לא הורצה בדיקת עבר. לחץ "הרץ בדיקת עבר".</div>';return}
@@ -357,12 +369,12 @@ async function scanNow(){const b=$("scanNow");if(b.classList.contains("busy"))re
 async function loadAll(){
   $("st").textContent="טוען…";
   try{
-  [scan,bot,ms,mo,mscan,btr]=await Promise.all([rd("latest_scan.json",{results:[]}),rd("demo_portfolio.json",{}),rd("manual_state.json",{orders:{}}),rd("manual_orders.json",{capital:10000,orders:[]}),rd("manual_scan.json",{}),rd(btFile(),{})]);
+  [scan,bot,ms,mo,mscan,btr,blong]=await Promise.all([rd("latest_scan.json",{results:[]}),rd("demo_portfolio.json",{}),rd("manual_state.json",{orders:{}}),rd("manual_orders.json",{capital:10000,orders:[]}),rd("manual_scan.json",{}),rd(btFile(),{}),rd("demo_portfolio_long.json",{})]);
   const c=await rd("config.json",null);if(c)cfg={...cfg,...c};cfg.bot=cfg.bot||{};
   scan=scan||{};scan.results=Array.isArray(scan.results)?scan.results:[];bot=bot&&typeof bot=="object"?bot:{};ms=ms||{};ms.orders=ms.orders||{};mo=mo||{};mo.orders=Array.isArray(mo.orders)?mo.orders:[];mo.capital=mo.capital||10000;mscan=mscan||{};
   $("st").innerHTML=`סריקה אחרונה <bdi dir="ltr">${esc(localStamp(scan.updatedAt))}</bdi> · ${scan.universeCount||scan.results.length} מניות<br>נטען <bdi dir="ltr">${nowHM()}</bdi> · ${SRC}`;
   }catch(e){$("st").textContent="שגיאה בטעינת הנתונים: "+e.message;return}
-  for(const f of [rScan,rBot,rMy,rWatch,rMan,rBt]){try{f()}catch(e){console.error(f.name,e);$("st").textContent+=" · תקלה ב-"+f.name}}subLive()}
+  for(const f of [rScan,rBot,rLong,rMy,rWatch,rMan,rBt]){try{f()}catch(e){console.error(f.name,e);$("st").textContent+=" · תקלה ב-"+f.name}}subLive()}
 
 function card(r0){
   const p=lp(r0.ticker,r0.price),prev=r0.price/(1+(r0.changePct||0)/100),r={...r0,price:p,changePct:LIVE[r0.ticker]?(p/prev-1)*100:r0.changePct,deltaToEntryPct:(r0.entry-p)/p*100};
@@ -444,13 +456,14 @@ function ordRow(o0){const o={...o0},live=lp(o.ticker,o.last_price);if(o.status==
   if(o.status=="pending"&&o.type=="mkt")d=cell("קנייה","בפתיחת המסחר הבאה (16:30)")+cell("איתות ב",USD(o.entry))+(o.rsi2!=null?cell("RSI 2",N(o.rsi2)):"");else if(o.status=="pending")d=cell("שער כניסה",USD(o.entry))+cell("כיוון",o.side=="above"?"עלייה אליו":"ירידה אליו")+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"")+(live?cell("מחיר עכשיו",USD(live)):"");
   else if(done)d=cell("הושקע",USD(o.amount||o.fill*o.shares))+cell("התקבל במכירה",USD((o.amount||o.fill*o.shares)+(o.pnl_dollar||0)))+cell("כניסה",USD(o.fill))+cell("יציאה",USD(o.exit))+(o.fee?cell("עמלות",USD(o.fee)):"")+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+cell("נסגרה",esc(o.closed_at?localStamp(o.closed_at):""));
   else if(!rej)d=cell("הושקע",USD(o.amount||o.fill*o.shares))+cell("שווי עכשיו",USD((live||o.fill)*o.shares))+cell("כניסה",USD(o.fill))+cell("נקנתה",esc(o.opened_at?localStamp(o.opened_at):""))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"");
-  const a=act(o),cap=o.owner=="בוט"?(bot.initial_capital||cfg.bot.initial_capital||10000):(mo.capital||10000);
+  const a=act(o),cap=o.owner=="בוט ארוך"?(blong.initial_capital||10000):o.owner=="בוט"?(bot.initial_capital||cfg.bot.initial_capital||10000):(mo.capital||10000);
   const box=(l,v,c="")=>`<div><small>${l}</small><b class="${c}">${v}</b></div>`;let pb="";
   if(show)pb=box(done?"מחיר יציאה":"מחיר עכשיו",USD(done?o.exit:(live||o.fill)))+box("רווח במניה",PCT(pc),pc>=0?"up":"dn")+box("השפעה על התיק",PCT(pnl/cap*100),pnl>=0?"up":"dn");
   else if(o.status=="pending"&&live){const ch=(live/o.entry-1)*100;pb=box("מחיר עכשיו",USD(live))+box(o.type=="mkt"?"שינוי מהאיתות":"מרחק מהשער",PCT(o.type=="mkt"?ch:(o.entry/live-1)*100),o.type=="mkt"?(ch>=0?"up":"dn"):"")+box("סכום",USD(o.amount))}
   return `<div class="ord ${done||rej?"cl":""}"><div class="oh"><div><span class="t num">${esc(o.ticker)}</span><span class="chip2">${esc(st)}</span></div>
   ${show?`<div class="pl ${pnl>=0?"up":"dn"}">${USDs(pnl)}<small>${PCT(pc)}</small></div>`:""}</div>${pb?`<div class="pb">${pb}</div>`:""}${d?`<div class="od">${d}</div>`:""}${a?`<div class="oa">${a}</div>`:""}</div>`}
-function act(o){if(o.owner=="בוט")return o.status=="open"||o.status=="pending"?`<button class="btn danger sm" onclick="botRemove('${o.ticker}')">הסר מהתיק</button>`:"";
+function act(o){if(o.owner=="בוט ארוך")return o.status=="open"||o.status=="pending"?`<button class="btn danger sm" onclick="longRemove('${o.ticker}')">הסר מהתיק</button>`:"";
+  if(o.owner=="בוט")return o.status=="open"||o.status=="pending"?`<button class="btn danger sm" onclick="botRemove('${o.ticker}')">הסר מהתיק</button>`:"";
   if(o.status=="pending")return `<button class="btn ghost sm" onclick="mTarget(${o.id})">שנה יעד</button><button class="btn danger sm" onclick="mAct(${o.id},'cancel')">בטל פקודה</button>`;
   if(o.status=="open")return `<button class="btn ghost sm" onclick="mTarget(${o.id})">שנה יעד</button><button class="btn danger sm" onclick="mSell(${o.id})">מכור עכשיו</button>`;return ""}
 function kpis(s0,orders){const s={...s0};
@@ -484,6 +497,14 @@ function saveBot(reset){const b=cfg.bot;b.initial_capital=Math.max(100,+$("bc").
 async function resetBot(){if(await ask("איפוס תיק הבוט",{text:"כל העסקאות יימחקו והתיק יתחיל מחדש מההון שהוגדר.",ok:"אפס תיק",danger:true}))saveBot(true)}
 async function botRemove(t){if(!await ask("הסרת "+t,{text:"פוזיציה פתוחה תיסגר במחיר השוק בהרצה הבאה.",ok:"הסר",danger:true}))return;cfg.bot.actions=(cfg.bot.actions||[]).slice(-50);cfg.bot.actions.push({id:String(Date.now()),type:"close",ticker:t});commit("config.json",cfg,"הבקשה נשלחה. המניה תיסגר בהרצה הבאה")}
 
+function botSw(k){document.querySelectorAll("#bsw button").forEach(b=>b.classList.toggle("on",b.dataset.b==k));$("botA").classList.toggle("hide",k!="A");$("botB").classList.toggle("hide",k!="B")}
+const LB=()=>(cfg.bot_long=cfg.bot_long||{enabled:true,initial_capital:10000,max_positions:6,per_trade_pct:16.7,reset_id:"",actions:[]});
+function rLong(inp=true){const b=LB();if(inp){$("lc").value=blong.initial_capital||b.initial_capital||10000;$("lm").value=b.max_positions||6;$("lpt").value=b.per_trade_pct||16.7;$("le").checked=b.enabled!==false}
+  if(!blong.orders){$("longK").innerHTML='<div class="empty" style="grid-column:1/-1">הבוט השני יתחיל לעבוד בהרצה הבאה של הסורק (עד חצי שעה בשעות המסחר).</div>';$("longL").innerHTML="";return}
+  $("longK").innerHTML=kpis({initial_capital:blong.initial_capital,...(blong.summary||{})},blong.orders);$("longL").innerHTML=lists(blong.orders)}
+function saveLong(reset){const b=LB();b.initial_capital=Math.max(100,+$("lc").value||10000);b.max_positions=+$("lm").value||6;b.per_trade_pct=+$("lpt").value||16.7;b.enabled=$("le").checked;if(reset)b.reset_id=String(Date.now());commit("config.json",cfg)}
+async function resetLong(){if(await ask("איפוס תיק בוט המגמה",{text:"כל העסקאות של בוט המגמה יימחקו והתיק יתחיל מחדש.",ok:"אפס תיק",danger:true}))saveLong(true)}
+async function longRemove(t){if(!await ask("הסרת "+t,{text:"פוזיציה פתוחה תיסגר במחיר השוק בהרצה הבאה.",ok:"הסר",danger:true}))return;const b=LB();b.actions=(b.actions||[]).slice(-50);b.actions.push({id:String(Date.now()),type:"close",ticker:t});commit("config.json",cfg,"הבקשה נשלחה. המניה תיסגר בהרצה הבאה")}
 function myOrders(){return mo.orders.filter(i=>!i.cancel).map(i=>({...i,...(ms.orders[i.id]||{status:"pending",side:"",entry:+i.entry,target:+i.target,stop:i.stop}),id:i.id,owner:"ידני"}))}
 function rMy(inp=true){if(inp)$("mc").value=mo.capital;const mine=myOrders();$("myK").innerHTML=kpis({initial_capital:mo.capital,...(ms.summary||{})},mine);$("myL").innerHTML=lists(mine)}
 function saveCap(){mo.capital=Math.max(100,+$("mc").value||10000);commit("manual_orders.json",mo)}

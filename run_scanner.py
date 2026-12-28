@@ -9,6 +9,7 @@ import scanner as sc
 import rsi2lib as R2
 
 CFG, BOT, MORD, MST = "config.json", "demo_portfolio.json", "manual_orders.json", "manual_state.json"
+BOT_LONG = "demo_portfolio_long.json"  # הבוט השני: מגמה ארוכה (צלב הזהב)
 SCAN, MSCAN = "latest_scan.json", "manual_scan.json"
 SP500_FILE = "sp500.json"
 OK, BRK = "מאושר לכניסה", "המתן לפריצה בשער"
@@ -18,6 +19,9 @@ DEF_BOT = {"enabled": True, "initial_capital": 10000, "reset_id": "", "max_posit
            "strategy": "rsi2", "rs_filter": "spy", "rsi2_market_filter": False,
            "gap_up_max": 0.03, "universe": "sp500",
            "rsi2_stop": False}  # בדיקת עבר 5 שנים: בלי סטופ לוס התשואה גבוהה יותר והירידה המקסימלית קטנה יותר
+DEF_LONG = {"enabled": True, "initial_capital": 10000, "reset_id": "", "max_positions": 6,
+            "per_trade_pct": 16.7, "actions": [], "max_hold_days": 250}
+LONG_OWNER = "בוט ארוך"
 EV, _B = [], {}
 
 
@@ -72,7 +76,7 @@ FEE_PCT, FEE_USD = 0.1, 1.0  # כמו בבדיקת העבר: 0.1% עמלה+הח�
 
 def trade_fee(o):
     """עמלות לעסקה של הבוט: 0.1% מהסכום + $1 בקנייה + $1 במכירה. לתיק הידני אין עמלות."""
-    if o.get("owner") != "בוט":
+    if not str(o.get("owner", "")).startswith("בוט"):
         return 0.0
     return round(o["fill"] * o["shares"] * FEE_PCT / 100 + 2 * FEE_USD, 2)
 
@@ -200,7 +204,7 @@ def summarize(orders, cap, ev):
 
 def load_cfg():
     c = jload(CFG, {})
-    return {"bot": {**DEF_BOT, **(c.get("bot") or {})},
+    return {"bot": {**DEF_BOT, **(c.get("bot") or {})}, "bot_long": {**DEF_LONG, **(c.get("bot_long") or {})},
             "watchlist": [str(t).strip().upper() for t in c.get("watchlist", []) if str(t).strip()],
             "profit_target_pct": c.get("profit_target_pct", 6)}
 
@@ -529,6 +533,91 @@ def bot_step(cfg, ev, evaluated):
     jsave(BOT, st)
 
 
+def long_step(cfg, ev):
+    """בוט מגמה ארוכה: קונה בצלב הזהב (ממוצע 50 חוצה למעלה את ממוצע 200) ומוכר בצלב המוות.
+    בבדיקת עבר של 5 שנים על S&P 500: כ-24% בשנה, ירידה מקסימלית כ-23% (עם הטיה לטובה כי הרשימה של היום)."""
+    b = cfg["bot_long"]
+    st = jload(BOT_LONG, {})
+    if "orders" not in st or st.get("reset_id") != b["reset_id"]:
+        st = {"initial_capital": float(b["initial_capital"]), "orders": [], "next_id": 1,
+              "done_actions": [], "reset_id": b["reset_id"], "done": []}
+    cap, orders = float(st["initial_capital"]), st["orders"]
+    for a in b.get("actions", []):
+        if a.get("id") in st["done_actions"]:
+            continue
+        st["done_actions"].append(a.get("id"))
+        for o in orders:
+            if o["ticker"] == str(a.get("ticker", "")).upper():
+                if o["status"] == "open":
+                    close(o, price_of(o["ticker"], ev, o["fill"]), "הוסרה ידנית")
+                elif o["status"] == "pending":
+                    o["status"] = "cancelled"
+    for o in orders:
+        advance(o)
+        if o["status"] == "pending" and time.time() - o["created_ts"] > 3 * 86400:
+            o["status"] = "cancelled"
+    orders[:] = [o for o in orders if o["status"] != "cancelled"]
+
+    tks = universe(cfg)
+    data = completed_daily(tks)  # אותם נתונים כמו הבוט הראשון (נשמרים בזיכרון, בלי הורדה נוספת)
+    if "SPY" in data:
+        now = time.time()
+        sm = {}
+        for t in tks:
+            if t in data:
+                c = data[t]["Close"]
+                sm[t] = (c, c.rolling(50).mean(), c.rolling(200).mean())
+        # יציאה: צלב המוות על נר יומי סגור, או אחרי מקסימום ימי החזקה. מכירה בנר הבא
+        for o in orders:
+            if o["status"] != "open" or o.get("exit_after") or o["ticker"] not in sm:
+                continue
+            c, s50, s200 = sm[o["ticker"]]
+            fill_day = pd.Timestamp(o.get("opened_ts", now), unit="s", tz="UTC").tz_convert("America/New_York").date()
+            held = sum(1 for x in c.index if x.date() >= fill_day)
+            if s50.iloc[-1] < s200.iloc[-1]:
+                o["exit_after"], o["exit_reason"] = now, "צלב המוות: ממוצע 50 ירד מתחת לממוצע 200"
+            elif held >= b.get("max_hold_days", 250):
+                o["exit_after"], o["exit_reason"] = now, "עברה שנה של החזקה"
+        # כניסה: צלב זהב באחד משני הנרות הסגורים האחרונים (אם הרצה אחת התפספסה)
+        if b["enabled"]:
+            ret = pd.Series({t: float(v[0].iloc[-1] / v[0].iloc[-127] - 1) for t, v in sm.items() if len(v[0]) > 130})
+            rank = ret.rank(pct=True)
+            active = {o["ticker"] for o in orders if o["status"] in ("pending", "open")}
+            done = set(st.setdefault("done", []))
+            cands = []
+            for t, (c, s50, s200) in sm.items():
+                if len(c) < 205 or t in active:
+                    continue
+                for k in (-1, -2):
+                    day = str(c.index[k].date())
+                    if s50.iloc[k] > s200.iloc[k] and s50.iloc[k - 1] <= s200.iloc[k - 1] and s50.iloc[-1] > s200.iloc[-1]:
+                        if f"{t}|{day}" not in done:
+                            cands.append((float(rank.get(t, 0) or 0), t, float(c.iloc[-1]), day))
+                        break
+            cands.sort(key=lambda x: -x[0])  # החזקות ביותר בחצי השנה האחרונה קודם, כמו בבדיקת העבר
+            per = round(cap * b["per_trade_pct"] / 100, 2)
+            for rk, t, px, day in cands:
+                done.add(f"{t}|{day}")
+                if len(active) >= b["max_positions"]:
+                    continue
+                amt = min(per, cash_of(orders, cap))
+                if amt < 100:
+                    continue
+                orders.append({"id": st["next_id"], "owner": LONG_OWNER, "ticker": t, "status": "pending", "type": "mkt",
+                               "strategy": "golden", "side": "market", "entry": round(px, 2), "target": None, "stop": 0,
+                               "amount": round(amt, 2), "created_ts": now, "trail": False, "created_at": stamp(),
+                               "signal_day": day, "rank": round(rk * 100)})
+                st["next_id"] += 1
+                active.add(t)
+                EV.append(f"📌 [{LONG_OWNER}] <b>{t}</b> צלב הזהב — קנייה בפתיחת הנר הבא")
+            st["done"] = sorted(done)[-1000:]
+    done_o = [o for o in orders if o["status"] == "closed"][-200:]
+    st["orders"] = [o for o in orders if o["status"] != "closed"] + done_o
+    st["summary"] = summarize(st["orders"], cap, ev)
+    st["strategy"] = "צלב הזהב: קנייה כשממוצע 50 חוצה למעלה את ממוצע 200, מכירה כשהוא חוצה למטה"
+    jsave(BOT_LONG, st)
+
+
 def manual_step(ev):
     mo = jload(MORD, {"capital": 10000, "orders": []})
     ms = jload(MST, {"orders": {}})
@@ -613,7 +702,8 @@ def main():
                  "universeCount": len(universe(cfg))})
 
     import traceback
-    for name, fn in (("bot", lambda: bot_step(cfg, ev, evaluated)), ("manual", lambda: manual_step(ev))):
+    for name, fn in (("bot", lambda: bot_step(cfg, ev, evaluated)), ("long", lambda: long_step(cfg, ev)),
+                     ("manual", lambda: manual_step(ev))):
         try:
             fn()
         except Exception:
