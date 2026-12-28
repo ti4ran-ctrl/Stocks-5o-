@@ -1,9 +1,9 @@
 {
-  "updatedAt": "28/12 20:48 UTC",
+  "updatedAt": "28/12 20:55 UTC",
   "years": 4.9,
   "from": "2022-02-01",
   "to": "2026-12-28",
-  "tickers": 499,
+  "tickers": 500,
   "spy_return": 74.2,
   "spy_cagr": 12.0,
   "spy_dd": -22.1,
@@ -12,11 +12,11 @@
     "ret": 92.8,
     "cagr": 14.4,
     "dd": -18.9,
-    "n": 491
+    "n": 492
   },
-  "runtime_sec": 131,
+  "runtime_sec": 42,
   "cost": 0.1,
-  "earn_tickers": 486,
+  "earn_tickers": 500,
   "notes": [
     "דוחות מ-Yahoo: תאריך, ציפיית הרווח והרווח בפועל",
     "קנייה רק בפתיחה שאחרי יום התגובה לדוח (דוח אחרי הסגירה -> התגובה למחרת)",
@@ -30,40 +30,40 @@
       "key": "beat5_20",
       "name": "דוח טוב + עלייה: החזקה 20 ימים",
       "desc": "רווח גבוה ב-5%+ מהציפיות, והמניה עלתה 2%+ ביום התגובה. קנייה למחרת, מכירה אחרי 20 ימי מסחר (חודש)",
-      "trades": 2151,
-      "win_rate": 55.5,
+      "trades": 2209,
+      "win_rate": 55.9,
       "avg_win": 7.73,
-      "avg_loss": -5.91,
-      "expectancy": 1.66,
-      "profit_factor": 1.63,
+      "avg_loss": -5.9,
+      "expectancy": 1.72,
+      "profit_factor": 1.66,
       "avg_days": 19.0,
-      "portfolio_return": 357.1,
-      "max_drawdown": -29.4,
+      "portfolio_return": 380.0,
+      "max_drawdown": -33.8,
       "by_year": {
         "2022": {
-          "trades": 405,
-          "win_rate": 54.8,
-          "avg": 1.06
+          "trades": 417,
+          "win_rate": 54.7,
+          "avg": 0.98
         },
         "2023": {
-          "trades": 436,
-          "win_rate": 50.5,
-          "avg": 1.47
+          "trades": 449,
+          "win_rate": 51.0,
+          "avg": 1.54
         },
         "2024": {
-          "trades": 442,
-          "win_rate": 65.2,
-          "avg": 3.4
+          "trades": 458,
+          "win_rate": 65.5,
+          "avg": 3.55
         },
         "2025": {
-          "trades": 400,
-          "win_rate": 59.5,
-          "avg": 1.33
+          "trades": 409,
+          "win_rate": 60.1,
+          "avg": 1.41
         },
         "2026": {
-          "trades": 468,
-          "win_rate": 48.3,
-          "avg": 1.0
+          "trades": 476,
+          "win_rate": 48.7,
+          "avg": 1.04
         }
       },
       "best_tickers": [
@@ -288,60 +288,60 @@
         }
       ],
       "p6": {
-        "final": 16426.0,
-        "ret": 64.3,
-        "cagr": 10.7,
-        "dd": -19.6,
+        "final": 17573.0,
+        "ret": 75.7,
+        "cagr": 12.2,
+        "dd": -18.9,
         "taken": 314,
-        "win_rate": 54.8
+        "win_rate": 55.7
       },
       "p10": {
-        "final": 14375.0,
-        "ret": 43.8,
-        "cagr": 7.7,
-        "dd": -17.6,
-        "taken": 469,
-        "win_rate": 54.2
+        "final": 15190.0,
+        "ret": 51.9,
+        "cagr": 8.9,
+        "dd": -17.8,
+        "taken": 470,
+        "win_rate": 54.9
       }
     },
     {
       "key": "beat5_60",
       "name": "דוח טוב + עלייה: החזקה 60 ימים",
       "desc": "אותו איתות, החזקה של 60 ימי מסחר (עד הדוח הבא בערך)",
-      "trades": 1927,
-      "win_rate": 58.2,
-      "avg_win": 14.54,
-      "avg_loss": -10.83,
-      "expectancy": 3.92,
-      "profit_factor": 1.87,
+      "trades": 1981,
+      "win_rate": 58.6,
+      "avg_win": 14.5,
+      "avg_loss": -10.84,
+      "expectancy": 4.0,
+      "profit_factor": 1.89,
       "avg_days": 59.0,
-      "portfolio_return": 756.2,
-      "max_drawdown": -111.1,
+      "portfolio_return": 791.7,
+      "max_drawdown": -119.0,
       "by_year": {
         "2022": {
-          "trades": 283,
-          "win_rate": 36.4,
-          "avg": -3.69
+          "trades": 290,
+          "win_rate": 36.2,
+          "avg": -3.87
         },
         "2023": {
-          "trades": 399,
-          "win_rate": 53.9,
-          "avg": 3.11
+          "trades": 414,
+          "win_rate": 54.3,
+          "avg": 3.16
         },
         "2024": {
-          "trades": 430,
-          "win_rate": 77.0,
-          "avg": 8.76
+          "trades": 443,
+          "win_rate": 77.7,
+          "avg": 8.87
         },
         "2025": {
-          "trades": 362,
-          "win_rate": 60.2,
-          "avg": 5.02
+          "trades": 373,
+          "win_rate": 60.9,
+          "avg": 5.27
         },
         "2026": {
-          "trades": 453,
-          "win_rate": 56.1,
-          "avg": 3.93
+          "trades": 461,
+          "win_rate": 56.2,
+          "avg": 3.98
         }
       },
       "best_tickers": [
@@ -404,8 +404,8 @@
           "in": "2026-10-02",
           "out": "2026-12-28",
           "entry": 1107.18,
-          "exit": 742.86,
-          "pct": -33.0,
+          "exit": 749.03,
+          "pct": -32.45,
           "days": 59,
           "reason": "זמן",
           "prio": 5.03
@@ -566,60 +566,60 @@
         }
       ],
       "p6": {
-        "final": 16548.0,
-        "ret": 65.5,
-        "cagr": 10.9,
+        "final": 15602.0,
+        "ret": 56.0,
+        "cagr": 9.5,
         "dd": -28.2,
         "taken": 114,
-        "win_rate": 63.2
+        "win_rate": 62.3
       },
       "p10": {
-        "final": 14916.0,
-        "ret": 49.2,
-        "cagr": 8.5,
-        "dd": -26.8,
+        "final": 14839.0,
+        "ret": 48.4,
+        "cagr": 8.4,
+        "dd": -26.4,
         "taken": 190,
-        "win_rate": 60.5
+        "win_rate": 61.1
       }
     },
     {
       "key": "beat10_gap_vol",
       "name": "הפתעה גדולה + קפיצה במחזור כפול",
       "desc": "רווח גבוה ב-10%+ מהציפיות, קפיצה של 4%+ ומחזור פי 2 מהרגיל. החזקה 20 ימים",
-      "trades": 792,
-      "win_rate": 54.5,
-      "avg_win": 8.77,
-      "avg_loss": -6.37,
-      "expectancy": 1.88,
-      "profit_factor": 1.65,
+      "trades": 813,
+      "win_rate": 54.7,
+      "avg_win": 8.75,
+      "avg_loss": -6.32,
+      "expectancy": 1.93,
+      "profit_factor": 1.67,
       "avg_days": 19.0,
-      "portfolio_return": 149.2,
-      "max_drawdown": -16.0,
+      "portfolio_return": 156.9,
+      "max_drawdown": -15.4,
       "by_year": {
         "2022": {
-          "trades": 128,
-          "win_rate": 53.1,
-          "avg": 0.63
+          "trades": 131,
+          "win_rate": 53.4,
+          "avg": 0.6
         },
         "2023": {
-          "trades": 179,
-          "win_rate": 52.5,
-          "avg": 2.55
+          "trades": 182,
+          "win_rate": 52.2,
+          "avg": 2.51
         },
         "2024": {
-          "trades": 188,
-          "win_rate": 68.6,
-          "avg": 4.17
+          "trades": 197,
+          "win_rate": 68.5,
+          "avg": 4.34
         },
         "2025": {
-          "trades": 141,
-          "win_rate": 50.4,
-          "avg": -0.79
+          "trades": 142,
+          "win_rate": 50.7,
+          "avg": -0.76
         },
         "2026": {
-          "trades": 156,
-          "win_rate": 44.9,
-          "avg": 1.82
+          "trades": 161,
+          "win_rate": 45.3,
+          "avg": 1.77
         }
       },
       "best_tickers": [
@@ -832,72 +832,72 @@
           "prio": 23.54
         },
         {
-          "ticker": "NCLH",
+          "ticker": "TXT",
           "in": "2026-10-30",
           "out": "2026-11-27",
-          "entry": 17.91,
-          "exit": 16.97,
-          "pct": -5.35,
+          "entry": 87.2,
+          "exit": 82.11,
+          "pct": -5.94,
           "days": 19,
           "reason": "זמן",
-          "prio": 19.06
+          "prio": 21.83
         }
       ],
       "p6": {
-        "final": 19269.0,
-        "ret": 92.7,
-        "cagr": 14.4,
+        "final": 18963.0,
+        "ret": 89.6,
+        "cagr": 14.0,
         "dd": -16.9,
         "taken": 255,
-        "win_rate": 54.9
+        "win_rate": 54.1
       },
       "p10": {
-        "final": 15755.0,
-        "ret": 57.5,
-        "cagr": 9.8,
-        "dd": -17.3,
-        "taken": 364,
-        "win_rate": 53.8
+        "final": 15830.0,
+        "ret": 58.3,
+        "cagr": 9.9,
+        "dd": -17.2,
+        "taken": 365,
+        "win_rate": 54.8
       }
     },
     {
       "key": "beat10_stop",
       "name": "הפתעה גדולה + קפיצה, עם סטופ",
       "desc": "כמו הקודם, עם סטופ לוס של 2 ATR",
-      "trades": 792,
-      "win_rate": 46.5,
-      "avg_win": 9.33,
-      "avg_loss": -5.94,
-      "expectancy": 1.15,
-      "profit_factor": 1.36,
+      "trades": 813,
+      "win_rate": 46.6,
+      "avg_win": 9.32,
+      "avg_loss": -5.9,
+      "expectancy": 1.19,
+      "profit_factor": 1.38,
       "avg_days": 14.0,
-      "portfolio_return": 91.2,
-      "max_drawdown": -23.7,
+      "portfolio_return": 96.9,
+      "max_drawdown": -24.1,
       "by_year": {
         "2022": {
-          "trades": 129,
-          "win_rate": 46.5,
-          "avg": -0.32
+          "trades": 132,
+          "win_rate": 47.0,
+          "avg": -0.33
         },
         "2023": {
-          "trades": 178,
-          "win_rate": 44.9,
-          "avg": 1.88
+          "trades": 181,
+          "win_rate": 44.8,
+          "avg": 1.85
         },
         "2024": {
-          "trades": 193,
+          "trades": 202,
           "win_rate": 55.4,
-          "avg": 2.36
+          "avg": 2.56
         },
         "2025": {
-          "trades": 137,
-          "win_rate": 43.8,
-          "avg": -0.16
+          "trades": 138,
+          "win_rate": 44.2,
+          "avg": -0.13
         },
         "2026": {
-          "trades": 155,
+          "trades": 160,
           "win_rate": 39.4,
-          "avg": 1.2
+          "avg": 1.11
         }
       },
       "best_tickers": [
@@ -1110,72 +1110,72 @@
           "prio": 56.61
         },
         {
-          "ticker": "ABNB",
-          "in": "2026-11-09",
-          "out": "2026-11-11",
-          "entry": 192.72,
-          "exit": 179.4,
-          "pct": -7.01,
-          "days": 2,
+          "ticker": "TXT",
+          "in": "2026-10-30",
+          "out": "2026-11-16",
+          "entry": 87.2,
+          "exit": 82.63,
+          "pct": -5.34,
+          "days": 11,
           "reason": "סטופ",
-          "prio": 10.99
+          "prio": 21.83
         }
       ],
       "p6": {
-        "final": 15062.0,
-        "ret": 50.6,
-        "cagr": 8.7,
-        "dd": -20.9,
+        "final": 15967.0,
+        "ret": 59.7,
+        "cagr": 10.1,
+        "dd": -19.3,
         "taken": 319,
-        "win_rate": 46.7
+        "win_rate": 47.3
       },
       "p10": {
-        "final": 12888.0,
-        "ret": 28.9,
-        "cagr": 5.3,
-        "dd": -21.0,
+        "final": 13523.0,
+        "ret": 35.2,
+        "cagr": 6.4,
+        "dd": -20.4,
         "taken": 449,
-        "win_rate": 45.2
+        "win_rate": 46.3
       }
     },
     {
       "key": "beat_any_5",
       "name": "כל דוח מעל הציפיות: החזקה 5 ימים",
       "desc": "כל דוח שהרווח בו מעל הציפיות, בלי תנאי על המחיר. החזקה שבוע",
-      "trades": 4217,
-      "win_rate": 52.0,
-      "avg_win": 3.55,
-      "avg_loss": -3.36,
-      "expectancy": 0.23,
-      "profit_factor": 1.14,
+      "trades": 4333,
+      "win_rate": 51.9,
+      "avg_win": 3.56,
+      "avg_loss": -3.35,
+      "expectancy": 0.24,
+      "profit_factor": 1.15,
       "avg_days": 4.0,
-      "portfolio_return": 98.0,
-      "max_drawdown": -49.9,
+      "portfolio_return": 102.1,
+      "max_drawdown": -53.0,
       "by_year": {
         "2022": {
-          "trades": 784,
+          "trades": 809,
           "win_rate": 54.5,
-          "avg": 0.37
+          "avg": 0.35
         },
         "2023": {
-          "trades": 847,
-          "win_rate": 46.9,
-          "avg": -0.12
+          "trades": 869,
+          "win_rate": 47.1,
+          "avg": -0.07
         },
         "2024": {
-          "trades": 859,
-          "win_rate": 52.9,
+          "trades": 887,
+          "win_rate": 52.5,
           "avg": 0.38
         },
         "2025": {
-          "trades": 840,
-          "win_rate": 55.5,
+          "trades": 863,
+          "win_rate": 55.4,
           "avg": 0.3
         },
         "2026": {
-          "trades": 887,
-          "win_rate": 50.3,
-          "avg": 0.24
+          "trades": 905,
+          "win_rate": 50.2,
+          "avg": 0.23
         }
       },
       "best_tickers": [
@@ -1239,7 +1239,7 @@
           "out": "2026-12-28",
           "entry": 31.24,
           "exit": 29.82,
-          "pct": -4.64,
+          "pct": -4.66,
           "days": 4,
           "reason": "זמן",
           "prio": 8.21
@@ -1400,60 +1400,60 @@
         }
       ],
       "p6": {
-        "final": 11053.0,
-        "ret": 10.5,
-        "cagr": 2.1,
-        "dd": -25.6,
-        "taken": 1141,
-        "win_rate": 51.2
+        "final": 12104.0,
+        "ret": 21.0,
+        "cagr": 4.0,
+        "dd": -24.3,
+        "taken": 1152,
+        "win_rate": 51.8
       },
       "p10": {
-        "final": 8648.0,
-        "ret": -13.5,
-        "cagr": -2.9,
-        "dd": -27.9,
-        "taken": 1597,
-        "win_rate": 50.8
+        "final": 9225.0,
+        "ret": -7.8,
+        "cagr": -1.6,
+        "dd": -24.6,
+        "taken": 1619,
+        "win_rate": 51.4
       }
     },
     {
       "key": "gap_only",
       "name": "קפיצה ביום הדוח (בלי לבדוק את המספרים)",
       "desc": "המניה קפצה 5%+ במחזור כפול ביום התגובה לדוח, בלי קשר להפתעה. החזקה 20 ימים",
-      "trades": 1435,
-      "win_rate": 55.3,
-      "avg_win": 8.1,
-      "avg_loss": -6.14,
-      "expectancy": 1.74,
-      "profit_factor": 1.63,
+      "trades": 1472,
+      "win_rate": 55.4,
+      "avg_win": 8.08,
+      "avg_loss": -6.1,
+      "expectancy": 1.76,
+      "profit_factor": 1.65,
       "avg_days": 19.0,
-      "portfolio_return": 249.5,
-      "max_drawdown": -21.8,
+      "portfolio_return": 259.2,
+      "max_drawdown": -22.2,
       "by_year": {
         "2022": {
-          "trades": 213,
+          "trades": 217,
           "win_rate": 49.8,
-          "avg": 0.5
+          "avg": 0.45
         },
         "2023": {
-          "trades": 298,
-          "win_rate": 56.0,
-          "avg": 2.88
+          "trades": 303,
+          "win_rate": 56.1,
+          "avg": 2.85
         },
         "2024": {
-          "trades": 336,
-          "win_rate": 67.9,
-          "avg": 3.76
+          "trades": 349,
+          "win_rate": 67.3,
+          "avg": 3.82
         },
         "2025": {
-          "trades": 282,
-          "win_rate": 53.9,
-          "avg": 0.05
+          "trades": 286,
+          "win_rate": 54.2,
+          "avg": 0.08
         },
         "2026": {
-          "trades": 306,
-          "win_rate": 46.1,
-          "avg": 0.84
+          "trades": 317,
+          "win_rate": 46.7,
+          "avg": 0.87
         }
       },
       "best_tickers": [
@@ -1543,6 +1543,17 @@
           "days": 19,
           "reason": "זמן",
           "prio": 8.21
+        },
+        {
+          "ticker": "TJX",
+          "in": "2026-11-19",
+          "out": "2026-12-17",
+          "entry": 138.59,
+          "exit": 138.8,
+          "pct": 0.05,
+          "days": 19,
+          "reason": "זמן",
+          "prio": -0.07
         },
         {
           "ticker": "TSN",
@@ -1664,74 +1675,63 @@
           "days": 19,
           "reason": "זמן",
           "prio": 48.29
-        },
-        {
-          "ticker": "PRU",
-          "in": "2026-11-05",
-          "out": "2026-12-03",
-          "entry": 126.5,
-          "exit": 119.37,
-          "pct": -5.74,
-          "days": 19,
-          "reason": "זמן",
-          "prio": 13.64
         }
       ],
       "p6": {
-        "final": 22727.0,
-        "ret": 127.3,
-        "cagr": 18.3,
-        "dd": -16.5,
-        "taken": 301,
-        "win_rate": 57.5
+        "final": 23105.0,
+        "ret": 131.1,
+        "cagr": 18.7,
+        "dd": -14.9,
+        "taken": 302,
+        "win_rate": 57.9
       },
       "p10": {
-        "final": 18165.0,
-        "ret": 81.6,
-        "cagr": 13.0,
+        "final": 17993.0,
+        "ret": 79.9,
+        "cagr": 12.8,
         "dd": -14.6,
-        "taken": 452,
-        "win_rate": 55.5
+        "taken": 453,
+        "win_rate": 55.0
       }
     },
     {
       "key": "top30_nostop",
       "name": "הבוט היום (להשוואה, אותה תקופה)",
       "desc": "תיקון במגמה: RSI2<10, 30% החזקות, בלי סטופ",
-      "trades": 7123,
-      "win_rate": 64.5,
+      "trades": 7134,
+      "win_rate": 64.6,
       "avg_win": 2.67,
       "avg_loss": -3.47,
-      "expectancy": 0.49,
-      "profit_factor": 1.4,
+      "expectancy": 0.5,
+      "profit_factor": 1.41,
       "avg_days": 3.9,
-      "portfolio_return": 351.0,
-      "max_drawdown": -50.4,
+      "portfolio_return": 354.2,
+      "max_drawdown": -49.7,
       "by_year": {
         "2022": {
-          "trades": 1188,
-          "win_rate": 63.1,
-          "avg": 0.0
+          "trades": 1191,
+          "win_rate": 63.2,
+          "avg": 0.02
         },
         "2023": {
-          "trades": 1521,
+          "trades": 1522,
           "win_rate": 62.7,
           "avg": 0.23
         },
         "2024": {
-          "trades": 1391,
+          "trades": 1392,
           "win_rate": 64.7,
           "avg": 0.71
         },
         "2025": {
           "trades": 1421,
-          "win_rate": 68.4,
-          "avg": 0.8
+          "win_rate": 68.5,
+          "avg": 0.81
         },
         "2026": {
-          "trades": 1602,
-          "win_rate": 63.1,
-          "avg": 0.65
+          "trades": 1608,
+          "win_rate": 63.2,
+          "avg": 0.64
         }
       },
       "best_tickers": [
@@ -1798,7 +1798,7 @@
           "pct": -2.35,
           "days": 6,
           "reason": "התאוששות",
-          "prio": 0.7915831663326653
+          "prio": 0.792
         },
         {
           "ticker": "ZBH",
@@ -1809,7 +1809,7 @@
           "pct": 0.64,
           "days": 9,
           "reason": "התאוששות",
-          "prio": 0.8176352705410822
+          "prio": 0.818
         },
         {
           "ticker": "AVY",
@@ -1820,7 +1820,7 @@
           "pct": -3.4,
           "days": 9,
           "reason": "התאוששות",
-          "prio": 0.7474949899799599
+          "prio": 0.746
         },
         {
           "ticker": "ROIV",
@@ -1831,7 +1831,7 @@
           "pct": -2.98,
           "days": 8,
           "reason": "התאוששות",
-          "prio": 0.9759519038076152
+          "prio": 0.976
         },
         {
           "ticker": "LLY",
@@ -1842,7 +1842,7 @@
           "pct": -2.92,
           "days": 8,
           "reason": "התאוששות",
-          "prio": 0.7895791583166333
+          "prio": 0.79
         },
         {
           "ticker": "COR",
@@ -1853,7 +1853,7 @@
           "pct": 4.57,
           "days": 4,
           "reason": "התאוששות",
-          "prio": 0.8517034068136272
+          "prio": 0.852
         },
         {
           "ticker": "AWK",
@@ -1864,7 +1864,7 @@
           "pct": 0.44,
           "days": 5,
           "reason": "התאוששות",
-          "prio": 0.8637274549098196
+          "prio": 0.864
         },
         {
           "ticker": "ACN",
@@ -1875,7 +1875,7 @@
           "pct": -4.48,
           "days": 6,
           "reason": "התאוששות",
-          "prio": 0.9759519038076152
+          "prio": 0.976
         },
         {
           "ticker": "VRSK",
@@ -1886,7 +1886,7 @@
           "pct": 0.65,
           "days": 2,
           "reason": "התאוששות",
-          "prio": 0.779559118236473
+          "prio": 0.78
         },
         {
           "ticker": "MAS",
@@ -1897,7 +1897,7 @@
           "pct": -7.52,
           "days": 7,
           "reason": "התאוששות",
-          "prio": 0.7274549098196392
+          "prio": 0.726
         },
         {
           "ticker": "JNJ",
@@ -1908,7 +1908,7 @@
           "pct": 1.61,
           "days": 2,
           "reason": "התאוששות",
-          "prio": 0.7154308617234469
+          "prio": 0.714
         },
         {
           "ticker": "FOX",
@@ -1919,7 +1919,7 @@
           "pct": 5.07,
           "days": 4,
           "reason": "התאוששות",
-          "prio": 0.9198396793587175
+          "prio": 0.92
         },
         {
           "ticker": "FOXA",
@@ -1930,7 +1930,7 @@
           "pct": 4.4,
           "days": 4,
           "reason": "התאוששות",
-          "prio": 0.9298597194388778
+          "prio": 0.93
         },
         {
           "ticker": "CMG",
@@ -1941,7 +1941,7 @@
           "pct": 4.72,
           "days": 3,
           "reason": "התאוששות",
-          "prio": 0.7134268537074149
+          "prio": 0.712
         },
         {
           "ticker": "BALL",
@@ -1952,24 +1952,1136 @@
           "pct": -2.18,
           "days": 8,
           "reason": "התאוששות",
-          "prio": 0.781563126252505
+          "prio": 0.782
         }
       ],
       "p6": {
-        "final": 33184.0,
-        "ret": 231.8,
+        "final": 33139.0,
+        "ret": 231.4,
         "cagr": 27.8,
-        "dd": -20.2,
+        "dd": -20.3,
         "taken": 1477,
         "win_rate": 64.2
       },
       "p10": {
-        "final": 19882.0,
+        "final": 19880.0,
         "ret": 98.8,
         "cagr": 15.1,
         "dd": -20.1,
-        "taken": 2239,
+        "taken": 2238,
         "win_rate": 63.4
+      }
+    },
+    {
+      "key": "combo_bot_first",
+      "name": "שילוב: הבוט קודם, דוחות במקום פנוי",
+      "desc": "הבוט כרגיל; כשנשאר מקום פנוי בתיק קונים גם מניה שקפצה 5%+ במחזור כפול אחרי דוח (החזקה 20 ימים)",
+      "trades": 8606,
+      "win_rate": 63.0,
+      "avg_win": 3.49,
+      "avg_loss": -4.01,
+      "expectancy": 0.71,
+      "profit_factor": 1.48,
+      "avg_days": 6.5,
+      "portfolio_return": 613.4,
+      "max_drawdown": -59.0,
+      "by_year": {
+        "2022": {
+          "trades": 1408,
+          "win_rate": 61.2,
+          "avg": 0.08
+        },
+        "2023": {
+          "trades": 1825,
+          "win_rate": 61.6,
+          "avg": 0.67
+        },
+        "2024": {
+          "trades": 1741,
+          "win_rate": 65.2,
+          "avg": 1.33
+        },
+        "2025": {
+          "trades": 1707,
+          "win_rate": 66.1,
+          "avg": 0.69
+        },
+        "2026": {
+          "trades": 1925,
+          "win_rate": 60.5,
+          "avg": 0.68
+        }
+      },
+      "best_tickers": [
+        [
+          "PLTR",
+          216.5,
+          35
+        ],
+        [
+          "BE",
+          199.8,
+          26
+        ],
+        [
+          "SMCI",
+          167.9,
+          37
+        ],
+        [
+          "LITE",
+          143.8,
+          18
+        ],
+        [
+          "VRT",
+          140.5,
+          37
+        ]
+      ],
+      "worst_tickers": [
+        [
+          "ABNB",
+          -78.1,
+          15
+        ],
+        [
+          "VEEV",
+          -58.9,
+          24
+        ],
+        [
+          "DOW",
+          -49.6,
+          11
+        ],
+        [
+          "ZBRA",
+          -48.2,
+          18
+        ],
+        [
+          "NTAP",
+          -40.4,
+          24
+        ]
+      ],
+      "last_trades": [
+        {
+          "ticker": "CLX",
+          "in": "2026-12-17",
+          "out": "2026-12-28",
+          "entry": 107.69,
+          "exit": 105.27,
+          "pct": -2.35,
+          "days": 6,
+          "reason": "התאוששות",
+          "prio": 10.000792
+        },
+        {
+          "ticker": "HPQ",
+          "in": "2026-11-27",
+          "out": "2026-12-24",
+          "entry": 30.74,
+          "exit": 32.94,
+          "pct": 7.05,
+          "days": 19,
+          "reason": "זמן",
+          "prio": 0.012039999999999999
+        },
+        {
+          "ticker": "ZBH",
+          "in": "2026-12-11",
+          "out": "2026-12-24",
+          "entry": 105.22,
+          "exit": 106.0,
+          "pct": 0.64,
+          "days": 9,
+          "reason": "התאוששות",
+          "prio": 10.000818
+        },
+        {
+          "ticker": "AVY",
+          "in": "2026-12-11",
+          "out": "2026-12-24",
+          "entry": 180.49,
+          "exit": 174.53,
+          "pct": -3.4,
+          "days": 9,
+          "reason": "התאוששות",
+          "prio": 10.000746
+        },
+        {
+          "ticker": "DLTR",
+          "in": "2026-11-25",
+          "out": "2026-12-23",
+          "entry": 155.2,
+          "exit": 148.06,
+          "pct": -4.7,
+          "days": 19,
+          "reason": "זמן",
+          "prio": 0.02543
+        },
+        {
+          "ticker": "ROIV",
+          "in": "2026-12-11",
+          "out": "2026-12-23",
+          "entry": 43.43,
+          "exit": 42.18,
+          "pct": -2.98,
+          "days": 8,
+          "reason": "התאוששות",
+          "prio": 10.000976
+        },
+        {
+          "ticker": "LLY",
+          "in": "2026-12-11",
+          "out": "2026-12-23",
+          "entry": 1368.0,
+          "exit": 1329.41,
+          "pct": -2.92,
+          "days": 8,
+          "reason": "התאוששות",
+          "prio": 10.00079
+        },
+        {
+          "ticker": "COR",
+          "in": "2026-12-17",
+          "out": "2026-12-23",
+          "entry": 345.37,
+          "exit": 361.49,
+          "pct": 4.57,
+          "days": 4,
+          "reason": "התאוששות",
+          "prio": 10.000852
+        },
+        {
+          "ticker": "AWK",
+          "in": "2026-12-16",
+          "out": "2026-12-23",
+          "entry": 153.17,
+          "exit": 153.99,
+          "pct": 0.44,
+          "days": 5,
+          "reason": "התאוששות",
+          "prio": 10.000864
+        },
+        {
+          "ticker": "ACN",
+          "in": "2026-12-15",
+          "out": "2026-12-23",
+          "entry": 234.46,
+          "exit": 224.19,
+          "pct": -4.48,
+          "days": 6,
+          "reason": "התאוששות",
+          "prio": 10.000976
+        },
+        {
+          "ticker": "VRSK",
+          "in": "2026-12-18",
+          "out": "2026-12-22",
+          "entry": 208.44,
+          "exit": 210.01,
+          "pct": 0.65,
+          "days": 2,
+          "reason": "התאוששות",
+          "prio": 10.00078
+        },
+        {
+          "ticker": "MAS",
+          "in": "2026-12-11",
+          "out": "2026-12-22",
+          "entry": 83.43,
+          "exit": 77.24,
+          "pct": -7.52,
+          "days": 7,
+          "reason": "התאוששות",
+          "prio": 10.000726
+        },
+        {
+          "ticker": "JNJ",
+          "in": "2026-12-18",
+          "out": "2026-12-22",
+          "entry": 252.88,
+          "exit": 257.2,
+          "pct": 1.61,
+          "days": 2,
+          "reason": "התאוששות",
+          "prio": 10.000714
+        },
+        {
+          "ticker": "FOX",
+          "in": "2026-12-16",
+          "out": "2026-12-22",
+          "entry": 61.45,
+          "exit": 64.63,
+          "pct": 5.07,
+          "days": 4,
+          "reason": "התאוששות",
+          "prio": 10.00092
+        },
+        {
+          "ticker": "FOXA",
+          "in": "2026-12-16",
+          "out": "2026-12-22",
+          "entry": 69.01,
+          "exit": 72.11,
+          "pct": 4.4,
+          "days": 4,
+          "reason": "התאוששות",
+          "prio": 10.00093
+        }
+      ],
+      "p6": {
+        "final": 32330.0,
+        "ret": 223.3,
+        "cagr": 27.2,
+        "dd": -22.4,
+        "taken": 1132,
+        "win_rate": 62.9
+      },
+      "p10": {
+        "final": 21770.0,
+        "ret": 117.7,
+        "cagr": 17.3,
+        "dd": -21.1,
+        "taken": 1753,
+        "win_rate": 62.2
+      }
+    },
+    {
+      "key": "combo_earn_first",
+      "name": "שילוב: דוחות קודם, הבוט במקום פנוי",
+      "desc": "קפיצה אחרי דוח מקבלת עדיפות; שאר המקומות לאיתותי הבוט",
+      "trades": 8606,
+      "win_rate": 63.0,
+      "avg_win": 3.49,
+      "avg_loss": -4.01,
+      "expectancy": 0.71,
+      "profit_factor": 1.48,
+      "avg_days": 6.5,
+      "portfolio_return": 613.4,
+      "max_drawdown": -59.0,
+      "by_year": {
+        "2022": {
+          "trades": 1408,
+          "win_rate": 61.2,
+          "avg": 0.08
+        },
+        "2023": {
+          "trades": 1825,
+          "win_rate": 61.6,
+          "avg": 0.67
+        },
+        "2024": {
+          "trades": 1741,
+          "win_rate": 65.2,
+          "avg": 1.33
+        },
+        "2025": {
+          "trades": 1707,
+          "win_rate": 66.1,
+          "avg": 0.69
+        },
+        "2026": {
+          "trades": 1925,
+          "win_rate": 60.5,
+          "avg": 0.68
+        }
+      },
+      "best_tickers": [
+        [
+          "PLTR",
+          216.5,
+          35
+        ],
+        [
+          "BE",
+          199.8,
+          26
+        ],
+        [
+          "SMCI",
+          167.9,
+          37
+        ],
+        [
+          "LITE",
+          143.8,
+          18
+        ],
+        [
+          "VRT",
+          140.5,
+          37
+        ]
+      ],
+      "worst_tickers": [
+        [
+          "ABNB",
+          -78.1,
+          15
+        ],
+        [
+          "VEEV",
+          -58.9,
+          24
+        ],
+        [
+          "DOW",
+          -49.6,
+          11
+        ],
+        [
+          "ZBRA",
+          -48.2,
+          18
+        ],
+        [
+          "NTAP",
+          -40.4,
+          24
+        ]
+      ],
+      "last_trades": [
+        {
+          "ticker": "CLX",
+          "in": "2026-12-17",
+          "out": "2026-12-28",
+          "entry": 107.69,
+          "exit": 105.27,
+          "pct": -2.35,
+          "days": 6,
+          "reason": "התאוששות",
+          "prio": 0.0007920000000000001
+        },
+        {
+          "ticker": "HPQ",
+          "in": "2026-11-27",
+          "out": "2026-12-24",
+          "entry": 30.74,
+          "exit": 32.94,
+          "pct": 7.05,
+          "days": 19,
+          "reason": "זמן",
+          "prio": 10.01204
+        },
+        {
+          "ticker": "ZBH",
+          "in": "2026-12-11",
+          "out": "2026-12-24",
+          "entry": 105.22,
+          "exit": 106.0,
+          "pct": 0.64,
+          "days": 9,
+          "reason": "התאוששות",
+          "prio": 0.0008179999999999999
+        },
+        {
+          "ticker": "AVY",
+          "in": "2026-12-11",
+          "out": "2026-12-24",
+          "entry": 180.49,
+          "exit": 174.53,
+          "pct": -3.4,
+          "days": 9,
+          "reason": "התאוששות",
+          "prio": 0.000746
+        },
+        {
+          "ticker": "DLTR",
+          "in": "2026-11-25",
+          "out": "2026-12-23",
+          "entry": 155.2,
+          "exit": 148.06,
+          "pct": -4.7,
+          "days": 19,
+          "reason": "זמן",
+          "prio": 10.02543
+        },
+        {
+          "ticker": "ROIV",
+          "in": "2026-12-11",
+          "out": "2026-12-23",
+          "entry": 43.43,
+          "exit": 42.18,
+          "pct": -2.98,
+          "days": 8,
+          "reason": "התאוששות",
+          "prio": 0.000976
+        },
+        {
+          "ticker": "LLY",
+          "in": "2026-12-11",
+          "out": "2026-12-23",
+          "entry": 1368.0,
+          "exit": 1329.41,
+          "pct": -2.92,
+          "days": 8,
+          "reason": "התאוששות",
+          "prio": 0.00079
+        },
+        {
+          "ticker": "COR",
+          "in": "2026-12-17",
+          "out": "2026-12-23",
+          "entry": 345.37,
+          "exit": 361.49,
+          "pct": 4.57,
+          "days": 4,
+          "reason": "התאוששות",
+          "prio": 0.000852
+        },
+        {
+          "ticker": "AWK",
+          "in": "2026-12-16",
+          "out": "2026-12-23",
+          "entry": 153.17,
+          "exit": 153.99,
+          "pct": 0.44,
+          "days": 5,
+          "reason": "התאוששות",
+          "prio": 0.000864
+        },
+        {
+          "ticker": "ACN",
+          "in": "2026-12-15",
+          "out": "2026-12-23",
+          "entry": 234.46,
+          "exit": 224.19,
+          "pct": -4.48,
+          "days": 6,
+          "reason": "התאוששות",
+          "prio": 0.000976
+        },
+        {
+          "ticker": "VRSK",
+          "in": "2026-12-18",
+          "out": "2026-12-22",
+          "entry": 208.44,
+          "exit": 210.01,
+          "pct": 0.65,
+          "days": 2,
+          "reason": "התאוששות",
+          "prio": 0.00078
+        },
+        {
+          "ticker": "MAS",
+          "in": "2026-12-11",
+          "out": "2026-12-22",
+          "entry": 83.43,
+          "exit": 77.24,
+          "pct": -7.52,
+          "days": 7,
+          "reason": "התאוששות",
+          "prio": 0.000726
+        },
+        {
+          "ticker": "JNJ",
+          "in": "2026-12-18",
+          "out": "2026-12-22",
+          "entry": 252.88,
+          "exit": 257.2,
+          "pct": 1.61,
+          "days": 2,
+          "reason": "התאוששות",
+          "prio": 0.000714
+        },
+        {
+          "ticker": "FOX",
+          "in": "2026-12-16",
+          "out": "2026-12-22",
+          "entry": 61.45,
+          "exit": 64.63,
+          "pct": 5.07,
+          "days": 4,
+          "reason": "התאוששות",
+          "prio": 0.00092
+        },
+        {
+          "ticker": "FOXA",
+          "in": "2026-12-16",
+          "out": "2026-12-22",
+          "entry": 69.01,
+          "exit": 72.11,
+          "pct": 4.4,
+          "days": 4,
+          "reason": "התאוששות",
+          "prio": 0.00093
+        }
+      ],
+      "p6": {
+        "final": 27690.0,
+        "ret": 176.9,
+        "cagr": 23.2,
+        "dd": -20.0,
+        "taken": 769,
+        "win_rate": 61.6
+      },
+      "p10": {
+        "final": 22179.0,
+        "ret": 121.8,
+        "cagr": 17.7,
+        "dd": -17.9,
+        "taken": 1324,
+        "win_rate": 61.8
+      }
+    },
+    {
+      "key": "combo_big_first",
+      "name": "שילוב: הפתעה גדולה קודם, הבוט במקום פנוי",
+      "desc": "הפתעה של 10%+ ברווח עם קפיצה במחזור כפול מקבלת עדיפות; שאר המקומות לבוט",
+      "trades": 7947,
+      "win_rate": 63.6,
+      "avg_win": 3.21,
+      "avg_loss": -3.83,
+      "expectancy": 0.64,
+      "profit_factor": 1.46,
+      "avg_days": 5.4,
+      "portfolio_return": 511.1,
+      "max_drawdown": -54.6,
+      "by_year": {
+        "2022": {
+          "trades": 1322,
+          "win_rate": 62.3,
+          "avg": 0.07
+        },
+        "2023": {
+          "trades": 1704,
+          "win_rate": 61.6,
+          "avg": 0.47
+        },
+        "2024": {
+          "trades": 1589,
+          "win_rate": 65.2,
+          "avg": 1.16
+        },
+        "2025": {
+          "trades": 1563,
+          "win_rate": 66.9,
+          "avg": 0.67
+        },
+        "2026": {
+          "trades": 1769,
+          "win_rate": 61.6,
+          "avg": 0.75
+        }
+      },
+      "best_tickers": [
+        [
+          "PLTR",
+          197.0,
+          33
+        ],
+        [
+          "FIX",
+          135.3,
+          48
+        ],
+        [
+          "VRT",
+          131.8,
+          36
+        ],
+        [
+          "COHR",
+          131.0,
+          32
+        ],
+        [
+          "ANET",
+          117.1,
+          40
+        ]
+      ],
+      "worst_tickers": [
+        [
+          "ABNB",
+          -79.9,
+          14
+        ],
+        [
+          "VEEV",
+          -56.5,
+          21
+        ],
+        [
+          "DOW",
+          -49.6,
+          11
+        ],
+        [
+          "UPS",
+          -34.1,
+          7
+        ],
+        [
+          "WST",
+          -32.0,
+          20
+        ]
+      ],
+      "last_trades": [
+        {
+          "ticker": "CLX",
+          "in": "2026-12-17",
+          "out": "2026-12-28",
+          "entry": 107.69,
+          "exit": 105.27,
+          "pct": -2.35,
+          "days": 6,
+          "reason": "התאוששות",
+          "prio": 0.0007920000000000001
+        },
+        {
+          "ticker": "HPQ",
+          "in": "2026-11-27",
+          "out": "2026-12-24",
+          "entry": 30.74,
+          "exit": 32.94,
+          "pct": 7.05,
+          "days": 19,
+          "reason": "זמן",
+          "prio": 10.01204
+        },
+        {
+          "ticker": "ZBH",
+          "in": "2026-12-11",
+          "out": "2026-12-24",
+          "entry": 105.22,
+          "exit": 106.0,
+          "pct": 0.64,
+          "days": 9,
+          "reason": "התאוששות",
+          "prio": 0.0008179999999999999
+        },
+        {
+          "ticker": "AVY",
+          "in": "2026-12-11",
+          "out": "2026-12-24",
+          "entry": 180.49,
+          "exit": 174.53,
+          "pct": -3.4,
+          "days": 9,
+          "reason": "התאוששות",
+          "prio": 0.000746
+        },
+        {
+          "ticker": "DLTR",
+          "in": "2026-11-25",
+          "out": "2026-12-23",
+          "entry": 155.2,
+          "exit": 148.06,
+          "pct": -4.7,
+          "days": 19,
+          "reason": "זמן",
+          "prio": 10.02543
+        },
+        {
+          "ticker": "ROIV",
+          "in": "2026-12-11",
+          "out": "2026-12-23",
+          "entry": 43.43,
+          "exit": 42.18,
+          "pct": -2.98,
+          "days": 8,
+          "reason": "התאוששות",
+          "prio": 0.000976
+        },
+        {
+          "ticker": "LLY",
+          "in": "2026-12-11",
+          "out": "2026-12-23",
+          "entry": 1368.0,
+          "exit": 1329.41,
+          "pct": -2.92,
+          "days": 8,
+          "reason": "התאוששות",
+          "prio": 0.00079
+        },
+        {
+          "ticker": "COR",
+          "in": "2026-12-17",
+          "out": "2026-12-23",
+          "entry": 345.37,
+          "exit": 361.49,
+          "pct": 4.57,
+          "days": 4,
+          "reason": "התאוששות",
+          "prio": 0.000852
+        },
+        {
+          "ticker": "AWK",
+          "in": "2026-12-16",
+          "out": "2026-12-23",
+          "entry": 153.17,
+          "exit": 153.99,
+          "pct": 0.44,
+          "days": 5,
+          "reason": "התאוששות",
+          "prio": 0.000864
+        },
+        {
+          "ticker": "ACN",
+          "in": "2026-12-15",
+          "out": "2026-12-23",
+          "entry": 234.46,
+          "exit": 224.19,
+          "pct": -4.48,
+          "days": 6,
+          "reason": "התאוששות",
+          "prio": 0.000976
+        },
+        {
+          "ticker": "VRSK",
+          "in": "2026-12-18",
+          "out": "2026-12-22",
+          "entry": 208.44,
+          "exit": 210.01,
+          "pct": 0.65,
+          "days": 2,
+          "reason": "התאוששות",
+          "prio": 0.00078
+        },
+        {
+          "ticker": "MAS",
+          "in": "2026-12-11",
+          "out": "2026-12-22",
+          "entry": 83.43,
+          "exit": 77.24,
+          "pct": -7.52,
+          "days": 7,
+          "reason": "התאוששות",
+          "prio": 0.000726
+        },
+        {
+          "ticker": "JNJ",
+          "in": "2026-12-18",
+          "out": "2026-12-22",
+          "entry": 252.88,
+          "exit": 257.2,
+          "pct": 1.61,
+          "days": 2,
+          "reason": "התאוששות",
+          "prio": 0.000714
+        },
+        {
+          "ticker": "FOX",
+          "in": "2026-12-16",
+          "out": "2026-12-22",
+          "entry": 61.45,
+          "exit": 64.63,
+          "pct": 5.07,
+          "days": 4,
+          "reason": "התאוששות",
+          "prio": 0.00092
+        },
+        {
+          "ticker": "FOXA",
+          "in": "2026-12-16",
+          "out": "2026-12-22",
+          "entry": 69.01,
+          "exit": 72.11,
+          "pct": 4.4,
+          "days": 4,
+          "reason": "התאוששות",
+          "prio": 0.00093
+        }
+      ],
+      "p6": {
+        "final": 32082.0,
+        "ret": 220.8,
+        "cagr": 27.0,
+        "dd": -31.7,
+        "taken": 906,
+        "win_rate": 63.0
+      },
+      "p10": {
+        "final": 24507.0,
+        "ret": 145.1,
+        "cagr": 20.1,
+        "dd": -24.6,
+        "taken": 1540,
+        "win_rate": 62.4
+      }
+    },
+    {
+      "key": "combo_8slots",
+      "name": "שילוב עם 8 מקומות (12.5% לעסקה)",
+      "desc": "דוחות קודם והבוט במקום פנוי, אבל עם 8 עסקאות במקביל במקום 6",
+      "trades": 8606,
+      "win_rate": 63.0,
+      "avg_win": 3.49,
+      "avg_loss": -4.01,
+      "expectancy": 0.71,
+      "profit_factor": 1.48,
+      "avg_days": 6.5,
+      "portfolio_return": 613.4,
+      "max_drawdown": -59.0,
+      "by_year": {
+        "2022": {
+          "trades": 1408,
+          "win_rate": 61.2,
+          "avg": 0.08
+        },
+        "2023": {
+          "trades": 1825,
+          "win_rate": 61.6,
+          "avg": 0.67
+        },
+        "2024": {
+          "trades": 1741,
+          "win_rate": 65.2,
+          "avg": 1.33
+        },
+        "2025": {
+          "trades": 1707,
+          "win_rate": 66.1,
+          "avg": 0.69
+        },
+        "2026": {
+          "trades": 1925,
+          "win_rate": 60.5,
+          "avg": 0.68
+        }
+      },
+      "best_tickers": [
+        [
+          "PLTR",
+          216.5,
+          35
+        ],
+        [
+          "BE",
+          199.8,
+          26
+        ],
+        [
+          "SMCI",
+          167.9,
+          37
+        ],
+        [
+          "LITE",
+          143.8,
+          18
+        ],
+        [
+          "VRT",
+          140.5,
+          37
+        ]
+      ],
+      "worst_tickers": [
+        [
+          "ABNB",
+          -78.1,
+          15
+        ],
+        [
+          "VEEV",
+          -58.9,
+          24
+        ],
+        [
+          "DOW",
+          -49.6,
+          11
+        ],
+        [
+          "ZBRA",
+          -48.2,
+          18
+        ],
+        [
+          "NTAP",
+          -40.4,
+          24
+        ]
+      ],
+      "last_trades": [
+        {
+          "ticker": "CLX",
+          "in": "2026-12-17",
+          "out": "2026-12-28",
+          "entry": 107.69,
+          "exit": 105.27,
+          "pct": -2.35,
+          "days": 6,
+          "reason": "התאוששות",
+          "prio": 0.0007920000000000001
+        },
+        {
+          "ticker": "HPQ",
+          "in": "2026-11-27",
+          "out": "2026-12-24",
+          "entry": 30.74,
+          "exit": 32.94,
+          "pct": 7.05,
+          "days": 19,
+          "reason": "זמן",
+          "prio": 10.01204
+        },
+        {
+          "ticker": "ZBH",
+          "in": "2026-12-11",
+          "out": "2026-12-24",
+          "entry": 105.22,
+          "exit": 106.0,
+          "pct": 0.64,
+          "days": 9,
+          "reason": "התאוששות",
+          "prio": 0.0008179999999999999
+        },
+        {
+          "ticker": "AVY",
+          "in": "2026-12-11",
+          "out": "2026-12-24",
+          "entry": 180.49,
+          "exit": 174.53,
+          "pct": -3.4,
+          "days": 9,
+          "reason": "התאוששות",
+          "prio": 0.000746
+        },
+        {
+          "ticker": "DLTR",
+          "in": "2026-11-25",
+          "out": "2026-12-23",
+          "entry": 155.2,
+          "exit": 148.06,
+          "pct": -4.7,
+          "days": 19,
+          "reason": "זמן",
+          "prio": 10.02543
+        },
+        {
+          "ticker": "ROIV",
+          "in": "2026-12-11",
+          "out": "2026-12-23",
+          "entry": 43.43,
+          "exit": 42.18,
+          "pct": -2.98,
+          "days": 8,
+          "reason": "התאוששות",
+          "prio": 0.000976
+        },
+        {
+          "ticker": "LLY",
+          "in": "2026-12-11",
+          "out": "2026-12-23",
+          "entry": 1368.0,
+          "exit": 1329.41,
+          "pct": -2.92,
+          "days": 8,
+          "reason": "התאוששות",
+          "prio": 0.00079
+        },
+        {
+          "ticker": "COR",
+          "in": "2026-12-17",
+          "out": "2026-12-23",
+          "entry": 345.37,
+          "exit": 361.49,
+          "pct": 4.57,
+          "days": 4,
+          "reason": "התאוששות",
+          "prio": 0.000852
+        },
+        {
+          "ticker": "AWK",
+          "in": "2026-12-16",
+          "out": "2026-12-23",
+          "entry": 153.17,
+          "exit": 153.99,
+          "pct": 0.44,
+          "days": 5,
+          "reason": "התאוששות",
+          "prio": 0.000864
+        },
+        {
+          "ticker": "ACN",
+          "in": "2026-12-15",
+          "out": "2026-12-23",
+          "entry": 234.46,
+          "exit": 224.19,
+          "pct": -4.48,
+          "days": 6,
+          "reason": "התאוששות",
+          "prio": 0.000976
+        },
+        {
+          "ticker": "VRSK",
+          "in": "2026-12-18",
+          "out": "2026-12-22",
+          "entry": 208.44,
+          "exit": 210.01,
+          "pct": 0.65,
+          "days": 2,
+          "reason": "התאוששות",
+          "prio": 0.00078
+        },
+        {
+          "ticker": "MAS",
+          "in": "2026-12-11",
+          "out": "2026-12-22",
+          "entry": 83.43,
+          "exit": 77.24,
+          "pct": -7.52,
+          "days": 7,
+          "reason": "התאוששות",
+          "prio": 0.000726
+        },
+        {
+          "ticker": "JNJ",
+          "in": "2026-12-18",
+          "out": "2026-12-22",
+          "entry": 252.88,
+          "exit": 257.2,
+          "pct": 1.61,
+          "days": 2,
+          "reason": "התאוששות",
+          "prio": 0.000714
+        },
+        {
+          "ticker": "FOX",
+          "in": "2026-12-16",
+          "out": "2026-12-22",
+          "entry": 61.45,
+          "exit": 64.63,
+          "pct": 5.07,
+          "days": 4,
+          "reason": "התאוששות",
+          "prio": 0.00092
+        },
+        {
+          "ticker": "FOXA",
+          "in": "2026-12-16",
+          "out": "2026-12-22",
+          "entry": 69.01,
+          "exit": 72.11,
+          "pct": 4.4,
+          "days": 4,
+          "reason": "התאוששות",
+          "prio": 0.00093
+        }
+      ],
+      "p6": {
+        "final": 23149.0,
+        "ret": 131.5,
+        "cagr": 18.7,
+        "dd": -18.9,
+        "taken": 1040,
+        "win_rate": 61.2
+      },
+      "p10": {
+        "final": 22179.0,
+        "ret": 121.8,
+        "cagr": 17.7,
+        "dd": -17.9,
+        "taken": 1324,
+        "win_rate": 61.8
       }
     }
   ]
