@@ -24,7 +24,9 @@
       "closed_at": "03/12 14:46 UTC",
       "pnl_dollar": -6.74,
       "pnl_pct": -0.67,
-      "result": "LOSS"
+      "result": "LOSS",
+      "fee": 0.0,
+      "gross_pnl": -6.74
     },
     "1795982701591": {
       "id": 1795982701591,
@@ -63,7 +65,9 @@
       "closed_ts": 1797431503.3637047,
       "pnl_dollar": -45.58,
       "pnl_pct": -4.56,
-      "result": "LOSS"
+      "result": "LOSS",
+      "fee": 0.0,
+      "gross_pnl": -45.58
     },
     "1795986825301": {
       "id": 1795986825301,
@@ -90,7 +94,9 @@
       "closed_ts": 1797356805.3600912,
       "pnl_dollar": -13.77,
       "pnl_pct": -1.38,
-      "result": "LOSS"
+      "result": "LOSS",
+      "fee": 0.0,
+      "gross_pnl": -13.77
     },
     "1795987836796": {
       "id": 1795987836796,
@@ -117,7 +123,9 @@
       "closed_ts": 1797346006.0278373,
       "pnl_dollar": -12.0,
       "pnl_pct": -1.2,
-      "result": "LOSS"
+      "result": "LOSS",
+      "fee": 0.0,
+      "gross_pnl": -12.0
     },
     "1795990490213": {
       "id": 1795990490213,
@@ -143,7 +151,9 @@
       "closed_at": "02/12 14:46 UTC",
       "pnl_dollar": -39.99,
       "pnl_pct": -4.0,
-      "result": "LOSS"
+      "result": "LOSS",
+      "fee": 0.0,
+      "gross_pnl": -39.99
     },
     "1796112981137": {
       "id": 1796112981137,
@@ -170,7 +180,9 @@
       "closed_ts": 1796936521.2742717,
       "pnl_dollar": -40.0,
       "pnl_pct": -4.0,
-      "result": "LOSS"
+      "result": "LOSS",
+      "fee": 0.0,
+      "gross_pnl": -40.0
     },
     "1796147450766": {
       "id": 1796147450766,
@@ -197,7 +209,9 @@
       "closed_ts": 1797431503.4417152,
       "pnl_dollar": -64.05,
       "pnl_pct": -6.41,
-      "result": "LOSS"
+      "result": "LOSS",
+      "fee": 0.0,
+      "gross_pnl": -64.05
     },
     "1796148158520": {
       "id": 1796148158520,
@@ -223,7 +237,9 @@
       "closed_at": "04/12 14:31 UTC",
       "pnl_dollar": -32.4,
       "pnl_pct": -3.24,
-      "result": "LOSS"
+      "result": "LOSS",
+      "fee": 0.0,
+      "gross_pnl": -32.4
     },
     "1796155158856": {
       "id": 1796155158856,
@@ -237,8 +253,8 @@
       "created_at": "01/12 20:01 UTC",
       "target": 198.05,
       "stop": 154.01,
-      "last_ts": 1798486200.0,
-      "last_price": 140.96
+      "last_ts": 1798487100.0,
+      "last_price": 141.54
     },
     "1796155231392": {
       "id": 1796155231392,
@@ -262,7 +278,9 @@
       "closed_at": "03/12 14:31 UTC",
       "pnl_dollar": 0.0,
       "pnl_pct": 0.0,
-      "result": "WIN"
+      "result": "BE",
+      "fee": 0.0,
+      "gross_pnl": 0.0
     },
     "1796155342147": {
       "id": 1796155342147,
@@ -288,13 +306,13 @@
       "created_at": "02/12 18:12 UTC",
       "target": 194.0,
       "stop": 175.7,
-      "last_price": 182.37,
-      "last_ts": 1798486200.0,
+      "last_price": 182.46,
+      "last_ts": 1798487100.0,
       "fill": 181.33,
       "shares": 5.2943,
       "opened_at": "03/12 14:31 UTC",
-      "unrealized_dollar": 5.51,
-      "unrealized_pct": 0.57
+      "unrealized_dollar": 5.96,
+      "unrealized_pct": 0.62
     },
     "1796333567565": {
       "id": 1796333567565,
@@ -320,7 +338,9 @@
       "closed_at": "04/12 17:46 UTC",
       "pnl_dollar": -12.2,
       "pnl_pct": -1.22,
-      "result": "LOSS"
+      "result": "LOSS",
+      "fee": 0.0,
+      "gross_pnl": -12.2
     },
     "1796336991578": {
       "id": 1796336991578,
@@ -359,7 +379,9 @@
       "closed_ts": 1796741205.534212,
       "pnl_dollar": 11.38,
       "pnl_pct": 1.14,
-      "result": "WIN"
+      "result": "WIN",
+      "fee": 0.0,
+      "gross_pnl": 11.38
     },
     "1796591838735": {
       "id": 1796591838735,
@@ -373,27 +395,27 @@
       "created_at": "06/12 21:18 UTC",
       "target": 471.26,
       "stop": 400.95,
-      "last_price": 465.05,
-      "last_ts": 1798486200.0,
+      "last_price": 464.58,
+      "last_ts": 1798487100.0,
       "fill": 450.0,
       "shares": 2.2222,
       "opened_at": "10/12 16:47 UTC",
-      "unrealized_dollar": 33.43,
-      "unrealized_pct": 3.34
+      "unrealized_dollar": 32.4,
+      "unrealized_pct": 3.24
     }
   },
   "summary": {
     "initial_capital": 10000.0,
     "cash": 6784.64,
     "realized_pnl": -255.35,
-    "unrealized_pnl": 38.94,
-    "total_equity": 9783.59,
-    "total_pnl": -216.41,
-    "total_pnl_pct": -2.16,
-    "win_rate": 18.2,
+    "unrealized_pnl": 38.36,
+    "total_equity": 9783.01,
+    "total_pnl": -216.99,
+    "total_pnl_pct": -2.17,
+    "win_rate": 10.0,
     "open_count": 2,
     "pending_count": 1,
     "closed_count": 11,
-    "updated_at": "28/12 19:31 UTC"
+    "updated_at": "28/12 19:46 UTC"
   }
 }
