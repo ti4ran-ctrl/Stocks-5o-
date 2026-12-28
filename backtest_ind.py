@@ -241,6 +241,7 @@ def intra_sim(trades, start_date, end_date, slots, frac, capital=10000.0):
         for t in today:
             eq += base * frac * t["pct"] / 100 - 2 * B.FEE * (capital / 10000.0)
             taken.append(t)
+        eq = max(eq, 0.0)  # תיק לא יורד מתחת לאפס
         curve.append(eq)
     e = np.array(curve or [capital])
     yrs = max(len(e) / 252, 0.1)
