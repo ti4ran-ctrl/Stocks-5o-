@@ -21,14 +21,38 @@
       "rsi2": 2.7,
       "rs": 27.9,
       "gap_up_max": 0.03,
-      "last_price": 108.25,
+      "last_price": 108.31,
       "fill": 107.03,
       "shares": 15.6031,
       "opened_at": "22/12 14:31 UTC",
       "opened_ts": 1797949800.0,
-      "last_ts": 1798490700.0,
-      "unrealized_dollar": 19.11,
-      "unrealized_pct": 1.14
+      "last_ts": 1798491300.0,
+      "unrealized_dollar": 19.97,
+      "unrealized_pct": 1.2,
+      "exit_after": 1798491726.6470628,
+      "exit_reason": "התאוששה מעל ממוצע 5"
+    },
+    {
+      "id": 22,
+      "owner": "בוט",
+      "ticker": "MRNA",
+      "status": "pending",
+      "type": "mkt",
+      "strategy": "rsi2",
+      "side": "market",
+      "entry": 234.82,
+      "target": null,
+      "stop": 0,
+      "atr_stop": 0,
+      "amount": 1670.0,
+      "created_ts": 1798491726.6470628,
+      "trail": false,
+      "created_at": "28/12 21:02 UTC",
+      "signal_day": "2026-12-28",
+      "rsi2": 9.8,
+      "rs": 236.6,
+      "gap_up_max": 0.03,
+      "last_price": 234.78
     },
     {
       "id": 21,
@@ -827,13 +851,13 @@
       "gross_pnl": 8.67
     }
   ],
-  "next_id": 22,
+  "next_id": 23,
   "done_actions": [],
   "reset_id": "1796585583504",
   "market": {
     "ok": true,
-    "spy": 738.1,
-    "sma50": 735.82,
+    "spy": 738.64,
+    "sma50": 735.83,
     "sma200": 733.25,
     "vix": 15.6,
     "text": "שוק בריא - הבוט רשאי לקנות"
@@ -853,6 +877,7 @@
     "MCK|2026-12-17",
     "MET|2026-12-07",
     "MRNA|2026-12-11",
+    "MRNA|2026-12-28",
     "MSFT|2026-12-04",
     "PRU|2026-12-07",
     "ROP|2026-12-17",
@@ -863,16 +888,16 @@
   ],
   "summary": {
     "initial_capital": 10000.0,
-    "cash": 8420.3,
+    "cash": 6750.3,
     "realized_pnl": 90.3,
-    "unrealized_pnl": 19.11,
-    "total_equity": 10109.41,
-    "total_pnl": 109.41,
-    "total_pnl_pct": 1.09,
+    "unrealized_pnl": 19.97,
+    "total_equity": 10110.27,
+    "total_pnl": 110.27,
+    "total_pnl_pct": 1.1,
     "win_rate": 70.0,
     "open_count": 1,
-    "pending_count": 0,
+    "pending_count": 1,
     "closed_count": 20,
-    "updated_at": "28/12 20:46 UTC"
+    "updated_at": "28/12 21:02 UTC"
   }
 }
