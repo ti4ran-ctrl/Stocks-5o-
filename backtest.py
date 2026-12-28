@@ -1,4 +1,4 @@
-"""backtest.py - בודק היסטורי.
+"""backtest.py - בודק היסטורי (גרסאות: בלי סטופ, RSI2<5, עמלת ברוקר).
 מריץ כמה אסטרטגיות על נתוני עבר יומיים ושומר את התוצאות ב-backtest_results.json.
 שימוש: python backtest.py   (משתני סביבה: BT_YEARS=3, BT_TICKERS="AAPL,MSFT", BT_STEP=1, BT_UNIVERSE=list|sp500)
 

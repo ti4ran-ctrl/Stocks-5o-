@@ -1,6 +1,9 @@
 name: Backtest
 
 on:
+  push:  # הרצה אוטומטית כשקוד בדיקת העבר משתנה (5 שנים, כל S&P 500, עמלות ריאליות)
+    branches: [main]
+    paths: [backtest.py, rsi2lib.py]
   workflow_dispatch:
     inputs:
       years:
@@ -43,11 +46,11 @@ jobs:
       - run: pip install yfinance pandas numpy requests lxml
       - name: Run backtest
         env:
-          BT_YEARS: ${{ github.event.inputs.years }}
+          BT_YEARS: ${{ github.event.inputs.years || '5' }}
           BT_TICKERS: ${{ github.event.inputs.tickers }}
-          BT_COST: ${{ github.event.inputs.cost }}
-          BT_FEE: ${{ github.event.inputs.fee }}
-          BT_UNIVERSE: ${{ github.event.inputs.universe }}
+          BT_COST: ${{ github.event.inputs.cost || '0.1' }}
+          BT_FEE: ${{ github.event.inputs.fee || '1' }}
+          BT_UNIVERSE: ${{ github.event.inputs.universe || 'sp500' }}
         run: python backtest.py
       - name: Commit results
         run: |
