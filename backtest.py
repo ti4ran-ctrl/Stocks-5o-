@@ -21,6 +21,7 @@ YEARS = max(1, min(10, int(os.getenv("BT_YEARS", "3") or 3)))
 STEP = max(1, int(os.getenv("BT_STEP", "1") or 1))  # 1 = כל יום; 2 = כל יומיים (מהיר יותר)
 TARGET = sc.DEFAULT_PROFIT_TARGET_PCT
 WARM = 260
+FEE = max(0.0, float(os.getenv("BT_FEE", "1") or 1))  # עמלת ברוקר בדולרים לכל פקודה (קנייה או מכירה)
 COST = max(0.0, float(os.getenv("BT_COST", "0.2") or 0.2))  # עמלה + החלקה באחוזים לעסקה שלמה (קנייה+מכירה)
 UNIVERSE = (os.getenv("BT_UNIVERSE", "list") or "list").strip().lower()
 OUT_FILE = "backtest_results_sp500.json" if UNIVERSE == "sp500" else "backtest_results.json"
@@ -206,7 +207,8 @@ def strat_66(data, tk, info, spy, vix, reg_ok, new_rules):
     return trades
 
 
-def strat_rsi2(data, tk, en, rg, mode, rank=None, gap_up=None, gap_dn=None, buy_close=False, sell_close=False):
+def strat_rsi2(data, tk, en, rg, mode, rank=None, gap_up=None, gap_dn=None, buy_close=False, sell_close=False,
+               no_stop=False, rsi_max=None):
     """אותם כללים בדיוק כמו בבוט (rsi2lib). כניסה ויציאה בפתיחה של היום שאחרי האיתות."""
     d = data[tk]
     O, Lo = d["Open"].values, d["Low"].values
@@ -214,7 +216,8 @@ def strat_rsi2(data, tk, en, rg, mode, rank=None, gap_up=None, gap_dn=None, buy_
     rk = rank.reindex(d.index).values if rank is not None else None
     trades, i, n = [], WARM, len(d)
     while i < n - 1:
-        if (rg is None or rg[i]) and R2.entry_signal(cl[i], s200[i], r2[i], rs[i], rk[i] if rk is not None else None, mode):
+        if (rg is None or rg[i]) and (rsi_max is None or r2[i] < rsi_max) and \
+                R2.entry_signal(cl[i], s200[i], r2[i], rs[i], rk[i] if rk is not None else None, mode):
             if buy_close:  # קונים ברבע השעה האחרונה של יום האיתות, במחיר הסגירה
                 fi, px = i, cl[i]
                 j = i + 1
@@ -226,7 +229,7 @@ def strat_rsi2(data, tk, en, rg, mode, rank=None, gap_up=None, gap_dn=None, buy_
                     continue
                 px = O[fi]
                 j = fi
-            stop, done = px - R2.ATR_STOP * at[i], None
+            stop, done = (-1.0 if no_stop else px - R2.ATR_STOP * at[i]), None
             while j < n:
                 if Lo[j] <= stop:
                     done = trade(tk, d.index[fi], px, d.index[j], min(O[j], stop), "סטופ", j - fi); break
@@ -373,7 +376,7 @@ def portfolio_sim(trades, data, start_date, slots, frac, capital=10000.0, curve=
     for k, d in enumerate(days):
         ds = str(d.date())
         for p in [p for p in open_ if p["t"]["out"] <= ds]:  # יציאות של היום
-            cash += p["amt"] * (1 + p["t"]["pct"] / 100)
+            cash += p["amt"] * (1 + p["t"]["pct"] / 100) - FEE * (capital / 10000.0)
             open_.remove(p)
             taken.append(p["t"])
         held = {p["t"]["ticker"] for p in open_}
@@ -386,7 +389,7 @@ def portfolio_sim(trades, data, start_date, slots, frac, capital=10000.0, curve=
             amt = min(cash, mtm() * frac)
             if amt < mtm() * frac * 0.5 or t["entry"] <= 0:
                 break  # אין מספיק מזומן
-            cash -= amt
+            cash -= amt + FEE * (capital / 10000.0)
             open_.append({"t": t, "amt": amt, "sh": amt / t["entry"]})
             held.add(t["ticker"])
         eq_curve.append(mtm())
@@ -454,7 +457,8 @@ def main():
             infos[t] = {}
     ENR = {t: R2.enrich(data[t], spy) for t in tks}
     RANK = pd.DataFrame({t: ENR[t]["ret"] for t in tks}).rank(axis=1, pct=True)
-    S = {k: [] for k in ("current", "current_new", "rsi2", "rsi2_regime", "rsi2_rs", "rsi2_top30", "top30_gapup3", "top30_gap_band", "top30_buyclose", "top30_close_close", "breakout")}
+    S = {k: [] for k in ("current", "current_new", "rsi2", "rsi2_regime", "rsi2_rs", "rsi2_top30", "top30_gapup3", "top30_gap_band", "top30_buyclose", "top30_close_close", "breakout",
+                                "top30_nostop", "top30_rsi5", "top30_rsi5_nostop")}
     for n, t in enumerate(tks, 1):
         print(f"[{n}/{len(tks)}] {t}", flush=True)
         try:
@@ -467,6 +471,9 @@ def main():
             S["rsi2_rs"] += strat_rsi2(data, t, ENR[t], None, "spy")
             S["rsi2_top30"] += strat_rsi2(data, t, ENR[t], None, "top30", RANK[t])
             S["top30_gapup3"] += strat_rsi2(data, t, ENR[t], None, "top30", RANK[t], gap_up=0.03)
+            S["top30_nostop"] += strat_rsi2(data, t, ENR[t], None, "top30", RANK[t], gap_up=0.03, no_stop=True)
+            S["top30_rsi5"] += strat_rsi2(data, t, ENR[t], None, "top30", RANK[t], gap_up=0.03, rsi_max=5)
+            S["top30_rsi5_nostop"] += strat_rsi2(data, t, ENR[t], None, "top30", RANK[t], gap_up=0.03, no_stop=True, rsi_max=5)
             S["top30_buyclose"] += strat_rsi2(data, t, ENR[t], None, "top30", RANK[t], buy_close=True)
             S["top30_close_close"] += strat_rsi2(data, t, ENR[t], None, "top30", RANK[t], buy_close=True, sell_close=True)
             S["top30_gap_band"] += strat_rsi2(data, t, ENR[t], None, "top30", RANK[t], gap_up=0.03, gap_dn=0.05)
@@ -489,7 +496,10 @@ def main():
         "rsi2_regime": ("תיקון במגמה + סינון שוק", "כמו הקודם, רק כש-S&P 500 מעל ממוצע 200"),
         "rsi2_rs": ("תיקון במגמה + חזקה מהשוק", "רק מניות שעלו יותר מ-S&P 500 בחצי השנה האחרונה"),
         "rsi2_top30": ("תיקון במגמה + 30% החזקות", "רק מניות שנמצאות ב-30% העליונים ברשימה לפי עלייה בחצי שנה"),
-        "top30_gapup3": ("30% החזקות + בלי פער למעלה", "כמו 30% החזקות, אבל לא קונים אם הפתיחה גבוהה ביותר מ-3% מהאיתות"),
+        "top30_gapup3": ("הבוט היום: 30% החזקות + בלי פער למעלה", "כמו 30% החזקות, אבל לא קונים אם הפתיחה גבוהה ביותר מ-3% מהאיתות. סטופ 3 ATR"),
+        "top30_nostop": ("הבוט בלי סטופ לוס", "אותם כללים כמו הבוט, אבל בלי סטופ: יוצאים רק בהתאוששות מעל ממוצע 5 או אחרי 10 ימים"),
+        "top30_rsi5": ("הבוט + רק ירידות עמוקות (RSI2<5)", "אותם כללים כמו הבוט, אבל קונים רק כש-RSI2 מתחת ל-5. פחות עסקאות"),
+        "top30_rsi5_nostop": ("ירידות עמוקות + בלי סטופ", "RSI2 מתחת ל-5 ובלי סטופ לוס"),
         "top30_gap_band": ("30% החזקות + בלי פערים חריגים", "לא קונים אם הפתיחה גבוהה ביותר מ-3% או נמוכה ביותר מ-5% מהאיתות"),
         "top30_buyclose": ("30% החזקות + קנייה בסגירה", "קונים ברבע השעה האחרונה של יום האיתות במקום בפתיחה של מחר. מוכרים בפתיחה כרגיל"),
         "top30_close_close": ("30% החזקות + קנייה ומכירה בסגירה", "קונים בסגירה של יום האיתות, ומוכרים בסגירה של יום ההתאוששות (לא מחכים לבוקר)"),
@@ -531,7 +541,8 @@ def main():
            "universe": UNIVERSE, "buy_hold": BH,
            "runtime_sec": round(time.time() - t0),
            "cost": COST,
-           "notes": ["איתות בסגירה, ביצוע מהיום הבא", f"עמלה + החלקה: {COST}% מכל עסקה" if COST else "בלי עמלות והחלקה", "פונדמנטלים לפי המצב הנוכחי; חדשות ו-SEC לא נכללים",
+           "notes": ["איתות בסגירה, ביצוע מהיום הבא", f"עמלה + החלקה: {COST}% מכל עסקה" if COST else "בלי החלקה",
+                     f"עמלת ברוקר ${FEE:g} לכל פקודה (קנייה ומכירה) בתיק $10,000", "פונדמנטלים לפי המצב הנוכחי; חדשות ו-SEC לא נכללים",
                      "תיק $10,000: עד 6 או 10 עסקאות במקביל, החזקות ביותר קודם, עם ריבית דריבית"],
            "strategies": [{"key": k, "name": names[k][0], "desc": names[k][1], **stats(v, start_date), **PORT.get(k, {})} for k, v in S.items() if v]}
     if UNIVERSE == "sp500":

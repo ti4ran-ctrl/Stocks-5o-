@@ -15,6 +15,10 @@ on:
         description: "עמלה + החלקה לעסקה באחוזים"
         required: false
         default: "0.2"
+      fee:
+        description: "עמלת ברוקר בדולרים לכל פקודה"
+        required: false
+        default: "1"
       universe:
         description: "list = הרשימה שלי, sp500 = כל S&P 500"
         required: false
@@ -42,6 +46,7 @@ jobs:
           BT_YEARS: ${{ github.event.inputs.years }}
           BT_TICKERS: ${{ github.event.inputs.tickers }}
           BT_COST: ${{ github.event.inputs.cost }}
+          BT_FEE: ${{ github.event.inputs.fee }}
           BT_UNIVERSE: ${{ github.event.inputs.universe }}
         run: python backtest.py
       - name: Commit results

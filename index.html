@@ -160,7 +160,7 @@ nav button.on::before{content:"";position:absolute;top:-1px;width:30px;height:3p
 <button class="btn" style="align-self:end" onclick="addWatch()">הוסף למעקב</button></div></div><div class="list" id="wl"></div></section>
 
 <section id="p-bt" class="hide"><div class="ph"><h2>בדיקת עבר</h2><p>איך כל אסטרטגיה הייתה מצליחה בשנים האחרונות, על נתוני אמת.</p></div>
-<div class="card"><div class="f"><div class="fld"><label>אילו מניות לבדוק</label><select id="btu" onchange="btSwitch()"><option value="list">הרשימה שלי (~70 מניות)</option><option value="sp500">כל S&amp;P 500 (~500 מניות, כ-20 דק')</option></select></div><div class="fld"><label>עמלה + החלקה לעסקה</label><select id="btc"><option value="0">בלי (0%)</option><option value="0.1">רגיל (0.1%)</option><option value="0.2" selected>פסימי (0.2%)</option></select></div><div class="fld"><label>כמה שנים אחורה</label><select id="bty"><option>1</option><option>2</option><option>3</option><option selected>5</option></select></div>
+<div class="card"><div class="f"><div class="fld"><label>אילו מניות לבדוק</label><select id="btu" onchange="btSwitch()"><option value="sp500">כל S&amp;P 500 (~500 מניות, כ-20 דק')</option><option value="list">הרשימה שלי (~70 מניות)</option></select></div><div class="fld"><label>עמלה + החלקה לעסקה</label><select id="btc"><option value="0">בלי (0%)</option><option value="0.1" selected>רגיל (0.1%)</option><option value="0.2">פסימי (0.2%)</option></select></div><div class="fld"><label>עמלת ברוקר לפקודה ($)</label><select id="btf"><option value="0">בלי</option><option value="1" selected>$1 (כמו IBKR)</option><option value="2">$2</option></select></div><div class="fld"><label>כמה שנים אחורה</label><select id="bty"><option>1</option><option>2</option><option>3</option><option selected>5</option></select></div>
 <div class="fld"><label>מניות ספציפיות (לא חובה)</label><input id="btt" dir="ltr" autocapitalize="characters" placeholder="AAPL, MSFT"></div>
 <button class="btn full" id="btRun" onclick="runBacktest()">הרץ בדיקת עבר</button></div><div class="hint" id="bts">הבדיקה רצה ב-GitHub ולוקחת כ-5 עד 15 דקות. אפשר לסגור את האפליקציה בינתיים.</div></div>
 <div id="btR"></div></section>
@@ -304,7 +304,7 @@ function rBt(){const r=btr||{},S=(r.strategies||[]).filter(x=>x.trades);
 function btFile(){return ($("btu")&&$("btu").value=="sp500")?"backtest_results_sp500.json":"backtest_results.json"}
 async function btSwitch(){$("btR").innerHTML='<div class="empty">טוען…</div>';btr=await rd(btFile(),{});rBt()}
 async function runBacktest(){const b=$("btRun");if(b.disabled)return;
-  try{await dispatch({years:$("bty").value,tickers:$("btt").value.trim(),universe:$("btu").value,cost:$("btc").value},"backtest.yml")}catch(e){return toast(e.message)}
+  try{await dispatch({years:$("bty").value,tickers:$("btt").value.trim(),universe:$("btu").value,cost:$("btc").value,fee:$("btf").value},"backtest.yml")}catch(e){return toast(e.message)}
   b.disabled=true;b.textContent="הבדיקה רצה…";const before=btr.updatedAt;
   for(let i=0;i<200;i++){await new Promise(r=>setTimeout(r,20000));const x=await rd(btFile(),null);if(x&&x.updatedAt&&x.updatedAt!=before){btr=x;rBt();toast("בדיקת העבר הסתיימה ✓");break}}
   b.disabled=false;b.textContent="הרץ בדיקת עבר"}
