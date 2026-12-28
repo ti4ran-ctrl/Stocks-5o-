@@ -21,20 +21,20 @@
       "rsi2": 2.7,
       "rs": 27.9,
       "gap_up_max": 0.03,
-      "last_price": 107.55,
+      "last_price": 107.39,
       "fill": 107.03,
       "shares": 15.6031,
       "opened_at": "22/12 14:31 UTC",
       "opened_ts": 1797949800.0,
-      "last_ts": 1798134900.0,
-      "unrealized_dollar": 8.11,
-      "unrealized_pct": 0.49
+      "last_ts": 1798468200.0,
+      "unrealized_dollar": 5.7,
+      "unrealized_pct": 0.34
     },
     {
       "id": 21,
       "owner": "בוט",
       "ticker": "CLX",
-      "status": "open",
+      "status": "closed",
       "type": "mkt",
       "strategy": "rsi2",
       "side": "market",
@@ -55,11 +55,18 @@
       "shares": 15.7875,
       "opened_at": "22/12 14:46 UTC",
       "opened_ts": 1797950100.0,
-      "last_ts": 1798134900.0,
+      "last_ts": 1798468200.0,
       "unrealized_dollar": 6.32,
       "unrealized_pct": 0.38,
       "exit_after": 1798146112.6311157,
-      "exit_reason": "התאוששה מעל ממוצע 5"
+      "exit_reason": "התאוששה מעל ממוצע 5",
+      "exit": 105.5,
+      "reason": "התאוששה מעל ממוצע 5",
+      "closed_at": "28/12 14:31 UTC",
+      "closed_ts": 1798468311.1764317,
+      "pnl_dollar": -4.42,
+      "pnl_pct": -0.26,
+      "result": "LOSS"
     },
     {
       "id": 13,
@@ -785,9 +792,9 @@
   "reset_id": "1796585583504",
   "market": {
     "ok": true,
-    "spy": 740.23,
-    "sma50": 736.45,
-    "sma200": 732.85,
+    "spy": 737.21,
+    "sma50": 735.81,
+    "sma200": 733.24,
     "vix": 16.9,
     "text": "שוק בריא - הבוט רשאי לקנות"
   },
@@ -816,16 +823,16 @@
   ],
   "summary": {
     "initial_capital": 10000.0,
-    "cash": 6827.88,
-    "realized_pnl": 167.88,
-    "unrealized_pnl": 14.43,
-    "total_equity": 10182.31,
-    "total_pnl": 182.31,
-    "total_pnl_pct": 1.82,
-    "win_rate": 78.9,
-    "open_count": 2,
+    "cash": 8493.46,
+    "realized_pnl": 163.46,
+    "unrealized_pnl": 5.7,
+    "total_equity": 10169.16,
+    "total_pnl": 169.16,
+    "total_pnl_pct": 1.69,
+    "win_rate": 75.0,
+    "open_count": 1,
     "pending_count": 0,
-    "closed_count": 19,
-    "updated_at": "28/12 14:16 UTC"
+    "closed_count": 20,
+    "updated_at": "28/12 14:31 UTC"
   }
 }
