@@ -67,13 +67,36 @@ def price_at(t, ts, ev, fb):
     return price_of(t, ev, fb)
 
 
+FEE_PCT, FEE_USD = 0.1, 1.0  # כמו בבדיקת העבר: 0.1% עמלה+החלקה לעסקה הלוך-חזור, ו-$1 לכל פקודה
+
+
+def trade_fee(o):
+    """עמלות לעסקה של הבוט: 0.1% מהסכום + $1 בקנייה + $1 במכירה. לתיק הידני אין עמלות."""
+    if o.get("owner") != "בוט":
+        return 0.0
+    return round(o["fill"] * o["shares"] * FEE_PCT / 100 + 2 * FEE_USD, 2)
+
+
+def apply_fee(o):
+    """מוריד עמלות מעסקה סגורה (פעם אחת בלבד, גם לעסקאות ישנות)."""
+    if o.get("status") != "closed" or "fee" in o:
+        return
+    fee = trade_fee(o)
+    gross = round((o["exit"] - o["fill"]) * o["shares"], 2)
+    pnl = round(gross - fee, 2)
+    cost = o["fill"] * o["shares"]
+    o.update(fee=fee, gross_pnl=gross, pnl_dollar=pnl, pnl_pct=round(pnl / cost * 100, 2) if cost else 0.0,
+             result="WIN" if pnl > 0 else ("LOSS" if pnl < 0 else "BE"))
+
+
 def close(o, px, reason):
     px = round(float(px), 2)
-    pnl = round((px - o["fill"]) * o["shares"], 2)
-    o.update(status="closed", exit=px, reason=reason, closed_at=stamp(), closed_ts=time.time(), pnl_dollar=pnl,
-             pnl_pct=round((px / o["fill"] - 1) * 100, 2), result="WIN" if pnl > 0 else ("LOSS" if pnl < 0 else "BE"))
+    o.update(status="closed", exit=px, reason=reason, closed_at=stamp(), closed_ts=time.time())
+    apply_fee(o)
+    pnl = o["pnl_dollar"]
+    fee = f" (אחרי עמלות ${o['fee']:.2f})" if o.get("fee") else ""
     EV.append(f"{'✅' if pnl > 0 else '🛑'} [{o['owner']}] נמכרה <b>{o['ticker']}</b> ב-${px:.2f} "
-              f"(כניסה ${o['fill']:.2f}) | <b>{pnl:+.2f}$</b> — {reason}")
+              f"(כניסה ${o['fill']:.2f}) | <b>{pnl:+.2f}$</b>{fee} — {reason}")
 
 
 def advance(o):
@@ -149,6 +172,8 @@ def cash_of(orders, cap):
 
 
 def summarize(orders, cap, ev):
+    for o in orders:
+        apply_fee(o)
     unreal = 0.0
     for o in orders:
         if o["status"] == "open":

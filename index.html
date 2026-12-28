@@ -442,7 +442,7 @@ function ordRow(o0){const o={...o0},live=lp(o.ticker,o.last_price);if(o.status==
   const cell=(l,v)=>`<div><span>${l}</span> <b>${v}</b></div>`;
   let d="";
   if(o.status=="pending"&&o.type=="mkt")d=cell("קנייה","בפתיחת המסחר הבאה (16:30)")+cell("איתות ב",USD(o.entry))+(o.rsi2!=null?cell("RSI 2",N(o.rsi2)):"");else if(o.status=="pending")d=cell("שער כניסה",USD(o.entry))+cell("כיוון",o.side=="above"?"עלייה אליו":"ירידה אליו")+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"")+(live?cell("מחיר עכשיו",USD(live)):"");
-  else if(done)d=cell("הושקע",USD(o.amount||o.fill*o.shares))+cell("התקבל במכירה",USD((o.amount||o.fill*o.shares)+(o.pnl_dollar||0)))+cell("כניסה",USD(o.fill))+cell("יציאה",USD(o.exit))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+cell("נסגרה",esc(o.closed_at?localStamp(o.closed_at):""));
+  else if(done)d=cell("הושקע",USD(o.amount||o.fill*o.shares))+cell("התקבל במכירה",USD((o.amount||o.fill*o.shares)+(o.pnl_dollar||0)))+cell("כניסה",USD(o.fill))+cell("יציאה",USD(o.exit))+(o.fee?cell("עמלות",USD(o.fee)):"")+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+cell("נסגרה",esc(o.closed_at?localStamp(o.closed_at):""));
   else if(!rej)d=cell("הושקע",USD(o.amount||o.fill*o.shares))+cell("שווי עכשיו",USD((live||o.fill)*o.shares))+cell("כניסה",USD(o.fill))+cell("נקנתה",esc(o.opened_at?localStamp(o.opened_at):""))+cell(o.target?"יעד":"יציאה",o.target?USD(o.target):"כשמתאוששת")+(o.stop?cell("סטופ",USD(o.stop)):"");
   const a=act(o),cap=o.owner=="בוט"?(bot.initial_capital||cfg.bot.initial_capital||10000):(mo.capital||10000);
   const box=(l,v,c="")=>`<div><small>${l}</small><b class="${c}">${v}</b></div>`;let pb="";
