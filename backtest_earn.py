@@ -1,4 +1,4 @@
-"""backtest_earn.py - בדיקת עבר למסחר לפי דוחות חברה (הסחף אחרי דוח / PEAD).
+"""backtest_earn.py - בדיקת עבר למסחר לפי דוחות חברה (הסחף אחרי דוח / PEAD), לבד ובשילוב עם הבוט.
 
 הרעיון (נחקר מאז 1968, Ball & Brown): מניה שמפרסמת רווח גבוה מהציפיות ממשיכה לעלות עוד שבועות,
 כי השוק מעכל את החדשות לאט.
@@ -156,7 +156,20 @@ def main():
     for k in S:
         for tr in S[k]:
             tr["pct"] = round(tr["pct"] - B.COST, 3)
+    # שילוב: הבוט + איתות הדוחות באותו תיק (מקום פנוי בתיק -> גם מניה שקפצה אחרי דוח)
+    def tag(lst, boost):
+        return [{**t, "prio": t.get("prio", 0) / 1000 + boost} for t in lst]
+    bot_t, gap_t, big_t = S["top30_nostop"], S["gap_only"], S["beat10_gap_vol"]
+    S["combo_bot_first"] = tag(bot_t, 10) + tag(gap_t, 0)
+    S["combo_earn_first"] = tag(bot_t, 0) + tag(gap_t, 10)
+    S["combo_big_first"] = tag(bot_t, 0) + tag(big_t, 10)
+    COMBO8 = "combo_8slots"
+    S[COMBO8] = tag(bot_t, 0) + tag(gap_t, 10)
     names = {k: (v[0], v[2]) for k, v in SPECS.items()}
+    names["combo_bot_first"] = ("שילוב: הבוט קודם, דוחות במקום פנוי", "הבוט כרגיל; כשנשאר מקום פנוי בתיק קונים גם מניה שקפצה 5%+ במחזור כפול אחרי דוח (החזקה 20 ימים)")
+    names["combo_earn_first"] = ("שילוב: דוחות קודם, הבוט במקום פנוי", "קפיצה אחרי דוח מקבלת עדיפות; שאר המקומות לאיתותי הבוט")
+    names["combo_big_first"] = ("שילוב: הפתעה גדולה קודם, הבוט במקום פנוי", "הפתעה של 10%+ ברווח עם קפיצה במחזור כפול מקבלת עדיפות; שאר המקומות לבוט")
+    names[COMBO8] = ("שילוב עם 8 מקומות (12.5% לעסקה)", "דוחות קודם והבוט במקום פנוי, אבל עם 8 עסקאות במקביל במקום 6")
     names["top30_nostop"] = ("הבוט היום (להשוואה, אותה תקופה)", "תיקון במגמה: RSI2<10, 30% החזקות, בלי סטופ")
     sp = spy[spy.index >= start_date]
     strategies = []
@@ -164,7 +177,11 @@ def main():
         if not v:
             continue
         try:
-            port = {"p6": B.portfolio_sim(v, data, start_date, 6, 1 / 6), "p10": B.portfolio_sim(v, data, start_date, 10, 0.10)}
+            if k == "combo_8slots":
+                p8 = B.portfolio_sim(v, data, start_date, 8, 0.125)
+                port = {"p6": p8, "p10": B.portfolio_sim(v, data, start_date, 10, 0.10)}
+            else:
+                port = {"p6": B.portfolio_sim(v, data, start_date, 6, 1 / 6), "p10": B.portfolio_sim(v, data, start_date, 10, 0.10)}
         except Exception as ex:
             print(f"[portfolio] {k}: {ex}", flush=True)
             port = {}
