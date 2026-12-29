@@ -1,8 +1,8 @@
 {
-  "updatedAt": "29/12 22:16 UTC",
+  "updatedAt": "29/12 22:31 UTC",
   "targetPct": 6.0,
   "mode": "auto",
-  "scannedCount": 73,
+  "scannedCount": 72,
   "results": [
     {
       "ticker": "V",
@@ -85,7 +85,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "MA",
@@ -168,7 +168,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "CVX",
@@ -251,7 +251,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "META",
@@ -315,26 +315,109 @@
         "failed": 0
       },
       "breakoutLevel": 748.36,
-      "supportLevel": 689.61,
-      "entry": 711.72,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $711.72)",
-      "deltaToEntryPct": -1.43,
-      "stopLoss": 684.09,
+      "supportLevel": 689.65,
+      "entry": 712.12,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $712.12)",
+      "deltaToEntryPct": -1.38,
+      "stopLoss": 684.13,
       "stopPct": 3.9,
-      "targetPrice": 754.42,
+      "targetPrice": 754.85,
       "targetPct": 6.0,
-      "recommendedExit": 754.42,
+      "recommendedExit": 754.85,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $754.42 | סטופ $684.09",
-      "rrRatio": 1.55,
+      "exitReason": "יעד $754.85 | סטופ $684.13",
+      "rrRatio": 1.53,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
+    },
+    {
+      "ticker": "SHOP",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (3 מול 0)",
+        "posHits": 3,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "Shopify Is Near a Record, but 100 Times Operating Profit “Makes It Tough to Own.” Time to Take Profits?",
+            "link": "https://www.tikr.com/blog/shopify-is-near-a-record-but-100-times-operating-profit-makes-it-tough-to-own-time-to-take-profits?ref=yahoofinance&tlnk=yf-261229-8mj59589&.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 07:36:41 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Shopify jumps 22 places higher on the Roundtable 100",
+            "link": "https://www.thestreet.com/crypto/markets/shopify-jumps-22-places-higher-on-the-roundtable-100?.tsrc=rss",
+            "published": "Mon, 28 Dec 2026 23:00:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Cathie Wood Dumps $11.8 Million in Shopify Stock",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-11-8-183655225.html?.tsrc=rss",
+            "published": "Mon, 28 Dec 2026 18:36:55 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "AppLovin And Shopify Lead Our Ranking Of Founders",
+            "link": "https://www.trefis.com/stock/app/articles/638204/10-best-founders-for-shareholders-applovin-s-adam-foroughi-is-first/2026-12-28?.tsrc=rss",
+            "published": "Mon, 28 Dec 2026 13:01:49 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 177.28,
+      "changePct": 1.26,
+      "bullCount": 58,
+      "bearCount": 0,
+      "scorePct": 93.0,
+      "weightedScore": 0.93,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.71 | יעד אנליסטים: $177.72",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 58,
+        "warned": 7,
+        "failed": 0
+      },
+      "breakoutLevel": 185.42,
+      "supportLevel": 173.12,
+      "entry": 174.09,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $174.09)",
+      "deltaToEntryPct": -1.8,
+      "stopLoss": 171.74,
+      "stopPct": 1.3,
+      "targetPrice": 185.42,
+      "targetPct": 6.5,
+      "recommendedExit": 185.42,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $185.42 | סטופ $171.74",
+      "rrRatio": 4.82,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
+      "nearEntry": true,
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "SPOT",
@@ -389,7 +472,7 @@
       "weightedScore": 0.929,
       "gateVerdict": "מאושר לכניסה",
       "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.72 | יעד אנליסטים: $637.68",
+      "analystSummary": "ממוצע המלצות: 1.72 | יעד אנליסטים: $637.81",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
         "total": 66,
@@ -398,26 +481,26 @@
         "failed": 0
       },
       "breakoutLevel": 641.37,
-      "supportLevel": 619.17,
-      "entry": 619.17,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $619.17)",
-      "deltaToEntryPct": -0.92,
-      "stopLoss": 594.4,
+      "supportLevel": 619.21,
+      "entry": 619.21,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $619.21)",
+      "deltaToEntryPct": -0.91,
+      "stopLoss": 594.44,
       "stopPct": 4.0,
-      "targetPrice": 656.32,
+      "targetPrice": 656.36,
       "targetPct": 6.0,
-      "recommendedExit": 656.32,
+      "recommendedExit": 656.36,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $656.32 | סטופ $594.40",
+      "exitReason": "יעד $656.36 | סטופ $594.44",
       "rrRatio": 1.5,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "DIS",
@@ -500,90 +583,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
-    },
-    {
-      "ticker": "SHOP",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (3 מול 0)",
-        "posHits": 3,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Shopify Is Near a Record, but 100 Times Operating Profit “Makes It Tough to Own.” Time to Take Profits?",
-            "link": "https://www.tikr.com/blog/shopify-is-near-a-record-but-100-times-operating-profit-makes-it-tough-to-own-time-to-take-profits?ref=yahoofinance&tlnk=yf-261229-8mj59589&.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 07:36:41 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Shopify jumps 22 places higher on the Roundtable 100",
-            "link": "https://www.thestreet.com/crypto/markets/shopify-jumps-22-places-higher-on-the-roundtable-100?.tsrc=rss",
-            "published": "Mon, 28 Dec 2026 23:00:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Cathie Wood Dumps $11.8 Million in Shopify Stock",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-11-8-183655225.html?.tsrc=rss",
-            "published": "Mon, 28 Dec 2026 18:36:55 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "AppLovin And Shopify Lead Our Ranking Of Founders",
-            "link": "https://www.trefis.com/stock/app/articles/638204/10-best-founders-for-shareholders-applovin-s-adam-foroughi-is-first/2026-12-28?.tsrc=rss",
-            "published": "Mon, 28 Dec 2026 13:01:49 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 177.28,
-      "changePct": 1.26,
-      "bullCount": 57,
-      "bearCount": 0,
-      "scorePct": 92.0,
-      "weightedScore": 0.92,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.71 | יעד אנליסטים: $177.72",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 57,
-        "warned": 8,
-        "failed": 0
-      },
-      "breakoutLevel": 185.42,
-      "supportLevel": 173.12,
-      "entry": 173.35,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $173.35)",
-      "deltaToEntryPct": -2.22,
-      "stopLoss": 171.27,
-      "stopPct": 1.2,
-      "targetPrice": 185.42,
-      "targetPct": 7.0,
-      "recommendedExit": 185.42,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $185.42 | סטופ $171.27",
-      "rrRatio": 5.8,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
-      "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "AVGO",
@@ -666,7 +666,7 @@
       "scannedTs": 1798582556.6068656,
       "scannedAt": "29/12 22:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "AMZN",
@@ -684,21 +684,21 @@
             "tone": "NEUTRAL"
           },
           {
+            "title": "Vertiv Holdings Co (VRT) Could Be 58% Undervalued On Its AI Data Center Narrative",
+            "link": "https://finance.yahoo.com/technology/ai/articles/vertiv-holdings-co-vrt-could-210738746.html?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 21:07:38 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-amzn-looks-cheap-205300172.html?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 20:53:00 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
             "title": "Quantum Stocks Slide 5%: Watch These 3 Hyperscalers Instead in 2027",
             "link": "https://finance.yahoo.com/markets/stocks/articles/quantum-stocks-slide-5-watch-190000423.html?.tsrc=rss",
             "published": "Tue, 29 Dec 2026 19:00:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Tradr Announces Liquidation of 11 Leveraged ETFs",
-            "link": "https://finance.yahoo.com/markets/options/articles/tradr-announces-liquidation-11-leveraged-185000224.html?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 18:50:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Amazon.com (AMZN): Top Holding Status Supported by Enterprise Cloud and Logistics Dominance",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-top-holding-163533107.html?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 16:35:33 +0000",
             "tone": "NEUTRAL"
           }
         ]
@@ -730,26 +730,26 @@
         "failed": 1
       },
       "breakoutLevel": 276.98,
-      "supportLevel": 272.38,
-      "entry": 272.38,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $272.38)",
+      "supportLevel": 272.37,
+      "entry": 272.37,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $272.37)",
       "deltaToEntryPct": -0.59,
       "stopLoss": 261.48,
       "stopPct": 4.0,
-      "targetPrice": 288.72,
+      "targetPrice": 288.71,
       "targetPct": 6.0,
-      "recommendedExit": 288.72,
+      "recommendedExit": 288.71,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $288.72 | סטופ $261.48",
+      "exitReason": "יעד $288.71 | סטופ $261.48",
       "rrRatio": 1.5,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "MCD",
@@ -832,90 +832,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
-    },
-    {
-      "ticker": "NFLX",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (4 מול 1)",
-        "posHits": 4,
-        "negHits": 1,
-        "items": [
-          {
-            "title": "Netflix Fell 31% Because They “Just Don’t Have the Shows,” per Josh Brown. Time to Buy?",
-            "link": "https://www.tikr.com/blog/netflix-fell-31-because-they-just-dont-have-the-shows-per-josh-brown-time-to-buy?ref=yahoofinance&tlnk=yf-261229-3qpm29fm&.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 14:06:45 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Bill Ackman Dumped Netflix at $22.62 in 2022. It’s $64.60 Now, and Cheap Again",
-            "link": "https://247wallst.com/investing/2026/12/29/bill-ackman-dumped-netflix-at-22-62-in-2022-its-64-60-now-and-cheap-again/?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 13:22:24 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Can NFLX's Global Growth Strategy Sustain Double-Digit Revenue Gains?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/nflxs-global-growth-strategy-sustain-130200618.html?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 13:02:00 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Here is What to Know Beyond Why Netflix, Inc. (NFLX) is a Trending Stock",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-netflix-inc-130004669.html?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 13:00:04 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Communication Services",
-      "price": 63.03,
-      "changePct": -2.43,
-      "bullCount": 56,
-      "bearCount": 0,
-      "scorePct": 91.0,
-      "weightedScore": 0.91,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.96 | יעד אנליסטים: $83.24",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 56,
-        "warned": 9,
-        "failed": 0
-      },
-      "breakoutLevel": 65.58,
-      "supportLevel": 62.05,
-      "entry": 62.26,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $62.26)",
-      "deltaToEntryPct": -1.22,
-      "stopLoss": 61.51,
-      "stopPct": 1.2,
-      "targetPrice": 66.0,
-      "targetPct": 6.0,
-      "recommendedExit": 66.0,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $66.00 | סטופ $61.51",
-      "rrRatio": 4.99,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
-      "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "COST",
@@ -969,7 +886,7 @@
       "scorePct": 90.9,
       "weightedScore": 0.909,
       "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $1072.03 ואז להיכנס",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $1072.68 ואז להיכנס",
       "analystSummary": "ממוצע המלצות: 2.07 | יעד אנליסטים: $1119.47",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
@@ -979,26 +896,26 @@
         "failed": 0
       },
       "breakoutLevel": 1065.05,
-      "supportLevel": 1050.55,
-      "entry": 1072.03,
-      "entryType": "קנייה רק בפריצת $1072.03",
-      "deltaToEntryPct": 1.44,
-      "stopLoss": 1029.15,
+      "supportLevel": 1050.62,
+      "entry": 1072.68,
+      "entryType": "קנייה רק בפריצת $1072.68",
+      "deltaToEntryPct": 1.5,
+      "stopLoss": 1029.77,
       "stopPct": 4.0,
-      "targetPrice": 1136.35,
+      "targetPrice": 1137.04,
       "targetPct": 6.0,
-      "recommendedExit": 1136.35,
+      "recommendedExit": 1137.04,
       "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$1072.03: יעד $1136.35 | סטופ $1029.15",
+      "exitReason": "לאחר פריצה ב-$1072.68: יעד $1137.04 | סטופ $1029.77",
       "rrRatio": 1.5,
       "sentiment": {
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "PLTR",
@@ -1078,10 +995,93 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1798582556.6068656,
-      "scannedAt": "29/12 22:15 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
+    },
+    {
+      "ticker": "NFLX",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (4 מול 2)",
+        "posHits": 4,
+        "negHits": 2,
+        "items": [
+          {
+            "title": "Michael Burry Warns Netflix Could Make a Surprising Mistake",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-214337605.html?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 21:43:37 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "Netflix vs. Disney: valuation comparison and pairs trade thesis",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-disney-valuation-comparison-212218582.html?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 21:22:18 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Netflix Fell 31% Because They “Just Don’t Have the Shows,” per Josh Brown. Time to Buy?",
+            "link": "https://www.tikr.com/blog/netflix-fell-31-because-they-just-dont-have-the-shows-per-josh-brown-time-to-buy?ref=yahoofinance&tlnk=yf-261229-3qpm29fm&.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 14:06:45 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Bill Ackman Dumped Netflix at $22.62 in 2022. It’s $64.60 Now, and Cheap Again",
+            "link": "https://247wallst.com/investing/2026/12/29/bill-ackman-dumped-netflix-at-22-62-in-2022-its-64-60-now-and-cheap-again/?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 13:22:24 +0000",
+            "tone": "POSITIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Communication Services",
+      "price": 63.03,
+      "changePct": -2.43,
+      "bullCount": 55,
+      "bearCount": 0,
+      "scorePct": 90.0,
+      "weightedScore": 0.9,
+      "gateVerdict": "מאושר לכניסה",
+      "waitInstruction": "",
+      "analystSummary": "ממוצע המלצות: 1.96 | יעד אנליסטים: $83.24",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 55,
+        "warned": 10,
+        "failed": 0
+      },
+      "breakoutLevel": 65.57,
+      "supportLevel": 62.05,
+      "entry": 62.18,
+      "entryType": "שער כניסה מובחן (תמיכה/מבנה $62.18)",
+      "deltaToEntryPct": -1.35,
+      "stopLoss": 61.43,
+      "stopPct": 1.2,
+      "targetPrice": 65.91,
+      "targetPct": 6.0,
+      "recommendedExit": 65.91,
+      "exitAction": "יעד רווח / סטופ",
+      "exitReason": "יעד $65.91 | סטופ $61.43",
+      "rrRatio": 4.97,
+      "sentiment": {
+        "code": "BULLISH",
+        "label": "שורי"
+      },
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
+      "nearEntry": true,
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "GE",
@@ -1164,7 +1164,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "XOM",
@@ -1247,7 +1247,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "ABNB",
@@ -1327,10 +1327,93 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1798582556.6068656,
-      "scannedAt": "29/12 22:15 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
+    },
+    {
+      "ticker": "WMT",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 2,
+        "negHits": 1,
+        "items": [
+          {
+            "title": "Walmart (WMT) Is a Great Retailer, but Its Stock Is Priced like a Tech Company",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-great-retailer-stock-215021468.html?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 21:50:21 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Costco Stock Is About to Beat Walmart for the First Time Since 2023",
+            "link": "https://247wallst.com/investing/2026/12/29/costco-stock-is-about-to-beat-walmart-for-the-first-time-since-2023/?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 18:02:32 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "“By 2028, the Agent’s Going to Be Buying for Us a Lot.” Walmart Has to Be Where the Agent Shops",
+            "link": "https://www.tikr.com/blog/by-2028-the-agents-going-to-be-buying-for-us-a-lot-walmart-has-to-be-where-the-agent-shops?ref=yahoofinance&tlnk=yf-261229-x2c4rq6g&.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 15:07:44 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Valued at $800 Million, TRIP Enters 2027 with 396% U.S. Growth and a Kendall Jenner-fronted Campaign",
+            "link": "https://finance.yahoo.com/media-advertising/articles/valued-800-million-trip-enters-140000760.html?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 14:00:00 +0000",
+            "tone": "POSITIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Consumer Defensive",
+      "price": 124.61,
+      "changePct": 0.23,
+      "bullCount": 53,
+      "bearCount": 0,
+      "scorePct": 88.8,
+      "weightedScore": 0.888,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $126.48 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.53 | יעד אנליסטים: $136.52",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 53,
+        "warned": 11,
+        "failed": 0
+      },
+      "breakoutLevel": 126.24,
+      "supportLevel": 123.94,
+      "entry": 126.48,
+      "entryType": "קנייה רק בפריצת $126.48",
+      "deltaToEntryPct": 1.5,
+      "stopLoss": 121.42,
+      "stopPct": 4.0,
+      "targetPrice": 134.07,
+      "targetPct": 6.0,
+      "recommendedExit": 134.07,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$126.48: יעד $134.07 | סטופ $121.42",
+      "rrRatio": 1.5,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
+      "nearEntry": true,
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "GM",
@@ -1413,7 +1496,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "PANW",
@@ -1496,7 +1579,7 @@
       "scannedTs": 1798582556.6068656,
       "scannedAt": "29/12 22:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "MRNA",
@@ -1576,10 +1659,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1798582556.6068656,
-      "scannedAt": "29/12 22:15 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "LLY",
@@ -1662,7 +1745,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "MU",
@@ -1745,7 +1828,7 @@
       "scannedTs": 1798582556.6068656,
       "scannedAt": "29/12 22:15 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "AFRM",
@@ -1828,7 +1911,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "SLB",
@@ -1911,7 +1994,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "CRWD",
@@ -1994,7 +2077,7 @@
       "scannedTs": 1798582556.6068656,
       "scannedAt": "29/12 22:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "HOOD",
@@ -2077,90 +2160,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
-    },
-    {
-      "ticker": "HAS",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (3 מול 0)",
-        "posHits": 3,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Hasbro vs. JAKKS Pacific: Which Toy Stock Is a Better Buy for 2027?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/hasbro-vs-jakks-pacific-toy-142700027.html?.tsrc=rss",
-            "published": "Mon, 28 Dec 2026 14:27:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Retail Therapy: Consumer ETFs Diverge As EVGO, GM And Albertsons Rally — ELF, HAS And SIG Drag",
-            "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-etf-diverge-evgo-gm-albertsons-rally-elf-has-sig-stocks-drag/cNdMiHGRa9S?.tsrc=rss",
-            "published": "Mon, 28 Dec 2026 09:12:20 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Is Hasbro Stock Outperforming the Nasdaq?",
-            "link": "https://www.barchart.com/story/news/9450087/is-hasbro-stock-outperforming-the-nasdaq?.tsrc=rss",
-            "published": "Mon, 28 Dec 2026 08:15:19 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Hasbro (HAS) Advances While Market Declines: Some Information for Investors",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/hasbro-advances-while-market-declines-221504610.html?.tsrc=rss",
-            "published": "Tue, 22 Dec 2026 22:15:04 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Consumer Cyclical",
-      "price": 106.37,
-      "changePct": -1.81,
-      "bullCount": 51,
-      "bearCount": 0,
-      "scorePct": 86.0,
-      "weightedScore": 0.86,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 1.57 | יעד אנליסטים: $128.33",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 51,
-        "warned": 14,
-        "failed": 0
-      },
-      "breakoutLevel": 120.83,
-      "supportLevel": 103.93,
-      "entry": 106.02,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $106.02)",
-      "deltaToEntryPct": -0.33,
-      "stopLoss": 103.1,
-      "stopPct": 2.8,
-      "targetPrice": 120.83,
-      "targetPct": 14.0,
-      "recommendedExit": 120.83,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $120.83 | סטופ $103.10",
-      "rrRatio": 5.07,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      },
-      "scannedTs": 1798554668.5465167,
-      "scannedAt": "29/12 14:31 UTC",
-      "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "JPM",
@@ -2243,7 +2243,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "SNOW",
@@ -2326,7 +2326,7 @@
       "scannedTs": 1798582556.6068656,
       "scannedAt": "29/12 22:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "AMD",
@@ -2409,7 +2409,7 @@
       "scannedTs": 1798582556.6068656,
       "scannedAt": "29/12 22:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "CAT",
@@ -2492,7 +2492,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "MSFT",
@@ -2572,10 +2572,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1798582556.6068656,
-      "scannedAt": "29/12 22:15 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "PYPL",
@@ -2658,7 +2658,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "NVDA",
@@ -2738,176 +2738,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1798582556.6068656,
-      "scannedAt": "29/12 22:15 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
-    },
-    {
-      "ticker": "WMT",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (3 מול 1)",
-        "posHits": 3,
-        "negHits": 1,
-        "items": [
-          {
-            "title": "Costco Stock Is About to Beat Walmart for the First Time Since 2023",
-            "link": "https://247wallst.com/investing/2026/12/29/costco-stock-is-about-to-beat-walmart-for-the-first-time-since-2023/?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 18:02:32 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "“By 2028, the Agent’s Going to Be Buying for Us a Lot.” Walmart Has to Be Where the Agent Shops",
-            "link": "https://www.tikr.com/blog/by-2028-the-agents-going-to-be-buying-for-us-a-lot-walmart-has-to-be-where-the-agent-shops?ref=yahoofinance&tlnk=yf-261229-x2c4rq6g&.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 15:07:44 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Valued at $800 Million, TRIP Enters 2027 with 396% U.S. Growth and a Kendall Jenner-fronted Campaign",
-            "link": "https://finance.yahoo.com/media-advertising/articles/valued-800-million-trip-enters-140000760.html?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 14:00:00 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Walmart Is “Basically Now a Tech Company,” Says Marissa Mayer. Its 3% Net Margin Doesn’t Look Like One Yet",
-            "link": "https://www.tikr.com/blog/walmart-is-basically-now-a-tech-company-says-marissa-mayer-its-3-net-margin-doesnt-look-like-one-yet?ref=yahoofinance&tlnk=yf-261229-jf5q49f2&.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 05:50:37 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Consumer Defensive",
-      "price": 124.61,
-      "changePct": 0.23,
-      "bullCount": 50,
-      "bearCount": 1,
-      "scorePct": 85.2,
-      "weightedScore": 0.852,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $126.31 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.53 | יעד אנליסטים: $136.52",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 50,
-        "warned": 13,
-        "failed": 1
-      },
-      "breakoutLevel": 126.24,
-      "supportLevel": 123.92,
-      "entry": 126.31,
-      "entryType": "קנייה רק בפריצת $126.31",
-      "deltaToEntryPct": 1.36,
-      "stopLoss": 121.26,
-      "stopPct": 4.0,
-      "targetPrice": 133.89,
-      "targetPct": 6.0,
-      "recommendedExit": 133.89,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$126.31: יעד $133.89 | סטופ $121.26",
-      "rrRatio": 1.5,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
-      "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
-    },
-    {
-      "ticker": "SBUX",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 0,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "SBUX Stock Set For Best Year Since 2019: Starbucks Banks On Food For 2027 Sales",
-            "link": "https://stocktwits.com/news-articles/markets/equity/sbux-stock-set-for-best-year-since-2019-starbucks-banks-on-food-for-2027-sales/cNdD5RKRafa?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 20:29:09 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Starbucks plans pizza bites and snack push to lift $6B food business",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-plans-pizza-bites-snack-162528390.html?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 16:25:28 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Starbucks Shifts Focus to Operational Efficiency: What's Changing?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-shifts-focus-operational-efficiency-140200223.html?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 14:02:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "These 3 Restaurant Stocks Raised Their Dividends in 2026 and One Gave Investors a 15% Raise",
-            "link": "https://247wallst.com/investing/2026/12/28/these-3-restaurant-stocks-raised-their-dividends-in-2026-and-one-gave-investors-a-15-raise/?.tsrc=rss",
-            "published": "Mon, 28 Dec 2026 17:17:34 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Consumer Cyclical",
-      "price": 107.82,
-      "changePct": -0.06,
-      "bullCount": 46,
-      "bearCount": 1,
-      "scorePct": 85.1,
-      "weightedScore": 0.851,
-      "gateVerdict": "מאושר לכניסה",
-      "waitInstruction": "",
-      "analystSummary": "ממוצע המלצות: 2.32 | יעד אנליסטים: $111.48",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 46,
-        "warned": 12,
-        "failed": 1
-      },
-      "breakoutLevel": 109.0,
-      "supportLevel": 106.13,
-      "entry": 106.86,
-      "entryType": "שער כניסה מובחן (תמיכה/מבנה $106.86)",
-      "deltaToEntryPct": -0.89,
-      "stopLoss": 105.28,
-      "stopPct": 1.5,
-      "targetPrice": 113.27,
-      "targetPct": 6.0,
-      "recommendedExit": 113.27,
-      "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $113.27 | סטופ $105.28",
-      "rrRatio": 4.06,
-      "sentiment": {
-        "code": "BULLISH",
-        "label": "שורי"
-      },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
-      "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "AAPL",
@@ -2987,10 +2821,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1798582556.6068656,
-      "scannedAt": "29/12 22:15 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "OXY",
@@ -3073,7 +2907,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "QCOM",
@@ -3156,7 +2990,7 @@
       "scannedTs": 1798582556.6068656,
       "scannedAt": "29/12 22:15 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "XPEV",
@@ -3239,7 +3073,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "TTD",
@@ -3322,7 +3156,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "ORCL",
@@ -3405,7 +3239,7 @@
       "scannedTs": 1798582556.6068656,
       "scannedAt": "29/12 22:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "SMCI",
@@ -3488,7 +3322,7 @@
       "scannedTs": 1798582556.6068656,
       "scannedAt": "29/12 22:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "DE",
@@ -3571,7 +3405,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "JNJ",
@@ -3654,7 +3488,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "GS",
@@ -3737,7 +3571,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "NOW",
@@ -3820,7 +3654,7 @@
       "scannedTs": 1798582556.6068656,
       "scannedAt": "29/12 22:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "BAC",
@@ -3903,90 +3737,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
-    },
-    {
-      "ticker": "GOOGL",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 0,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "Bulls Eye Zweig Breadth thrust, Pre-Election Seasonality",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/bulls-eye-zweig-breadth-thrust-174700587.html?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 17:47:00 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Google Says Attacker Copied Code From Two Gemini 4 Models",
-            "link": "https://finance.yahoo.com/technology/articles/google-says-attacker-copied-code-203230802.html?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 20:32:30 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Alphabet Discloses Cyber Breach at Google Cloud Testing Environment Hosting Gemini AI Models",
-            "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-discloses-cyber-breach-google-202947420.html?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 20:29:47 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Europe's Quantum Rule Puts D-Wave Machine Sales At Risk",
-            "link": "https://www.trefis.com/stock/qbts/articles/639735/europe-s-quantum-rule-puts-d-wave-machine-sales-at-risk/2026-12-29?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 20:15:05 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Communication Services",
-      "price": 285.55,
-      "changePct": -1.59,
-      "bullCount": 47,
-      "bearCount": 0,
-      "scorePct": 82.7,
-      "weightedScore": 0.827,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $298.17 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.41 | יעד אנליסטים: $393.44",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 47,
-        "warned": 17,
-        "failed": 0
-      },
-      "breakoutLevel": 298.17,
-      "supportLevel": 284.55,
-      "entry": 298.17,
-      "entryType": "קנייה רק בפריצת $298.17",
-      "deltaToEntryPct": 4.42,
-      "stopLoss": 281.7,
-      "stopPct": 5.5,
-      "targetPrice": 316.06,
-      "targetPct": 6.0,
-      "recommendedExit": 316.06,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$298.17: יעד $316.06 | סטופ $281.70",
-      "rrRatio": 1.09,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
-      "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "UNH",
@@ -4069,7 +3820,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "F",
@@ -4152,7 +3903,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "UBER",
@@ -4206,7 +3957,7 @@
       "scorePct": 82.2,
       "weightedScore": 0.822,
       "gateVerdict": "לא להיכנס",
-      "waitInstruction": "לא להיכנס — להמתין שירד לשער $57.19 ואז להיכנס",
+      "waitInstruction": "לא להיכנס — להמתין שירד לשער $57.09 ואז להיכנס",
       "analystSummary": "ממוצע המלצות: 1.67 | יעד אנליסטים: $94.67",
       "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
       "checksSummary": {
@@ -4217,25 +3968,25 @@
       },
       "breakoutLevel": 62.1,
       "supportLevel": 56.13,
-      "entry": 57.19,
-      "entryType": "להמתין שירד לשער $57.19 ואז להיכנס",
-      "deltaToEntryPct": -2.84,
-      "stopLoss": 54.9,
+      "entry": 57.09,
+      "entryType": "להמתין שירד לשער $57.09 ואז להיכנס",
+      "deltaToEntryPct": -3.01,
+      "stopLoss": 54.81,
       "stopPct": 4.0,
-      "targetPrice": 60.62,
+      "targetPrice": 60.52,
       "targetPct": 6.0,
-      "recommendedExit": 60.62,
+      "recommendedExit": 60.52,
       "exitAction": "המתן לשער כניסה",
-      "exitReason": "בכניסה ב-$57.19: יעד $60.62 | סטופ $54.90",
+      "exitReason": "בכניסה ב-$57.09: יעד $60.52 | סטופ $54.81",
       "rrRatio": 1.5,
       "sentiment": {
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "BKNG",
@@ -4315,18 +4066,18 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "TGT",
       "news": {
         "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 1,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (2 מול 0)",
+        "posHits": 2,
         "negHits": 0,
         "items": [
           {
@@ -4398,10 +4149,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "INTC",
@@ -4484,7 +4235,90 @@
       "scannedTs": 1798582556.6068656,
       "scannedAt": "29/12 22:15 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
+    },
+    {
+      "ticker": "SBUX",
+      "news": {
+        "count": 6,
+        "tone": "NEGATIVE",
+        "summaryHe": "ידיעות שליליות (2 מול 0)",
+        "posHits": 0,
+        "negHits": 2,
+        "items": [
+          {
+            "title": "Starbucks Plans New Food Offerings in 2027 to Boost $6 Billion Business",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-plans-food-offerings-2027-210257580.html?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 21:02:57 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "Sector Update: Consumer Stocks Ease Late Afternoon",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-ease-afternoon-204903742.html?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 20:49:03 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "SBUX Stock Set For Best Year Since 2019: Starbucks Banks On Food For 2027 Sales",
+            "link": "https://stocktwits.com/news-articles/markets/equity/sbux-stock-set-for-best-year-since-2019-starbucks-banks-on-food-for-2027-sales/cNdD5RKRafa?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 20:29:09 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Starbucks plans pizza bites and snack push to lift $6B food business",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-plans-pizza-bites-snack-162528390.html?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 16:25:28 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Consumer Cyclical",
+      "price": 107.82,
+      "changePct": -0.06,
+      "bullCount": 43,
+      "bearCount": 1,
+      "scorePct": 81.8,
+      "weightedScore": 0.818,
+      "gateVerdict": "לא להיכנס",
+      "waitInstruction": "לא להיכנס — להמתין שירד לשער $106.13 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 2.32 | יעד אנליסטים: $111.48",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 43,
+        "warned": 15,
+        "failed": 1
+      },
+      "breakoutLevel": 109.0,
+      "supportLevel": 106.13,
+      "entry": 106.13,
+      "entryType": "להמתין שירד לשער $106.13 ואז להיכנס",
+      "deltaToEntryPct": -1.57,
+      "stopLoss": 101.88,
+      "stopPct": 4.0,
+      "targetPrice": 112.5,
+      "targetPct": 6.0,
+      "recommendedExit": 112.5,
+      "exitAction": "המתן לשער כניסה",
+      "exitReason": "בכניסה ב-$106.13: יעד $112.50 | סטופ $101.88",
+      "rrRatio": 1.5,
+      "sentiment": {
+        "code": "BEARISH",
+        "label": "דובי/המתנה"
+      },
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
+      "nearEntry": false,
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "ARM",
@@ -4567,7 +4401,7 @@
       "scannedTs": 1798582556.6068656,
       "scannedAt": "29/12 22:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "DDOG",
@@ -4630,110 +4464,27 @@
         "warned": 18,
         "failed": 0
       },
-      "breakoutLevel": 209.24,
+      "breakoutLevel": 209.22,
       "supportLevel": 194.14,
       "entry": 194.14,
       "entryType": "שער כניסה מובחן (תמיכה/מבנה $194.14)",
       "deltaToEntryPct": -0.46,
       "stopLoss": 186.37,
       "stopPct": 4.0,
-      "targetPrice": 209.24,
+      "targetPrice": 209.22,
       "targetPct": 7.8,
-      "recommendedExit": 209.24,
+      "recommendedExit": 209.22,
       "exitAction": "יעד רווח / סטופ",
-      "exitReason": "יעד $209.24 | סטופ $186.37",
+      "exitReason": "יעד $209.22 | סטופ $186.37",
       "rrRatio": 1.94,
       "sentiment": {
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
-    },
-    {
-      "ticker": "NKE",
-      "news": {
-        "count": 6,
-        "tone": "MIXED",
-        "summaryHe": "ידיעות מעורבות (6 כותרות)",
-        "posHits": 3,
-        "negHits": 3,
-        "items": [
-          {
-            "title": "A $400,000 Portfolio in WesBanco, Prudential and Nike Pays $19,844 a Year in Dividends. Here’s What Happens if One Cuts",
-            "link": "https://www.tikr.com/blog/a-400000-portfolio-in-wesbanco-prudential-and-nike-pays-20327-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261229-rrwc2rxj&.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 19:00:36 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Why BofA Is Still Cautious on Nike (NKE)",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/why-bofa-still-cautious-nike-164247120.html?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 16:42:47 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "Nike vs. Lululemon: Down 48% vs. Down 56%: Which Fallen Cult Brand Actually Survives 2027?",
-            "link": "https://247wallst.com/investing/2026/12/29/nike-vs-lululemon-down-48-vs-down-56-which-fallen-cult-brand-actually-survives-2027/?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 15:29:15 +0000",
-            "tone": "NEGATIVE"
-          },
-          {
-            "title": "Nike’s CEO Expects 23 Countries to Drive “Approximately 90%” of Growth Through Fiscal 2031. Is That Enough?",
-            "link": "https://www.tikr.com/blog/nike-stock-23-countries-growth-plan-2031?ref=yahoofinance&tlnk=yf-261229-qw6v5vhv&.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 11:39:09 +0000",
-            "tone": "POSITIVE"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Consumer Cyclical",
-      "price": 33.42,
-      "changePct": -0.8,
-      "bullCount": 44,
-      "bearCount": 1,
-      "scorePct": 81.3,
-      "weightedScore": 0.813,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $35.32 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 2.98 | יעד אנליסטים: $35.41",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 44,
-        "warned": 16,
-        "failed": 1
-      },
-      "breakoutLevel": 35.32,
-      "supportLevel": 31.33,
-      "entry": 35.32,
-      "entryType": "קנייה רק בפריצת $35.32",
-      "deltaToEntryPct": 5.69,
-      "stopLoss": 32.67,
-      "stopPct": 7.5,
-      "targetPrice": 37.44,
-      "targetPct": 6.0,
-      "recommendedExit": 37.44,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$35.32: יעד $37.44 | סטופ $32.67",
-      "rrRatio": 0.8,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
-      "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "LI",
@@ -4816,90 +4567,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
-    },
-    {
-      "ticker": "MDB",
-      "news": {
-        "count": 6,
-        "tone": "POSITIVE",
-        "summaryHe": "ידיעות חיוביות (6 מול 0)",
-        "posHits": 6,
-        "negHits": 0,
-        "items": [
-          {
-            "title": "MDB vs. ORCL: Which Stock Is a Better Bet on AI-Driven Database Growth?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/mdb-vs-orcl-stock-better-155800342.html?.tsrc=rss",
-            "published": "Mon, 28 Dec 2026 15:58:00 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "How Low Can MongoDB Stock Go From Here?",
-            "link": "https://www.trefis.com/stock/mdb/articles/638401/how-low-can-mongodb-stock-go-from-here/2026-12-24?.tsrc=rss",
-            "published": "Thu, 24 Dec 2026 16:20:25 +0000",
-            "tone": "NEUTRAL"
-          },
-          {
-            "title": "MongoDB Gains Large Enterprise Customers: Can It Sustain Growth?",
-            "link": "https://finance.yahoo.com/technology/articles/mongodb-gains-large-enterprise-customers-143300303.html?.tsrc=rss",
-            "published": "Wed, 23 Dec 2026 14:33:00 +0000",
-            "tone": "POSITIVE"
-          },
-          {
-            "title": "Nvidia Shock Has Investors Looking At Okta Datadog And MongoDB Stock",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shock-investors-looking-okta-071106617.html?.tsrc=rss",
-            "published": "Sat, 19 Dec 2026 07:11:06 +0000",
-            "tone": "NEUTRAL"
-          }
-        ]
-      },
-      "sec": {
-        "source": "SEC EDGAR (Free Public Filings)",
-        "cik": "",
-        "recentFilingsCount": 0,
-        "recentForm4Count": 0,
-        "has13FFiling": false,
-        "topInstFilers": [],
-        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
-      },
-      "sector": "Technology",
-      "price": 279.66,
-      "changePct": -0.88,
-      "bullCount": 44,
-      "bearCount": 1,
-      "scorePct": 81.3,
-      "weightedScore": 0.813,
-      "gateVerdict": "המתן לפריצה בשער",
-      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $287.97 ואז להיכנס",
-      "analystSummary": "ממוצע המלצות: 1.51 | יעד אנליסטים: $406.84",
-      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
-      "checksSummary": {
-        "total": 66,
-        "passed": 44,
-        "warned": 16,
-        "failed": 1
-      },
-      "breakoutLevel": 287.97,
-      "supportLevel": 272.94,
-      "entry": 287.97,
-      "entryType": "קנייה רק בפריצת $287.97",
-      "deltaToEntryPct": 2.97,
-      "stopLoss": 272.33,
-      "stopPct": 5.4,
-      "targetPrice": 306.2,
-      "targetPct": 6.3,
-      "recommendedExit": 306.2,
-      "exitAction": "יעד פריצה / סטופ",
-      "exitReason": "לאחר פריצה ב-$287.97: יעד $306.20 | סטופ $272.33",
-      "rrRatio": 1.17,
-      "sentiment": {
-        "code": "NEUTRAL",
-        "label": "המתנה לפריצה"
-      },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
-      "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "HD",
@@ -4979,10 +4647,10 @@
         "code": "BULLISH",
         "label": "שורי"
       },
-      "scannedTs": 1798577169.701394,
-      "scannedAt": "29/12 20:46 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "BA",
@@ -5065,7 +4733,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "ADBE",
@@ -5148,7 +4816,7 @@
       "scannedTs": 1798582556.6068656,
       "scannedAt": "29/12 22:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "CRM",
@@ -5231,7 +4899,173 @@
       "scannedTs": 1798582556.6068656,
       "scannedAt": "29/12 22:15 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
+    },
+    {
+      "ticker": "NKE",
+      "news": {
+        "count": 6,
+        "tone": "MIXED",
+        "summaryHe": "ידיעות מעורבות (6 כותרות)",
+        "posHits": 3,
+        "negHits": 3,
+        "items": [
+          {
+            "title": "A $400,000 Portfolio in WesBanco, Prudential and Nike Pays $19,844 a Year in Dividends. Here’s What Happens if One Cuts",
+            "link": "https://www.tikr.com/blog/a-400000-portfolio-in-wesbanco-prudential-and-nike-pays-20327-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261229-rrwc2rxj&.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 19:00:36 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Why BofA Is Still Cautious on Nike (NKE)",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/why-bofa-still-cautious-nike-164247120.html?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 16:42:47 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Nike vs. Lululemon: Down 48% vs. Down 56%: Which Fallen Cult Brand Actually Survives 2027?",
+            "link": "https://247wallst.com/investing/2026/12/29/nike-vs-lululemon-down-48-vs-down-56-which-fallen-cult-brand-actually-survives-2027/?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 15:29:15 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "Nike’s CEO Expects 23 Countries to Drive “Approximately 90%” of Growth Through Fiscal 2031. Is That Enough?",
+            "link": "https://www.tikr.com/blog/nike-stock-23-countries-growth-plan-2031?ref=yahoofinance&tlnk=yf-261229-qw6v5vhv&.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 11:39:09 +0000",
+            "tone": "POSITIVE"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Consumer Cyclical",
+      "price": 33.42,
+      "changePct": -0.8,
+      "bullCount": 43,
+      "bearCount": 1,
+      "scorePct": 80.2,
+      "weightedScore": 0.802,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $35.32 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 2.98 | יעד אנליסטים: $35.41",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 43,
+        "warned": 17,
+        "failed": 1
+      },
+      "breakoutLevel": 35.32,
+      "supportLevel": 31.33,
+      "entry": 35.32,
+      "entryType": "קנייה רק בפריצת $35.32",
+      "deltaToEntryPct": 5.69,
+      "stopLoss": 32.58,
+      "stopPct": 7.8,
+      "targetPrice": 37.44,
+      "targetPct": 6.0,
+      "recommendedExit": 37.44,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$35.32: יעד $37.44 | סטופ $32.58",
+      "rrRatio": 0.77,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
+      "nearEntry": false,
+      "priceAt": "29/12 22:31 UTC"
+    },
+    {
+      "ticker": "MDB",
+      "news": {
+        "count": 6,
+        "tone": "POSITIVE",
+        "summaryHe": "ידיעות חיוביות (6 מול 0)",
+        "posHits": 6,
+        "negHits": 0,
+        "items": [
+          {
+            "title": "MDB vs. ORCL: Which Stock Is a Better Bet on AI-Driven Database Growth?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/mdb-vs-orcl-stock-better-155800342.html?.tsrc=rss",
+            "published": "Mon, 28 Dec 2026 15:58:00 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "How Low Can MongoDB Stock Go From Here?",
+            "link": "https://www.trefis.com/stock/mdb/articles/638401/how-low-can-mongodb-stock-go-from-here/2026-12-24?.tsrc=rss",
+            "published": "Thu, 24 Dec 2026 16:20:25 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "MongoDB Gains Large Enterprise Customers: Can It Sustain Growth?",
+            "link": "https://finance.yahoo.com/technology/articles/mongodb-gains-large-enterprise-customers-143300303.html?.tsrc=rss",
+            "published": "Wed, 23 Dec 2026 14:33:00 +0000",
+            "tone": "POSITIVE"
+          },
+          {
+            "title": "Nvidia Shock Has Investors Looking At Okta Datadog And MongoDB Stock",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shock-investors-looking-okta-071106617.html?.tsrc=rss",
+            "published": "Sat, 19 Dec 2026 07:11:06 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Technology",
+      "price": 279.66,
+      "changePct": -0.88,
+      "bullCount": 43,
+      "bearCount": 1,
+      "scorePct": 80.2,
+      "weightedScore": 0.802,
+      "gateVerdict": "המתן לפריצה בשער",
+      "waitInstruction": "להמתין להתבססות ולפריצה מעל שער $287.97 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.51 | יעד אנליסטים: $406.84",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 43,
+        "warned": 17,
+        "failed": 1
+      },
+      "breakoutLevel": 287.97,
+      "supportLevel": 278.27,
+      "entry": 287.97,
+      "entryType": "קנייה רק בפריצת $287.97",
+      "deltaToEntryPct": 2.97,
+      "stopLoss": 275.49,
+      "stopPct": 4.3,
+      "targetPrice": 306.2,
+      "targetPct": 6.3,
+      "recommendedExit": 306.2,
+      "exitAction": "יעד פריצה / סטופ",
+      "exitReason": "לאחר פריצה ב-$287.97: יעד $306.20 | סטופ $275.49",
+      "rrRatio": 1.46,
+      "sentiment": {
+        "code": "NEUTRAL",
+        "label": "המתנה לפריצה"
+      },
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
+      "nearEntry": false,
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "RIVN",
@@ -5314,7 +5148,90 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": true,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
+    },
+    {
+      "ticker": "GOOGL",
+      "news": {
+        "count": 6,
+        "tone": "NEGATIVE",
+        "summaryHe": "ידיעות שליליות (2 מול 0)",
+        "posHits": 0,
+        "negHits": 2,
+        "items": [
+          {
+            "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+            "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 22:14:31 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "Update: US Equities Fall for Second Day as Alphabet Slides After Google Cyberattack",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-second-day-215506467.html?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 21:55:06 +0000",
+            "tone": "NEGATIVE"
+          },
+          {
+            "title": "3 of My Favorite AI Stocks for 2027",
+            "link": "https://www.fool.com/investing/2026/12/29/3-of-my-favorite-ai-stocks-for-2027/?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 21:50:02 +0000",
+            "tone": "NEUTRAL"
+          },
+          {
+            "title": "How Google's Gemini hack is a 'double-edged sword' for AI adoption",
+            "link": "https://finance.yahoo.com/video/how-googles-gemini-hack-is-a-double-edged-sword-for-ai-adoption-213755466.html?.tsrc=rss",
+            "published": "Tue, 29 Dec 2026 21:37:55 +0000",
+            "tone": "NEUTRAL"
+          }
+        ]
+      },
+      "sec": {
+        "source": "SEC EDGAR (Free Public Filings)",
+        "cik": "",
+        "recentFilingsCount": 0,
+        "recentForm4Count": 0,
+        "has13FFiling": false,
+        "topInstFilers": [],
+        "summaryHe": "אין נתוני SEC EDGAR זמינים למניה זו"
+      },
+      "sector": "Communication Services",
+      "price": 285.55,
+      "changePct": -1.59,
+      "bullCount": 44,
+      "bearCount": 0,
+      "scorePct": 79.7,
+      "weightedScore": 0.797,
+      "gateVerdict": "לא להיכנס",
+      "waitInstruction": "לא להיכנס — להמתין שירד לשער $276.98 ואז להיכנס",
+      "analystSummary": "ממוצע המלצות: 1.41 | יעד אנליסטים: $393.44",
+      "institutionalSummary": "אין נתוני SEC EDGAR זמינים למניה זו",
+      "checksSummary": {
+        "total": 66,
+        "passed": 44,
+        "warned": 20,
+        "failed": 0
+      },
+      "breakoutLevel": 298.17,
+      "supportLevel": 284.24,
+      "entry": 276.98,
+      "entryType": "להמתין שירד לשער $276.98 ואז להיכנס",
+      "deltaToEntryPct": -3.0,
+      "stopLoss": 265.9,
+      "stopPct": 4.0,
+      "targetPrice": 293.6,
+      "targetPct": 6.0,
+      "recommendedExit": 293.6,
+      "exitAction": "המתן לשער כניסה",
+      "exitReason": "בכניסה ב-$276.98: יעד $293.60 | סטופ $265.90",
+      "rrRatio": 1.5,
+      "sentiment": {
+        "code": "BEARISH",
+        "label": "דובי/המתנה"
+      },
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
+      "nearEntry": false,
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "UPST",
@@ -5397,7 +5314,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "COIN",
@@ -5480,7 +5397,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "TSLA",
@@ -5560,10 +5477,10 @@
         "code": "BEARISH",
         "label": "דובי/המתנה"
       },
-      "scannedTs": 1798582556.6068656,
-      "scannedAt": "29/12 22:15 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "DLEKG.TA",
@@ -5643,10 +5560,10 @@
         "code": "NEUTRAL",
         "label": "המתנה לפריצה"
       },
-      "scannedTs": 1798582556.6068656,
-      "scannedAt": "29/12 22:15 UTC",
+      "scannedTs": 1798583474.166202,
+      "scannedAt": "29/12 22:31 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "SOFI",
@@ -5729,7 +5646,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "MSTR",
@@ -5812,7 +5729,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "NIO",
@@ -5895,7 +5812,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "LCID",
@@ -5978,7 +5895,7 @@
       "scannedTs": 1798580765.5060196,
       "scannedAt": "29/12 21:46 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     },
     {
       "ticker": "MARA",
@@ -6061,7 +5978,7 @@
       "scannedTs": 1798578958.7133164,
       "scannedAt": "29/12 21:15 UTC",
       "nearEntry": false,
-      "priceAt": "29/12 22:15 UTC"
+      "priceAt": "29/12 22:31 UTC"
     }
   ],
   "rsi2": [
@@ -7202,7 +7119,7 @@
       "s5": 197.5,
       "rsi2": 74.47,
       "rankPct": 96.0,
-      "rsPct": 47.17,
+      "rsPct": 47.16,
       "strong": true,
       "signal": false,
       "buyBelow": 192.36,
