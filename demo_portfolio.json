@@ -5,7 +5,7 @@
       "id": 22,
       "owner": "בוט",
       "ticker": "MRNA",
-      "status": "open",
+      "status": "closed",
       "type": "mkt",
       "strategy": "rsi2",
       "side": "market",
@@ -26,11 +26,20 @@
       "shares": 7.1061,
       "opened_at": "29/12 14:31 UTC",
       "opened_ts": 1798554600.0,
-      "last_ts": 1798577700.0,
+      "last_ts": 1798641000.0,
       "unrealized_dollar": 113.41,
       "unrealized_pct": 6.79,
       "exit_after": 1798578113.062152,
-      "exit_reason": "התאוששה מעל ממוצע 5"
+      "exit_reason": "התאוששה מעל ממוצע 5",
+      "exit": 252.02,
+      "reason": "התאוששה מעל ממוצע 5",
+      "closed_at": "30/12 14:31 UTC",
+      "closed_ts": 1798641096.3816798,
+      "fee": 3.67,
+      "gross_pnl": 120.87,
+      "pnl_dollar": 117.2,
+      "pnl_pct": 7.02,
+      "result": "WIN"
     },
     {
       "id": 19,
@@ -874,9 +883,9 @@
   "reset_id": "1796585583504",
   "market": {
     "ok": true,
-    "spy": 736.27,
-    "sma50": 735.34,
-    "sma200": 733.66,
+    "spy": 736.54,
+    "sma50": 734.79,
+    "sma200": 734.03,
     "vix": 15.6,
     "text": "שוק בריא - הבוט רשאי לקנות"
   },
@@ -906,16 +915,16 @@
   ],
   "summary": {
     "initial_capital": 10000.0,
-    "cash": 8429.27,
-    "realized_pnl": 99.27,
-    "unrealized_pnl": 113.41,
-    "total_equity": 10212.68,
-    "total_pnl": 212.68,
-    "total_pnl_pct": 2.13,
-    "win_rate": 71.4,
-    "open_count": 1,
+    "cash": 10216.47,
+    "realized_pnl": 216.47,
+    "unrealized_pnl": 0.0,
+    "total_equity": 10216.47,
+    "total_pnl": 216.47,
+    "total_pnl_pct": 2.16,
+    "win_rate": 72.7,
+    "open_count": 0,
     "pending_count": 0,
-    "closed_count": 21,
-    "updated_at": "30/12 14:16 UTC"
+    "closed_count": 22,
+    "updated_at": "30/12 14:31 UTC"
   }
 }
